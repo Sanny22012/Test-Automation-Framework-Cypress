@@ -1,0 +1,120 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2990",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_THIRD PARTY_NORWAY_FedEx International Priority_YOUR_Document_____Other Non-Standard",
+      "testRequestJson" : "2990.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "NORWAY",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Jessheim",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "2066",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@568"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Other Non-Standard",
+        "dim" : {
+          "length" : "10",
+          "width" : "11",
+          "height" : "12"
+        },
+        "wt" : "50",
+        "declVal" : "120",
+        "custVal" : "200",
+        "paa" : "Packed by FedEx"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "2066",
+        "brokerCity" : "Jessheim",
+        "brokerCountry" : "NORWAY"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "grams",
+        "COM" : "El Salvador"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

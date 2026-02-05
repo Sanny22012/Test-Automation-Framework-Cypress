@@ -1,0 +1,82 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "366",
+      "testcasename" : "DE_Shipment_OFFICE_ERIK_NON_ACCOUNT_CHECK_BUSINESS_RATE_HAL_FLG_FEDEX_EXPRESS_Express Small Box_Packed by FedEx, Damage known_FedEx Priority Overnight_ONE RATE",
+      "testRequestJson" : "366.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RATE_HAL_FLG"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Small Box",
+        "dim" : { },
+        "wt" : "2",
+        "declVal" : "350",
+        "paa" : "Packed by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "ONE RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

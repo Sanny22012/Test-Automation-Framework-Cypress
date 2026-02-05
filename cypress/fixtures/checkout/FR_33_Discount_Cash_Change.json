@@ -1,0 +1,40 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "FR_33",
+      "testcasename": "Retail Item With Coupon Discount and Paid by Cash with  change due",
+      "testRequestJson": "FR_33.json"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "250",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Single_promo,Pay_btn_click,Cash_modal_drawer_asert_change,reciept_skip,Transaction_sum_chkot",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022201254",
+    "Tracking_details": [
+      {
+        "trx_no": "DNEK0012021072703726"
+      }
+    ]
+  }
+}

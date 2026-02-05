@@ -1,0 +1,13 @@
+{
+     
+    "L3_TAZ_Token": "https://taz-service-test.devapp.paas.fedex.com/oauth/token?grant_type=client_credentials&client_id=3534869_RETAIL_PREMETERED_PROCESSING_SERVICE&client_secret=SXU83ynrgzLXDK7G6wNXRAjUUUAf2bbG",
+    "RSCS_URL": "https://retail-shipment-creation-service-test.app.clwdev1.paas.fedex.com/retailshipping/fedexoffice/v1/openshipments",
+
+
+    
+    "RPPS_BaseURL":"",
+    "RPPS_ShipSummaries":"https://retail-premetered-processing-service-test.app.clwdev4-az1.paas.fedex.com/retailshipping/fedexoffice/v1/shipmentsummaries",
+    "RPPS_OpenPremetered": "https://retail-premetered-processing-service-test.app.clwdev4-az1.paas.fedex.com/retailshipping/fedexoffice/v1/premeteredopenshipments",
+    "RPPS_Checkout": "https://retail-premetered-processing-service-test.app.clwdev4-az1.paas.fedex.com/retailshipping/fedexoffice/v2/premeteredcheckouts"
+
+}

@@ -1,0 +1,6 @@
+{
+    "testcaseid":"RTShip_24",
+    "testcasename":"Verify HAL International Half Astra",
+    "locationid":"DNEK",
+    "action":"login,add_Location,verify_International_Half_Astra"
+}

@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "791",
+      "testcasename" : "_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_5618",
+      "testRequestJson" : "791.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "5618",
+      "skuQty" : "1"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

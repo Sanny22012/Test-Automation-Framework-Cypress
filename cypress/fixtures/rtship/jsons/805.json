@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "805",
+      "testcasename" : "_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_13046",
+      "testRequestJson" : "805.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "13046",
+      "skuQty" : "25"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "5",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

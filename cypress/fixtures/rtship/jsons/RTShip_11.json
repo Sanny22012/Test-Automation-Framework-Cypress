@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_11",
+    "testcasename":"Validate delete shipment functionality in Shipment log",
+    "locationid":"DNEK",
+    "shipment":"794848321094",
+    "action":"new_login,addLocation,verify_deleteshipment_PreMeteredFlow"
+}

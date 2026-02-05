@@ -1,0 +1,122 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "4063",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_THIRD PARTY_FedEx International Priority_STANDARD RATE_Direct_FEDEX_EXPRESS_Express 25kg Box",
+      "testRequestJson" : "4063.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "INDIA",
+        "address1" : "203",
+        "addressType" : "BUSINESS",
+        "city" : "Tuticorin",
+        "phoneNumber" : "4699804371",
+        "state" : "TN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "628002",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@727"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express 25kg Box",
+        "dim" : { },
+        "wt" : "15",
+        "declVal" : "250",
+        "custVal" : "2501",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "628002",
+        "brokerCity" : "Tuticorin",
+        "brokerCountry" : "INDIA",
+        "brokerState" : "TN"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "COM" : "United States"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+      "electronicExportInformation" : {
+        "eeiInformation" : "Y",
+        "eeiFilingOption" : "No EEI Required (AES Exemption Code)",
+        "aesExemption" : "NO EEI 30.37(a)"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "757",
+      "testcasename" : "_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_12193",
+      "testRequestJson" : "757.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "12193",
+      "skuQty" : "20"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "100",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "730",
+      "testcasename" : "_Retail_OFFICE_ADSKI_NON_ACCOUNT_CHECK_SKU_201236",
+      "testRequestJson" : "730.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "201236",
+      "skuQty" : "4"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Other-please explain",
+        "discountReasonText" : "Text message for Other-please explain"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

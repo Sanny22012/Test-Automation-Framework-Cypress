@@ -1,0 +1,85 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "33",
+      "testcasename" : "DE_Both_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_4227_BUSINESS_YOUR_Non-Standard Box_Inspected by FedEx, Damage known_FedEx First Overnight_STANDARD RATE",
+      "testRequestJson" : "33.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "6050 Rockwell Ave",
+        "addressType" : "BUSINESS",
+        "city" : "Anchorage",
+        "phoneNumber" : "4699804371",
+        "state" : "AK",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "99502",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Non-Standard Box",
+        "dim" : {
+          "length" : "5",
+          "width" : "5",
+          "height" : "6"
+        },
+        "wt" : "5",
+        "declVal" : "150",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "No"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "merchandiseRequest" : [ {
+      "skuCd" : "4227",
+      "skuQty" : "5"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

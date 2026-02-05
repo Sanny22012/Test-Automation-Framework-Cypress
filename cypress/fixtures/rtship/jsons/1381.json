@@ -1,0 +1,81 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "1381",
+      "testcasename" : "DE_Shipment_OFFICE_ERIK_ACCOUNT_SHIPPER_Business_FEDEX_EXPRESS_Express Extra Large Box_Customer packed/ Prepacked_FedEx First Overnight_ONE RATE",
+      "testRequestJson" : "1381.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Extra Large Box",
+        "dim" : { },
+        "wt" : "8",
+        "declVal" : "50",
+        "paa" : "Customer packed/ Prepacked"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "ONE RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "address2" : "Suite A",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "087000001"
+    } ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2203",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_FedEx Priority Overnight_STANDARD RATE_Adult_8_FEDEX_EXPRESS_Express Small Box",
+      "testRequestJson" : "2203.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RECP_HAL_FLG"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Small Box",
+        "pkgCount" : "8",
+        "mpsDim" : [ {
+          "mpsWeight" : "2",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14219 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

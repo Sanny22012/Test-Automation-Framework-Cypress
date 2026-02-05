@@ -1,0 +1,126 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3029",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CASH_PORTUGAL_FedEx International Priority__Document___2_Standard_",
+      "testRequestJson" : "3029.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "PORTUGAL",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Lisbon",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1700",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Other",
+        "describe" : "Des@607"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "4",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage Known"
+        } ],
+        "custval" : "100"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "1700",
+        "brokerCity" : "Lisbon",
+        "brokerCountry" : "PORTUGAL"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "PORTUGAL",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Lisbon",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1700",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "one hundred celsius",
+        "COM" : "Bermuda"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

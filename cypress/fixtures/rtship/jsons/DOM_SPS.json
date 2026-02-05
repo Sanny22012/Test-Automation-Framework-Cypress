@@ -1,0 +1,199 @@
+{
+    "url": "https://retail-shipment-creation-service-test.app.clwdev1.paas.fedex.com/retailshipping/fedexoffice/v1/openshipments",
+    "method": "POST",
+    "headers": {
+        "Authorization": "Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzY29wZSI6WyJ0YXouY2xpZW50czp3cml0ZSJdLCJpc3MiOiJ0YXoiLCJleHAiOjE3NjkxMjU5MDQsImF1dGhvcml0aWVzIjpbInRhei5zeXN0ZW0udXNlciIsImxvY2F0aW9uLmludGVybmFsIiwiZW1haWwucG9zdCJdLCJqdGkiOiI5YWRkZTdmMC1hMDcyLTQyNzYtYWM0OS05NTZhY2NhOGYyZjciLCJjbGllbnRfaWQiOiIzNTM0ODY5X1JFVEFJTF9QUkVNRVRFUkVEX1BST0NFU1NJTkdfU0VSVklDRSJ9.TYryevT7A128Mce99t3RFMhURWg6TtvHbC6KEuynBsyd6DVFW3OKHW6g--nFbmRHZrzn4bu-Y-T4mc1OcvTcnjv2YWJ6TkROeLLCq_pjps70Bya_LOLogjnX7X0fyri6eFU3yWhpHyzTYpVDI5fgHr2iCmp3y6HI3vyZ9qPR0TuAPEG49a5n7LArFsTul6utw0IfdttOp8xqzx_84jsI9oFnCvALOz4FKnM2GggM2pDnHeCLPDoURGulvjdp_zjs2D_iu1KJF2i3YgGnD6bqBbYS3csDiVYZ9v4l3FVaVwZpgL1tkXMLEASl_PmzSZh-PHs7HfwHPIYG2EKUQH6XeAzHssX9DFJ8WsFbMXInJxmMrGQ48kxsbSe8ZVxov2g2KaO8cFHPS3DWF3Wh4OP4a0f3eXuTTvcLPf2j_Lmc-5_bu3k5uCIu7ElvQcNGQ37idNk5AeJ3ijGl2Sf4PEqlYmFdaSxZ5E-ii8hBxLK70Jfe9PDrL2H2hZAcMnGXenR2yPUlS8AgmLCQh2ODrGE7h_enh7WMbiyHpYptFcXhgt6rrSBHhhbQqqmba9UU7Xjq7vD9NgGeBkCU26LxhxWrkGPIykv8iIBL-iXRkgH0W8NQfeRUHfY80XgdDB_1x0qE2wOoCEX3nVmBi42loXilvk7oF-GpnNkQ1rRTCkr-ZNk"
+        
+    },
+    "body": {
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "2160"
+      },
+      "teamMemberId": "958323",
+      "requestDateTime": "2026-01-22T11:01:37.329+00:00"
+    },
+    "locationDetails": {
+      "groundAfterPickup": false,
+      "expressAfterPickup": true,
+      "cityCenterAccountNumber": "75200005",
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FIRST_OVERNIGHT",
+      "packagingType": "YOUR_PACKAGING",
+			"senseawareTagged": true,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "DCCNJWNX",
+            "",
+            ""
+          ],
+          "city": "FRISCO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75035",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "",
+          "company": {
+            "name": "Info"
+          },
+          "emailDetails": {
+            "emailAddress": "shipper@gmail.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "1735362782",
+                "extension": "123"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "DCCNJWNX",
+            "",
+            ""
+          ],
+          "city": "FRISCO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75035",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ac",
+          "company": {
+            "name": "info"
+          },
+          "emailDetails": {
+            "emailAddress": "rec@gmail.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "8826766992",
+                "extension": "123"
+              }
+            }
+          ]
+        }
+      },
+      "specialServicesRequested": null,
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "length": "1",
+            "width": "2",
+            "height": "3",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "12",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "1.00"
+          },
+          "dryIceWeight": {
+            "units": "KG",
+            "value": "1.00"
+          },
+          "batteryClassifications": [
+            "LITHIUM_ION_PACKED_WITH_EQUIPMENT"
+          ],
+          "customerReferences": [
+          ]
+        }
+      ],
+      "serviceDetail":{
+        "serviceName":"FedEx First Overnight®",
+        "serviceType":"FIRST_OVERNIGHT",
+        "description":"First Overnight"
+      },
+      "packagingDetail":{
+        "packagingType":"YOUR_PACKAGING",
+        "displayText":"Your Packaging"
+      }
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "DCCNJWNX",
+          "",
+          ""
+        ],
+        "city": "FRISCO",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75035",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "acbdjwd",
+        "company": {
+          "name": "INFO"
+        },
+        "emailDetails": {
+          "emailAddress": "cust@gmail.com"
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "1111111111",
+              "extension": "123"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    }
+}
+}   }

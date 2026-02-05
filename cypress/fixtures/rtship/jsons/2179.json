@@ -1,0 +1,124 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2179",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx First Overnight_ONE RATE_Adult_5_FEDEX_EXPRESS_Express Tube",
+      "testRequestJson" : "2179.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Tube",
+        "pkgCount" : "5",
+        "mpsDim" : [ {
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Contained in Equipment (UN3091, PI970)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "ONE RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14195 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

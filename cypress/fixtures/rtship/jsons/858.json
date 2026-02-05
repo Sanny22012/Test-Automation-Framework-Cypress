@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "858",
+      "testcasename" : "_Retail_EXPRESS_ORLA_NON_ACCOUNT_CASH_SKU_13978",
+      "testRequestJson" : "858.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "7830",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO204 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

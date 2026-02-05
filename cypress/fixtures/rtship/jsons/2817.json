@@ -1,0 +1,127 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2817",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CASH_POLAND_FedEx International Priority__Commodities___3_Express Large Box_",
+      "testRequestJson" : "2817.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "POLAND",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "OLSZTYN",
+        "phoneNumber" : "4699804371",
+        "state" : "OL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "10014",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Gift",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@395"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FedEx_Express",
+        "pkgSubType" : "Express Large Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Packed by FedEx, Damage Known"
+        } ],
+        "custval" : "2000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon Snow",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "10014",
+        "brokerCity" : "OLSZTYN",
+        "brokerCountry" : "POLAND",
+        "brokerState" : "OL"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312000000",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "linear",
+        "COM" : "Tokelau"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

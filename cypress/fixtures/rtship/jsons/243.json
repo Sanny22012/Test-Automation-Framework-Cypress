@@ -1,0 +1,88 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "243",
+      "testcasename" : "DE_Both_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_14060_BUSINESS_YOUR_Barrel/ Bucket/ Tube_Inspected by FedEx, Damage known_Ion Contained in Equipment (UN3481, PI967);Metal Contained in Equipment (UN3091, PI970) _FedEx First Overnight_STANDARD RATE",
+      "testRequestJson" : "243.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "5903 North W St",
+        "addressType" : "BUSINESS",
+        "city" : "Pensacola",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32505",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Barrel/ Bucket/ Tube",
+        "dim" : {
+          "length" : "5",
+          "width" : "5",
+          "height" : "6"
+        },
+        "wt" : "5",
+        "declVal" : "150",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Ion Contained in Equipment (UN3481, PI967)", "Metal Contained in Equipment (UN3091, PI970) " ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "No"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "merchandiseRequest" : [ {
+      "skuCd" : "14060",
+      "skuQty" : "20"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

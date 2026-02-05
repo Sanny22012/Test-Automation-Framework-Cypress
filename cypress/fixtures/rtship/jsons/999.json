@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "999",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CASH_SKU_680656",
+      "testRequestJson" : "999.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "680656",
+      "skuQty" : "2"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

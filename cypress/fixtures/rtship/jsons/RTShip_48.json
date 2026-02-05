@@ -1,0 +1,9 @@
+{
+    "testcaseid": "RTShip_48",
+    "testcasename": "Validate modify shipment functionality from shipment log for Domestic shipment",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "trcking_no":"794909609719",
+    "action": "new_login,add_Location,Modify_Domestic_Shipment",
+    "locationtype": "Office"
+}

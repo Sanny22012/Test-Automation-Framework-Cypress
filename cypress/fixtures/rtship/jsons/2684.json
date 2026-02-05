@@ -1,0 +1,115 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2684",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_Ivory Coast_FedEx International Economy_YOUR_Commodities_____Non-Standard Box",
+      "testRequestJson" : "2684.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Ivory Coast",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Abidjan",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Gift",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@262"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Non-Standard Box",
+        "dim" : {
+          "length" : "10",
+          "width" : "15",
+          "height" : "20"
+        },
+        "wt" : "10",
+        "declVal" : "200",
+        "custVal" : "480",
+        "paa" : "Packed by FedEx"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Abidjan",
+        "brokerCountry" : "Ivory Coast"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Ivory Coast",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Abidjan",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "gigabecquerels",
+        "COM" : "Haiti"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

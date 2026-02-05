@@ -1,0 +1,44 @@
+
+
+
+{
+    "createOpenShipment": {
+      "testcase": {
+        "tescaseid": "1",
+        "testcasename": "Validate UI text and functionality in payment tab of start shipment page",
+        "testRequestJson": "RTShip_payment.json"
+      },
+      "locationId": "DNEK",
+      "shipmentrequest": [
+        {
+          "payment": [
+            {
+              "type": "ACCOUNT",
+              "payor": "SHIPPER",
+              "accountNumber": 140844063            
+            }
+          ],
+          "recipient": [
+          ],
+          "hal": {           },
+          "packaging": {                     },
+          "specialServices": {                  },
+          "serviceRateOption": {          
+          },
+          "customer": {
+          },
+          "shipper": {          
+          }
+        }
+      ],
+      "merchandiseRequest": [
+       
+      ],
+      "discount": {
+      },
+      "expected": {
+        "id": ""
+      },
+      "action": "Verify_startshipmentpayment_UItext"
+    }
+  }

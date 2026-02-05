@@ -1,0 +1,133 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3079",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_THIRD PARTY_Liberia_FedEx International Priority__Commodities___3_Standard_",
+      "testRequestJson" : "3079.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Liberia",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Monrovia",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@657"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "9",
+          "mpsWidth" : "9",
+          "mpsHeight" : "9",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage Known"
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        } ],
+        "custval" : "1500"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Monrovia",
+        "brokerCountry" : "Liberia"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "cubic centimeters",
+        "COM" : "Turkey"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

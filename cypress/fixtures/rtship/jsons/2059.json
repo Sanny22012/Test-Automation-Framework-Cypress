@@ -1,0 +1,187 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2059",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_NON_ACCOUNT_CASH_FedEx 2Day_STANDARD RATE_Adult_9_YOUR_Shrink Wrapped",
+      "testRequestJson" : "2059.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RECP_HAL_FLG"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Shrink Wrapped",
+        "pkgCount" : "9",
+        "mpsDim" : [ {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "7",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "9",
+          "mpsHeight" : "6",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "7",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "9",
+          "mpsHeight" : "6",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "7",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "9",
+          "mpsHeight" : "6",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "7",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "9",
+          "mpsHeight" : "6",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "7",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

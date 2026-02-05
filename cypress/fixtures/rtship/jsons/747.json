@@ -1,0 +1,26 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "747",
+      "testcasename" : "_Retail_EXPRESS_OLVA_NON_ACCOUNT_CASH_SKU_13667",
+      "testRequestJson" : "747.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "13667",
+      "skuQty" : "5"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Other-please explain",
+        "discountReasonText" : "Text message for Other-please explain"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

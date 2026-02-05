@@ -1,0 +1,34 @@
+[
+    {
+        "RMA_ID": "5627659",
+        "Name": "poly-mailer"
+    },
+    
+    {
+        "RMA_ID": "5627650",
+        "Name": "Label Only"
+    },      
+    {
+        "RMA_ID": "5627684",
+        "Name": "FCR"
+    },
+    
+    {
+        "RMA_ID": "CTPR_0000000050",
+        "Name": "Pack&Return"
+    },
+    {
+        "RMA_ID": "5627650_1",
+        "Name": "LabelOnly & SimpleLabel"
+    },
+    {
+        "RMA_ID": "CTPR_0000000050",
+        "Name": "Pack & return - Simple Label"
+    },
+    {
+        "RMA_ID": "5627674",
+        "Name": "Poly + PKG Slip"
+    }
+    
+    
+]

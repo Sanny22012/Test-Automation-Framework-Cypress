@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "774",
+      "testcasename" : "_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_4369",
+      "testRequestJson" : "774.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "4369",
+      "skuQty" : "25"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "5",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

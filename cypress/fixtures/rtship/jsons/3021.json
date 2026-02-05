@@ -1,0 +1,134 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3021",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_THIRD PARTY_INDONESIA_FedEx International Economy__Document___3_Non-Standard_",
+      "testRequestJson" : "3021.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "INDONESIA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Jakarta",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "19120",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Other",
+        "describe" : "Des@599"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Non-Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "11",
+          "mpsHeight" : "12",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "12",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "300"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "19120",
+        "brokerCity" : "Jakarta",
+        "brokerCountry" : "INDONESIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "INDONESIA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Jakarta",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "19120",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "pieces",
+        "COM" : "British Indian Ocean Territory"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "testcases": [
+ {
+    "testcaseid" : "Inbound_Receive",
+    "jsonname" : "Inbound_Receive.json",
+    "testname" : "Inbound_Receive.Inbound_Edit_Receive_Package",
+    "action" : "login,add_Location,ParcelManagement,select_Inbound"
+  }
+  ]
+} 

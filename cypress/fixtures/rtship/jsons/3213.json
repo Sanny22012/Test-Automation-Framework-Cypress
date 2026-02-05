@@ -1,0 +1,114 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3213",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_RECIPIENT_IRELAND_FedEx International Priority_FEDEX_EXPRESS_Commodities_____Express 10kg Box",
+      "testRequestJson" : "3213.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "IRELAND, Republic Of",
+        "address1" : "Kilgariff",
+        "addressType" : "BUSINESS",
+        "city" : "Charlestown, Mayo",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@791"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express 10kg Box",
+        "dim" : { },
+        "wt" : "80",
+        "declVal" : "180",
+        "custVal" : "1000",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Charlestown, Mayo",
+        "brokerCountry" : "IRELAND"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Car",
+        "Quantity" : "2",
+        "UnitofMeasure" : "iridium content grams",
+        "COM" : "Jordan"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

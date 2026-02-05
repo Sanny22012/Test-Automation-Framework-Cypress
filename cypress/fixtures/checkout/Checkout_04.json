@@ -1,0 +1,56 @@
+{
+	"testcaseid": "Checkout_04",
+	"testcasename": "create shipment flow validation in checkout page",
+	"locationid": "DNEK",
+	"action": "login,login,add_Location,shipment",
+	"contactinfo": [{
+		"lastName": "FLastname",
+		"country": "United States of America",
+		"city": "Plano",
+		"address1": "7900 Legacy Dr",
+		"addressType": "Business",
+		"postalCode": "75024",
+		"siteName": "Productionlocation",
+		"firstName": "FFirstname",
+		"password": "Test1234$",
+		"phoneNumber": "4699804371",
+		"company": "FFedex",
+		"id": "Client_SiteMember_L3ProductionLocation",
+		"state": "TX",
+		"email": "3643173@fedex.com",
+		"username": "L3productionlocation"
+	}],
+	"recipientInfo": [{
+		"lastName": "FLastname",
+		"country": "United States of America",
+		"city": "Plano",
+		"address1": "7900 Legacy Dr",
+		"addressType": "Business",
+		"postalCode": "75024",
+		"siteName": "Productionlocation",
+		"firstName": "FFirstname",
+		"password": "Test1234$",
+		"phoneNumber": "4699804371",
+		"company": "FFedex",
+		"id": "Client_SiteMember_L3ProductionLocation",
+		"state": "TX",
+		"email": "3643173@fedex.com",
+		"username": "L3productionlocation"
+	}],
+	"paymentinfo": [{
+		"id": "Cash / Check / Credit Card"
+	}],
+	"packageinfo": [{
+		"id": "FedEx Express Packaging",
+		"packagetype": "Express Pak",
+		"weight": "10.00",
+		"value": "5",
+		"packedby": "Customer packed/ Prepacked "
+	}],
+	"deliveryOption": [{
+
+		"requestShipDate": "2020-03-24",
+		"deliveryType": "delivery",
+		"id": "PRIORITY_OVERNIGHT"
+	}]
+}

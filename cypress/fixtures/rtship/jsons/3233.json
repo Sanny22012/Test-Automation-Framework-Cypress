@@ -1,0 +1,116 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3233",
+      "testcasename" : "IN_Shipment_OLVA_ACCOUNT_SHIPPER_MALTA_FedEx International Priority_YOUR_Commodities_____Barrel/ Bucket/ Tube",
+      "testRequestJson" : "3233.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "MALTA",
+        "address1" : "4000 Luqa LQA ",
+        "addressType" : "BUSINESS",
+        "city" : "Luqa",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@811"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Barrel/ Bucket/ Tube",
+        "dim" : {
+          "length" : "10",
+          "width" : "5",
+          "height" : "5"
+        },
+        "wt" : "20",
+        "declVal" : "150",
+        "custVal" : "1000",
+        "paa" : "Customer packed/ Prepacked"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Luqa",
+        "brokerCountry" : "MALTA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "MALTA",
+        "address1" : "4000 Luqa LQA ",
+        "addressType" : "BUSINESS",
+        "city" : "Luqa",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "dose",
+        "COM" : "Guinea"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

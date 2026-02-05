@@ -1,0 +1,115 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3040",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_RECIPIENT_South Africa, Republic Of_FedEx International Priority_FEDEX_EXPRESS_Document_____Express Large Box",
+      "testRequestJson" : "3040.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "South Africa, Republic Of",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Bloubosrand",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "2188",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Gift",
+        "documenttype" : "Other",
+        "describe" : "Des@618"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Large Box",
+        "dim" : { },
+        "wt" : "40",
+        "declVal" : "150",
+        "custVal" : "250",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "2188",
+        "brokerCity" : "Bloubosrand",
+        "brokerCountry" : "South Africa, Republic Of"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "South Africa, Republic Of",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Bloubosrand",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "2188",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "linear meters",
+        "COM" : "Austria"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

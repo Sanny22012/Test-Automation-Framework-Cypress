@@ -1,0 +1,204 @@
+{
+    "locationId": "DNEK",
+    "documents": [{
+        "fileName": "150_Page.pdf",
+        "id": "150_PAGE_PDF"
+    }],
+    "contactinfo": [{
+        "lastName": "ALastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Siteamexcc",
+        "firstName": "AFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "AFedex",
+        "id": "Client_SiteMember_AmexCC2",
+        "state": "TX",
+        "email": "aswini.katta@atos.net",
+        "username": "L3AutoSiteamex2"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "Y"
+        },
+        {
+            "orderId": 2,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_SS_8.5x11SCP_SALMON_BW_ONE_LAN_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 3,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 4,
+            "docId": "150_PAGE_PDF",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 5,
+            "docId": "150_PAGE_PDF",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "productId": "CPMS_SS_8.5x11SCP_SALMON_BW_ONE_LAN_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 6,
+            "id": "select_PrintProperties",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_SS_8.5x11SCP_SALMON_BW_ONE_LAN_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 7,
+            "id": "select_FinishingOptions",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_SS_8.5x11SCP_SALMON_BW_ONE_LAN_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 8,
+            "id": "select_TabsAndPages",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 9,
+            "id": "add_to_cart",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 10,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 11,
+            "id": "pickup",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 12,
+            "delOptionId": "PICKUP_DATE_VALID",
+            "id": "pickup_Info",
+            "page": "PICKUP",
+            "recId": "Client_SiteMember_AmexCC"
+        },
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 13,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 14,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "STORED_CC"
+        },
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 15,
+            "docId": "150_PAGE_PDF",
+            "delOptionId": "PICKUP_DATE_VALID",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "STORED_CC",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_AmexCC"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "Credit Card",
+        "id": "STORED_CC",
+        "type": "Credit Card"
+    }],
+    "id": "TC_286",
+    "recipientInfo": [{
+        "lastName": "ALastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Siteamexcc",
+        "firstName": "AFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "AFedex",
+        "id": "Client_SiteMember_AmexCC",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestPickupDate": "2020-01-24",
+        "center": "0798",
+        "deliveryType": "pick",
+        "id": "PICKUP_DATE_VALID",
+        "requestPickupTime": "2:00 PM"
+    }],
+    "desc": "286.Upload pdf,shipping as pickup in center,order submission with SavedAmericanExpress,review the order in OTP and PPA.",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Landscape ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Salmon (24 lb.)",
+                "type": "Standard Color Papers"
+            },
+            "color": "Black & White",
+            "printPerPage": "One",
+            "sides": "Single-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {
+            "holePunching": "None",
+            "binding": {
+                "type": "Coil",
+                "frontBindingCover": {
+                    "paper": "Frosted Cover ",
+                    "type": "Standard"
+                },
+                "backBindingCover": {
+                    "paper": "None",
+                    "type": "Standard"
+                }
+            }
+        },
+        "tabs": [{
+            "isItalics": "Yes",
+            "size": "14pt",
+            "isUnderline": "No",
+            "start": "99",
+            "end": "99",
+            "line2": "Syntel Inc",
+            "line1": "FedEx1",
+            "isBold": "No",
+            "font": "Arial"
+        },
+        {
+            "isItalics": "Yes",
+            "size": "12pt",
+            "isUnderline": "Yes",
+            "start": "120",
+            "end": "120",
+            "line2": "Syntel Inc",
+            "line1": "FedEx2",
+            "isBold": "No",
+            "font": "Times New Roman"
+        }],
+        "id": "CPMS_SS_8.5x11SCP_SALMON_BW_ONE_LAN_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_NO_COVER_PUN_NONE",
+        "product_Name": "Multi Sheet",
+        "blankSheet": []
+    }]
+}

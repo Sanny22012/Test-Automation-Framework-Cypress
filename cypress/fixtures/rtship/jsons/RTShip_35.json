@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_35",
+    "testcasename": "HalEntry_E2E_Flow_(Ground Error validation, Edit Shelf and Label, Post HAL, Duplicate Check ",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,HalEntry_E2E_Flow",
+    "locationtype": "Office"
+  }

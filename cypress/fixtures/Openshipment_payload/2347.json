@@ -1,0 +1,496 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "ERIK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "13.71.2-A16-BETA"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-12-18T09:04:32.345+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": false,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "ERIK",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_2_DAY_AM",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Road",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ShipperFirst ShipperLast",
+          "company": {
+            "name": "Comp INC."
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699807456",
+                "extension": "4567"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "7900 Legacy Drive",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "9874561230",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_2_DAY_AM",
+        "serviceName": "FedEx 2Day AM",
+        "description": "2DAY AM"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "10",
+            "width": "10",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "30.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "10",
+            "width": "10",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "60",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "40.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "15",
+            "width": "15",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "65",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "65.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "10",
+            "width": "10",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "15",
+            "width": "15",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "80",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "REFUSED_INSPECTION_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "40",
+            "width": "10",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "20.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "35",
+            "width": "25",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "REFUSED_INSPECTION_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "10",
+            "width": "20",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "40",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "20.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "STANDARD_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Road",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": "abc@xyz.com"
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "5312231552",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

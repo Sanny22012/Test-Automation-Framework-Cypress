@@ -1,0 +1,108 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2334",
+      "testcasename" : "DE_Shipment_EXPRESS_DFWD_NON_ACCOUNT_CASH_FedEx Home Delivery_STANDARD RATE_Adult_3_YOUR_Standard",
+      "testRequestJson" : "2334.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "8100 Memorial Ln",
+        "address2" : "Apt 1025",
+        "addressType" : "RESIDENTIAL",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Small Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "70",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "8",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Home Delivery",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Drivers",
+        "shipperReference" : {
+          "reference" : "Ref123",
+          "invoiceNumber" : "Ship123",
+          "poNumber" : "PO123",
+          "deptNumber" : "Ref123"
+        },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

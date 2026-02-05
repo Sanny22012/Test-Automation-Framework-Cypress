@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "933",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CHECK_SKU_14013",
+      "testRequestJson" : "933.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "14013",
+      "skuQty" : "25"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "5",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

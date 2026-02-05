@@ -1,0 +1,129 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2071",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_ACCOUNT_SHIPPER_FedEx Priority Overnight_STANDARD RATE_Adult_3_YOUR_Luggage",
+      "testRequestJson" : "2071.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Luggage",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "9",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "8",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            },
+            "mpsDryIce" : {
+              "mpsDryIceWt" : "2"
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "9",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            },
+            "mpsDryIce" : {
+              "mpsDryIceWt" : "2"
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "9",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "7",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            },
+            "mpsDryIce" : {
+              "mpsDryIceWt" : "2"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

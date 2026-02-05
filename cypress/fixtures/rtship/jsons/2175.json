@@ -1,0 +1,92 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2175",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx First Overnight_ONE RATE_Adult_3_FEDEX_EXPRESS_Express Pak",
+      "testRequestJson" : "2175.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Medium Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "ONE RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14191 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

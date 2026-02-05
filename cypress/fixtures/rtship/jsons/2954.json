@@ -1,0 +1,141 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2954",
+      "testcasename" : "IN_Shipment_ERIK_ACCOUNT_SHIPPER_HUNGARY_FedEx International Priority__Document___4_Standard_",
+      "testRequestJson" : "2954.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "HUNGARY",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Budapest",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1185",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@532"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        }, {
+          "mpsLength" : "11",
+          "mpsWidth" : "11",
+          "mpsHeight" : "11",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "12",
+          "mpsWidth" : "12",
+          "mpsHeight" : "12",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "13",
+          "mpsWidth" : "13",
+          "mpsHeight" : "13",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "250"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "1185",
+        "brokerCity" : "Budapes",
+        "brokerCountry" : "HUNGARY"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "HUNGARY",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Budapest",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1185",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "cubic feet",
+        "COM" : "Honduras"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

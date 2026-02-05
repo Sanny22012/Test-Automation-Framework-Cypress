@@ -1,0 +1,115 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2756",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CASH_Thailand_FedEx International First_FEDEX_EXPRESS_Commodities_____Express 10kg Box",
+      "testRequestJson" : "2756.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Thailand",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Phuket",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "83110",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@334"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express 10kg Box",
+        "dim" : { },
+        "wt" : "30",
+        "declVal" : "100",
+        "custVal" : "1000",
+        "paa" : "Customer packed/ Prepacked"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International First",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon Snow",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "83110",
+        "brokerCity" : "Phuket",
+        "brokerCountry" : "Thailand"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312000000",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "gross lines",
+        "COM" : "Bouvet Island"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

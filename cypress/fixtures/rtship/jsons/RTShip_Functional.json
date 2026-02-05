@@ -1,0 +1,9 @@
+{
+    "testcases": [
+        {
+            "testcaseid": "RTShip_34",
+            "jsonname": "RTShip_34.json",
+            "testname": "Accept-Premetered Flow Dom_Exp_SPS & DOM_Ground_SPS"
+        }
+    ]
+}

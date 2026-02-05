@@ -1,0 +1,394 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "ERIK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.076.1"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-04-16T04:47:05.205+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": true,
+    "sameShipperAndCustomer": false,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "ERIK",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "INTERNATIONAL_ECONOMY",
+      "documentDescription": "OTHER-Des@603",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ShipperFirst ShipperLast",
+          "company": {
+            "name": "Comp INC."
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699807456",
+                "extension": "4567"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "Airport",
+            "",
+            ""
+          ],
+          "city": "EUA ISLAND",
+          "postalCode": "",
+          "countryCode": "TO",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "SOLD",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "CPT",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "BA",
+            "customsValue": {
+              "amount": "1000.00",
+              "currency": "USD"
+            },
+            "description": "football",
+            "name": "DOCUMENTS",
+            "numberOfPieces": 4,
+            "quantity": "2",
+            "quantityUnits": "Cubic Feet",
+            "unitPrice": {
+              "amount": 500,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "200.00"
+            },
+            "harmonizedCode": null,
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": null
+          }
+        ],
+        "documentContent": "DOCUMENTS_ONLY",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "RECIPIENT",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "1000",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 SW 87th Ave",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "INTERNATIONAL_ECONOMY",
+        "serviceName": "FedEx International Economy",
+        "description": "International Economy"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "10",
+            "width": "20",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "SHRINK_WRAPPED"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "10",
+            "width": "20",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "SHRINK_WRAPPED"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "10",
+            "width": "20",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "SHRINK_WRAPPED"
+        },
+        {
+          "dimensions": {
+            "height": "15",
+            "length": "10",
+            "width": "20",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_OFFICE",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "SHRINK_WRAPPED"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "Airport",
+          null,
+          null
+        ],
+        "city": "EUA ISLAND",
+        "postalCode": "",
+        "countryCode": "TO",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "RecpFirst RecpLast",
+        "company": {
+          "name": "Recp Comp"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804371",
+              "extension": "1234"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

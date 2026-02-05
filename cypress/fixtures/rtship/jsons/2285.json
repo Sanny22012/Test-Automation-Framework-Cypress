@@ -1,0 +1,151 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2285",
+      "testcasename" : "DE_Shipment_EXPRESS_DFWD_NON_ACCOUNT_CHECK_FedEx Standard Overnight_STANDARD RATE_No_6_YOUR_Shrink Wrapped",
+      "testRequestJson" : "2285.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "7000 W Post Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Las Vegas",
+        "phoneNumber" : "4699804371",
+        "state" : "NV",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "89113",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Shrink Wrapped",
+        "pkgCount" : "6",
+        "mpsDim" : [ {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "1500",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "1200",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Contained in Equipment (UN3091, PI970)"
+            }
+          }
+        }, {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "1000",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "800",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "750",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "1",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "500",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Contained in Equipment (UN3091, PI970)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Standard Overnight",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3045",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_THIRD PARTY_NIGERIA_FedEx International Economy__Document___2_Unpackaged Parts_",
+      "testRequestJson" : "3045.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "NIGERIA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Ado-Ekiti",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Gift",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@623"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Unpackaged Parts",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection, Damage Known"
+        }, {
+          "mpsLength" : "9",
+          "mpsWidth" : "9",
+          "mpsHeight" : "9",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        } ],
+        "custval" : "150"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Ado-Ekiti",
+        "brokerCountry" : "NIGERIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "NIGERIA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Ado-Ekiti",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "kilowatt hours",
+        "COM" : "Antigua"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

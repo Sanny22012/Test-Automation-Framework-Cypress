@@ -1,0 +1,230 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "10.094.0"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2024-11-06T10:21:46.813+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": true,
+    "sameShipperAndCustomer": true,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_2_DAY",
+      "packagingType": "FEDEX_PAK",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804372",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "5062 Main St",
+            "",
+            ""
+          ],
+          "city": "FRISCO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75033",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": ""
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "HOLD_AT_LOCATION",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          },
+          {
+            "specialServiceType": "FEDEX_ONE_RATE",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": {
+          "locationId": "ADSKI",
+          "address": {
+            "streetLines": [
+              "5062 Main St",
+              ""
+            ],
+            "city": "Frisco",
+            "stateOrProvinceCode": "TX",
+            "postalCode": "75033",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "company": {
+            "name": "FedEx Office Print & Ship Center"
+          },
+          "phoneNumber": {
+            "phoneNumber": {
+              "number": "2147051797"
+            }
+          },
+          "displayName": "FedEx Office Print & Ship Center",
+          "locationType": null
+        },
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_2_DAY",
+        "serviceName": "FedEx 2Day",
+        "description": "2Day"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_PAK",
+        "displayText": "FedEx Pak"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "35.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_PAK"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": "abc@xyz.com"
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

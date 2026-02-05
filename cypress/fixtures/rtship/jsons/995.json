@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "995",
+      "testcasename" : "_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_201235",
+      "testRequestJson" : "995.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "10126",
+      "skuQty" : "10"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "5",
+        "discountReason" : "Other-please explain"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

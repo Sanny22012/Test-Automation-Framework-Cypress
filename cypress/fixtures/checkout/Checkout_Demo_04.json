@@ -1,0 +1,42 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_04",
+      "testcasename": "Verify Enter Multiple Promo and Cust Satisfaction then tender"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "250",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0002",
+        "skuQty": "200"
+      },
+      {
+        "skuCd": "0009",
+        "skuQty": "100"
+      }   
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Multiple_promo,Pay_btn_click,Payby_Cash,Cash_modal_drawer_asert,Transaction_sum_chkot",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021030401571"
+  }
+}

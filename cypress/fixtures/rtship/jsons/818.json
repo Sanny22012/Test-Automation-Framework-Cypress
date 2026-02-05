@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "818",
+      "testcasename" : "_Retail_EXPRESS_ORLA_NON_ACCOUNT_CASH_SKU_50533",
+      "testRequestJson" : "818.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "50533",
+      "skuQty" : "5"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Other-please explain"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

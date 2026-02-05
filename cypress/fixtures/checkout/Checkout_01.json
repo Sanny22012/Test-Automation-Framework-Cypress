@@ -1,0 +1,7 @@
+{
+    "testcaseid":"Checkout_01",
+    "testcasename":"Validate sku functionality in checkout page",
+    "locationid":"DNEK",
+    "sku":"0001",
+    "action":"login,sku_validation"
+}

@@ -1,0 +1,111 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3116",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_ARGENTINA_FedEx International Priority_FEDEX_EXPRESS_Document_____Express Pak",
+      "testRequestJson" : "3116.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "ARGENTINA",
+        "address1" : "1106",
+        "addressType" : "BUSINESS",
+        "city" : "Buenos Aires, Buenos Aires",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@694"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Pak",
+        "dim" : { },
+        "wt" : "10",
+        "declVal" : "40",
+        "custVal" : "60",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Buenos Aires, Buenos Aires",
+        "brokerCountry" : "ARGENTINA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "ARGENTINA",
+        "address1" : "1106",
+        "addressType" : "BUSINESS",
+        "city" : "Buenos Aires, Buenos Aires",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "milliliters",
+        "COM" : "St. Christopher"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

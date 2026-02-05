@@ -1,0 +1,88 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "123",
+      "testcasename" : "DE_Both_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_50869_BUSINESS_YOUR_Ice Chests/ Coolers_Inspected by FedEx_Ion Packed with Equipment (UN3481, PI966) ;Metal Packed with Equipment (UN3091, PI969)_FedEx First Overnight_STANDARD RATE",
+      "testRequestJson" : "123.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "28000 Five M Center Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Romulus",
+        "phoneNumber" : "4699804371",
+        "state" : "MI",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "48174",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Ice Chests/ Coolers",
+        "dim" : {
+          "length" : "5",
+          "width" : "5",
+          "height" : "6"
+        },
+        "wt" : "5",
+        "declVal" : "150",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Ion Packed with Equipment (UN3481, PI966) ", "Metal Packed with Equipment (UN3091, PI969)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "No"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "merchandiseRequest" : [ {
+      "skuCd" : "50869",
+      "skuQty" : "20"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

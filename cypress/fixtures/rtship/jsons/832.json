@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "832",
+      "testcasename" : "_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_50655",
+      "testRequestJson" : "832.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "50655",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

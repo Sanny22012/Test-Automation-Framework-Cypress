@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "923",
+      "testcasename" : "_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_14018",
+      "testRequestJson" : "923.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "677745",
+      "skuQty" : "10"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO220 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

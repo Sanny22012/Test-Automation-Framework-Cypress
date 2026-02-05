@@ -1,0 +1,45 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_001",
+      "testname": "Verify Entering valid and invalid SKU to the cart"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0002",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0001",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0001",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ], 
+	"action": "add_Location,Empty_cart",                 
+    "action_1": "New_login,add_Location,Empty_cart,add_MutlipleRetailitem",
+        "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022201254"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3199",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_SHIPPER_GUADELOUPE_FedEx International Economy__Commodities___2_Express Medium Box_",
+      "testRequestJson" : "3199.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "GUADELOUPE",
+        "address1" : "Morne Mamiel",
+        "addressType" : "BUSINESS",
+        "city" : "Les Abymes, Guadeloupe",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@777"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Medium Box",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "30",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Les Abymes, Guadeloupe",
+        "brokerCountry" : "GUADELOUPE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "GUADELOUPE",
+        "address1" : "Morne Mamiel",
+        "addressType" : "BUSINESS",
+        "city" : "Les Abymes, Guadeloupe",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "linear yards",
+        "COM" : "Liechtenstein"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Free Carrier",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

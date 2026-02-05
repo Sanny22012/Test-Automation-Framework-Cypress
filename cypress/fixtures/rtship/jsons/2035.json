@@ -1,0 +1,136 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2035",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_ACCOUNT_RECIPIENT_FedEx 2Day_STANDARD RATE_4_YOUR_Standard",
+      "testRequestJson" : "2035.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "Business",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "6",
+          "mpsHeight" : "7",
+          "mpsWeight" : "100",
+          "mpsDeclVal" : "200",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Packed with Equipment (UN3481, PI966)"
+            }
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Packed with Equipment (UN3481, PI966)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14184 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Drivers",
+        "shipperReference" : {
+          "invoiceNumber" : "Ship123",
+          "poNumber" : "PO123"
+        },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

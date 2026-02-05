@@ -1,0 +1,6 @@
+{
+    "testcaseid":"RTShip_23",
+    "testcasename":"Verify International HAL Postal code aware",
+    "locationid":"DNEK",
+    "action":"login,add_Location,verify_International_HAL"
+}

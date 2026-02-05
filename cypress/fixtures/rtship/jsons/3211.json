@@ -1,0 +1,138 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3211",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_SHIPPER_ICELAND_FedEx International Economy__Commodities___4_Barrel/ Bucket/ Tube_",
+      "testRequestJson" : "3211.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "ICELAND",
+        "address1" : "235 keflavikurflugvollur",
+        "addressType" : "BUSINESS",
+        "city" : "Keflavik",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@789"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Barrel/ Bucket/ Tube",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "5",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "40",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "8",
+          "mpsHeight" : "5",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "40",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "7",
+          "mpsHeight" : "8",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx, Damage known"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "6",
+          "mpsHeight" : "7",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Keflavik",
+        "brokerCountry" : "ICELAND"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "ICELAND",
+        "address1" : "235 keflavikurflugvollur",
+        "addressType" : "BUSINESS",
+        "city" : "Keflavik",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "jewels",
+        "COM" : "Kazakhstan"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

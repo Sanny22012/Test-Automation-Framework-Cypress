@@ -1,0 +1,380 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.10"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-01-24T08:32:16.901+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": true,
+    "sameShipperAndCustomer": false,
+    "locationDetails": {
+      "groundAfterPickup": false,
+      "expressAfterPickup": false,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_INTERNATIONAL_PRIORITY",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14182 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ShipperFirst ShipperLast",
+          "company": {
+            "name": "Comp INC."
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "4567"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "Airport",
+            "",
+            ""
+          ],
+          "city": "BASSE POINTE",
+          "postalCode": "",
+          "countryCode": "MQ",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "SAMPLE",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "FCA",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "LI",
+            "customsValue": {
+              "amount": "1320.00",
+              "currency": "USD"
+            },
+            "description": "car",
+            "name": "NON_DOCUMENTS",
+            "numberOfPieces": 3,
+            "quantity": "1",
+            "quantityUnits": "Millipascals",
+            "unitPrice": {
+              "amount": 1320,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "40.00"
+            },
+            "harmonizedCode": "8708.99.97.28",
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": null
+          }
+        ],
+        "documentContent": "NON_DOCUMENTS",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "RECIPIENT",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "1320",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 SW 87th Ave",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [
+        {
+          "shippingDocumentTypes": "COMMERCIAL_INVOICE",
+          "shippingDocumentSpecDetail": {
+            "documentFormat": {
+              "imageType": "PDF",
+              "stockType": "PAPER_LETTER",
+              "localization": {
+                "languageCode": "en",
+                "localeCode": "EN"
+              }
+            }
+          },
+          "numberOfCopiesRequired": 4
+        }
+      ],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_INTERNATIONAL_PRIORITY",
+        "serviceName": "FedEx International Priority",
+        "description": "International Priority EOD (IP EOD)"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "10",
+            "width": "4",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "40",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "NON_STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "10",
+            "width": "8",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "REFUSED_INSPECTION_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "NON_STANDARD_BOX"
+        },
+        {
+          "dimensions": {
+            "height": "10",
+            "length": "15",
+            "width": "10",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "NON_STANDARD_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "Airport",
+          null,
+          null
+        ],
+        "city": "BASSE POINTE",
+        "postalCode": "",
+        "countryCode": "MQ",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "RecpFirst RecpLast",
+        "company": {
+          "name": "Recp Comp"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804371",
+              "extension": "1234"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

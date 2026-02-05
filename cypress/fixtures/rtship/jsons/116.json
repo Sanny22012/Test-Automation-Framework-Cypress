@@ -1,0 +1,93 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "116",
+      "testcasename" : "DE_Both_OFFICE_ERIK_NON_ACCOUNT_CASH_SKU_50671_BUSINESS_RATE_HAL_FLG_YOUR_Auto Bumpers_Inspected by FedEx_Metal Packed with Equipment (UN3091, PI969)_FedEx Express Saver_STANDARD RATE",
+      "testRequestJson" : "116.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RATE_HAL_FLG"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Auto Bumpers",
+        "dim" : {
+          "length" : "5",
+          "width" : "5",
+          "height" : "6"
+        },
+        "wt" : "5",
+        "declVal" : "900",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Express Saver",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "merchandiseRequest" : [ {
+      "skuCd" : "50671",
+      "skuQty" : "25"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

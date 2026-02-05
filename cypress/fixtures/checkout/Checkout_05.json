@@ -1,0 +1,7 @@
+{
+    "testcaseid":"Checkout_05",
+    "testcasename":"Validate card address verification popup in checkout page",
+    "locationid":"DNEK",
+    "sku":"0001",
+    "action":"login,add_Location,verify_cardaddress"
+}

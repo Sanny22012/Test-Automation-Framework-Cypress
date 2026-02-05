@@ -1,0 +1,9 @@
+node_modules
+cypress/fixtures/rtship/Env_RTShip.json
+mochawesome-report
+cypress/output
+cypress/screenshots
+allure-results
+allure-report
+New folder
+

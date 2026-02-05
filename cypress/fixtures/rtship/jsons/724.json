@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "724",
+      "testcasename" : "_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_201235",
+      "testRequestJson" : "724.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "9819",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO220 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

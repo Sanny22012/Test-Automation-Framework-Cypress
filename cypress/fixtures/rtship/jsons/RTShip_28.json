@@ -1,0 +1,31 @@
+{
+  "testcaseid": "RTShip_28",
+  "testcasename": "Validate Express Dashboard functionality",
+  "locationid": "DFWD",
+  "name": "Baranitharan",
+  "action": "login,add_Location,checkLocation_Express_Office,validate_Dashboard",
+  "weekdays": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "locationtype": "Express"
+}

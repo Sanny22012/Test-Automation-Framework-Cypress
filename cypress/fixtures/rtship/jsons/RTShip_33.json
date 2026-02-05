@@ -1,0 +1,42 @@
+{
+	"testcaseid": "RTShip_33",
+	"testcasename": "perfrom create shipment with hal in start shipment page",
+	"username": "",
+	"password": "",
+	"locationid": "DNEK",
+	"action": "login,add_Location,Start_Shipment",
+	"paymentinfo": [{
+		"id": "Cash / Check / Credit Card"
+	}],
+	"recipientInfo": [{
+
+		"lastName": "FLastname",
+		"country": "United States of America",
+		"city": "Plano",
+		"address1": "7900 Legacy Dr",
+		"addressType": "Business",
+		"postalCode": "75024",
+		"siteName": "Productionlocation",
+		"firstName": "FFirstname",
+		"password": "Test1234$",
+		"phoneNumber": "4699804371",
+		"company": "FFedex",
+		"id": "Client_SiteMember_L3ProductionLocation",
+		"state": "TX",
+		"email": "3643173@fedex.com",
+		"username": "L3productionlocation",
+		"residence": "N",
+		"phoneExt": "",
+		"address2": "",
+        "address3": "",
+        "Holdatlocation":"Y"
+    }],
+    "deliveryOption": [{
+        "requestPickupDate": "2019-10-25",
+        "center": "0798",
+        "deliveryType": "pick",
+        "id": "PICKUP_DATE_VALID",
+        "requestPickupTime": "2:00 PM"
+    }]
+
+}

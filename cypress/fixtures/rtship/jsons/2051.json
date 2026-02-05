@@ -1,0 +1,183 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2051",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_FedEx Priority Overnight_STANDARD RATE_Adult_10_YOUR_Standard",
+      "testRequestJson" : "2051.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "5062 Main St",
+        "addressType" : "BUSINESS",
+        "city" : "Frisco",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75033",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "10",
+        "mpsDim" : [ {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+            
+            }
+          }
+        , {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No"
+            }
+          }
+        , {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+            }
+          }
+        , {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+          }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+            }
+          }
+        , {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+            "specialHandling" : "No"
+            }
+          }
+        ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "No Signature Required"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

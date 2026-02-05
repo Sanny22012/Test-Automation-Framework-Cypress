@@ -1,0 +1,84 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "159",
+      "testcasename" : "DE_Both_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_39985_BUSINESS_YOUR_Luggage_Inspected by FedEx, Damage known_1_FedEx Priority Overnight_STANDARD RATE",
+      "testRequestJson" : "159.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "5062 Main St",
+        "addressType" : "BUSINESS",
+        "city" : "Frisco",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75033",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Luggage",
+        "dim" : {
+          "length" : "5",
+          "width" : "5",
+          "height" : "6"
+        },
+        "wt" : "5",
+        "declVal" : "700",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "merchandiseRequest" : [ {
+      "skuCd" : "39985",
+      "skuQty" : "3"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

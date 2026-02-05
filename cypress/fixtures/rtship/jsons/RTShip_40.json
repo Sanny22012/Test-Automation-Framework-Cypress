@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_40",
+    "testcasename": "HalFlow_Inventory Log Validation(Extending the Expiry date)",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,HalEntry_InventoryLogValidation_ExtendExpiryDate",
+    "locationtype": "Office"
+  }

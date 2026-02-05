@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "942",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CASH_SKU_14029",
+      "testRequestJson" : "942.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "14029",
+      "skuQty" : "20"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO204 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

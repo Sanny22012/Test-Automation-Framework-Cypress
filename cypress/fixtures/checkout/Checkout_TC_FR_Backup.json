@@ -1,0 +1,197 @@
+{
+  "testcases": [
+    {
+      "testcaseid": "FR_01_Exp_Pack_Ship_Acc.json",
+      "testname": "Express Package paid by sender account",
+      "jsonname": "FR_01_Exp_Pack_Ship_Acc.json"
+  },
+  {
+      "testcaseid": "FR_02_Exp_Pack_Ship_Acc_Rfnd.json",
+      "testname": "Express Package paid by sender account and stop the shipment and refund the shipment",
+      "jsonname": "FR_02_Exp_Pack_Ship_Acc_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_03_Exp_Pack_Rcpnt_Acc.json",
+      "testname": "Express Package paid by recipient account",
+      "jsonname": "FR_03_Exp_Pack_Rcpnt_Acc.json"
+  },
+  {
+      "testcaseid": "FR_04_Exp_Pack_Rcpnt_Acc_rfnd.json.json",
+      "testname": "Express Package paid by recipient account and stop the shipment and refund the shipment",
+      "jsonname": "FR_04_Exp_Pack_Rcpnt_Acc_rfnd.json.json"
+  },
+  {
+      "testcaseid": "FR_05_Exp_Pack_TRD_PRTY_Acc.json",
+      "testname": "Express Package paid by third party account",
+      "jsonname": "FR_05_Exp_Pack_TRD_PRTY_Acc.json"
+  },
+  {
+      "testcaseid": "FR_06_Exp_Pack_TRD_PRTY_Acc_Rfnd.json",
+      "testname": "Express Package paid by third party account and stop the shipment and refund the shipment",
+      "jsonname": "FR_06_Exp_Pack_TRD_PRTY_Acc_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_07_Exp_Pack_CASH.json",
+      "testname": "Express Package paid by CASH with no change",
+      "jsonname": "FR_07_Exp_Pack_CASH.json"
+  },
+  {
+      "testcaseid": "FR_08_Exp_Pack_CASH_Rfnd.json",
+      "testname": "Express Package paid by CASH with no change due and stop the shipment and refund the shipment",
+      "jsonname": "FR_08_Exp_Pack_CASH_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_09_Exp_Pack_CHECK.json",
+      "testname": "Express Package paid by Check",
+      "jsonname": "FR_09_Exp_Pack_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_10_Exp_Pack_CHECK_Rfnd.json",
+      "testname": "Express Package paid by Check and stop the shipment and refund the shipment",
+      "jsonname": "FR_10_Exp_Pack_CHECK_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_11_Grnd_Pack_Ship_Acc.json",
+      "testname": "Ground Package paid by sender account",
+      "jsonname": "FR_11_Grnd_Pack_Ship_Acc.json"
+  },
+  {
+      "testcaseid": "FR_12_Grnd_Pack_Ship_Acc_Rfnd.json",
+      "testname": "Ground Package paid by sender account and stop the shipment and refund the shipment",
+      "jsonname": "FR_12_Grnd_Pack_Ship_Acc_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_13_Grnd_Pack_Rcpnt_Acc_rfnd.json.json",
+      "testname": "Ground Package paid by recipient account",
+      "jsonname": "FR_13_Grnd_Pack_Rcpnt_Acc_rfnd.json.json"
+  },
+  {
+      "testcaseid": "FR_14_Grnd_Pack_Rcpnt_Acc.json",
+      "testname": "Ground Package paid by recipient account and stop the shipment and refund the shipment",
+      "jsonname": "FR_14_Grnd_Pack_Rcpnt_Acc.json"
+  },
+  {
+      "testcaseid": "FR_15_Grnd_Pack_TRD_PRTY_Acc.json",
+      "testname": "Ground Package paid by third party account",
+      "jsonname": "FR_15_Grnd_Pack_TRD_PRTY_Acc.json"
+  },
+  {
+      "testcaseid": "FR_16_Grnd_Pack_TRD_PRTY_Acc_Rfnd.json",
+      "testname": "Ground Package paid by third party account and stop the shipment and refund the shipment",
+      "jsonname": "FR_16_Grnd_Pack_TRD_PRTY_Acc_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_17_Grnd_Pack_CASH.json",
+      "testname": "Ground Package paid by CASH",
+      "jsonname": "FR_17_Grnd_Pack_CASH.json"
+  },
+  {
+      "testcaseid": "FR_18_Grnd_Pack_CASH_Rfnd.json",
+      "testname": "Ground Package paid by CASH and stop the shipment and refund the shipment",
+      "jsonname": "FR_18_Grnd_Pack_CASH_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_19_Grnd_Pack_CHECK.json",
+      "testname": "Ground Package paid by Check",
+      "jsonname": "FR_19_Grnd_Pack_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_20_Grnd_Pack_CHECK_Rfnd.json",
+      "testname": "Ground Package paid by Check and stop the shipment and refund the shipment",
+      "jsonname": "FR_20_Grnd_Pack_CHECK_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_21_Grnd_Pack_CHECK_Intrln.json",
+      "testname": "Interline Package paid by Cash",
+      "jsonname": "FR_21_Grnd_Pack_CHECK_Intrln.json"
+  },
+  {
+      "testcaseid": "FR_22_Exp_Pack_CASH_Intrln.json",
+      "testname": "Interline Package paid by Check",
+      "jsonname": "FR_22_Exp_Pack_CASH_Intrln.json"
+  },
+  {
+      "testcaseid": "FR_23_Rtl_Itm_CASH_NoChng.json",
+      "testname": "Retail Item Paid by Cash with no change due",
+      "jsonname": "FR_23_Rtl_Itm_CASH_NoChng.json"
+  },
+  {
+      "testcaseid": "FR_24_Rtl_Itm_CHECK.json",
+      "testname": "Retail Item Paid by Check",
+      "jsonname": "FR_24_Rtl_Itm_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_25_5_Rtl_Itm_CHECK.json",
+      "testname": "5 Retail Item Paid by Check",
+      "jsonname": "FR_25_5_Rtl_Itm_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_26_Cust_Sat_Cash_NoChange.json",
+      "testname": "Retail Item With Customer Satisfaction Discount and Paid by Cash with no change due",
+      "jsonname": "FR_26_Cust_Sat_Cash_NoChange.json"
+  },
+  {
+      "testcaseid": "FR_27_Cust_Sat_CHECK.json",
+      "testname": "Retail Item With Customer Satisfaction Discount and Paid by Check",
+      "jsonname": "FR_27_Cust_Sat_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_29_Discount_Cash_NoChange.json",
+      "testname": "Retail Item With Coupon Discount and Paid by Cash with no change due",
+      "jsonname": "FR_29_Discount_Cash_NoChange.json"
+  },
+  {
+      "testcaseid": "FR_30_Discount_CHECK.json",
+      "testname": "Retail Item With Coupon Discount and Paid by Check",
+      "jsonname": "FR_30_Discount_CHECK.json"
+  },
+  {
+      "testcaseid": "FR_31_Check_5rtl_Item_Rfnd.json",
+      "testname": "5 Retail Item Paid by Check, refund 5 items",
+      "jsonname": "FR_31_Check_5rtl_Item_Rfnd.json"
+  },
+  {
+      "testcaseid": "FR_32_CASH_5rtl_Item_1_Rfnd.json",
+      "testname": "5 Retail Item Paid by Cash, refund 1 item",
+      "jsonname": "FR_32_CASH_5rtl_Item_1_Rfnd.json"
+  },
+  {
+    "testcaseid": "FR_34_Cust_Sat_Cash_Change.json",
+    "testname": "Cust_Sat_Cash_Change",
+    "jsonname": "FR_34_Cust_Sat_Cash_Change.json"
+},
+{
+    "testcaseid": "FR_33_Discount_Cash_Change.json",
+    "testname": "Discount_Cash_Change",
+    "jsonname": "FR_33_Discount_Cash_Change.json"
+},
+{
+    "testcaseid": "FR_35_Rtl_Itm_CASH_Chng.json",
+    "testname": "Rtl_Itm_CASH_Chng",
+    "jsonname": "FR_35_Rtl_Itm_CASH_Chng.json"
+},
+{
+    "testcaseid": "FR_39_Exp_Pack_CASH_change_rfnd.json",
+    "testname": "FR_39_Exp_Pack_CASH_change_rfnd",
+    "jsonname": "FR_39_Exp_Pack_CASH_change_rfnd.json"
+  },
+  {
+    "testcaseid": "FR_38_Exp_Pack_CASH_change.json",
+    "testname": "FR_38_Exp_Pack_CASH_change",
+    "jsonname": "FR_38_Exp_Pack_CASH_change.json"
+  },
+  {
+    "testcaseid": "FR_37_Grnd_Pack_CASH_changeRfnd.json",
+    "testname": "FR_37_Grnd_Pack_CASH_changeRfnd",
+    "jsonname": "FR_37_Grnd_Pack_CASH_changeRfnd.json"
+  },
+  {
+    "testcaseid": "FR_36_Grnd_Pack_CASH_Change.json",
+    "testname": "FR_36_Grnd_Pack_CASH_Change",
+    "jsonname": "FR_36_Grnd_Pack_CASH_Change.json"
+  }
+]
+}
+              
+
+          

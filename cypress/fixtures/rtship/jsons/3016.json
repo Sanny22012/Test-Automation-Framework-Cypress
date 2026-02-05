@@ -1,0 +1,122 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3016",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_SHIPPER_United Kingdom_FedEx International Economy_YOUR_Commodities_____Shrink Wrapped",
+      "testRequestJson" : "3016.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "United Kingdom",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Heathrow Airport",
+        "phoneNumber" : "4699804371",
+        "state" : " MI",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "TW62SB",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@684"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Shrink Wrapped",
+        "dim" : {
+          "length" : "10",
+          "width" : "10",
+          "height" : "10"
+        },
+        "wt" : "30",
+        "declVal" : "100",
+        "custVal" : "150",
+        "paa" : "Refused Inspection, Damage Known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "TW62SB",
+        "brokerCity" : "Heathrow Airport",
+        "brokerCountry" : "United Kingdom",
+        "brokerState" : " MI"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United Kingdom",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Heathrow Airport",
+        "phoneNumber" : "4699804372",
+        "state" : " MI",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "TW62SB",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "carats",
+        "COM" : "Canada"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

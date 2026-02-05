@@ -1,0 +1,431 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "ERIK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.076.1"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-04-15T07:05:41.955+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "ERIK",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "INTERNATIONAL_ECONOMY",
+      "documentDescription": "INTEROFFICE_DOCUMENT-Des@134",
+      "packagingType": "FEDEX_LARGE_BOX",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "490 SUSSEX DRIVE",
+            "",
+            ""
+          ],
+          "city": "OTTAWA",
+          "stateOrProvinceCode": "ON",
+          "postalCode": "K1N1G8",
+          "countryCode": "CA",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "REPAIR_AND_RETURN",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "DDP",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "CH",
+            "customsValue": {
+              "amount": "50.00",
+              "currency": "USD"
+            },
+            "description": "Textbooks",
+            "name": "DOCUMENTS",
+            "numberOfPieces": 5,
+            "quantity": "1",
+            "quantityUnits": "Clean Yield",
+            "unitPrice": {
+              "amount": 50,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "35.00"
+            },
+            "harmonizedCode": null,
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": "C"
+          }
+        ],
+        "documentContent": "DOCUMENTS_ONLY",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "RECIPIENT",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "50",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 SW 87th Ave",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCertificateOfOrigin": false,
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [
+        {
+          "shippingDocumentTypes": "USMCA_CERTIFICATION_OF_ORIGIN",
+          "shippingDocumentSpecDetail": {
+            "blanketPeriodBegins": "2025-15-04",
+            "blanketPeriodEnds": "2025-19-04",
+            "certifierSpecification": "EXPORTER",
+            "producerSpecification": "SAME_AS_EXPORTER",
+            "documentFormat": {
+              "imageType": "PDF",
+              "stockType": "PAPER_LETTER",
+              "localization": {
+                "languageCode": "en",
+                "localeCode": "EN"
+              }
+            },
+            "producer": {
+              "address": {
+                "streetLines": [
+                  "7900 Legacy Dr",
+                  ""
+                ],
+                "city": "PLANO",
+                "postalCode": "75024",
+                "countryCode": "US",
+                "addressClassification": "BUSINESS"
+              },
+              "contact": {
+                "personName": "FedEx",
+                "company": {},
+                "emailDetails": {
+                  "emailAddress": "abc@xyz.com"
+                },
+                "phoneNumberDetails": [
+                  {
+                    "phoneNumber": {
+                      "number": "4699807456"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "numberOfCopiesRequired": 3
+        },
+        {
+          "shippingDocumentTypes": "COMMERCIAL_INVOICE",
+          "shippingDocumentSpecDetail": {
+            "documentFormat": {
+              "imageType": "PDF",
+              "stockType": "PAPER_LETTER",
+              "localization": {
+                "languageCode": "en",
+                "localeCode": "EN"
+              }
+            }
+          },
+          "numberOfCopiesRequired": 4
+        }
+      ],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "INTERNATIONAL_ECONOMY",
+        "serviceName": "FedEx International Economy",
+        "description": "International Two Day"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_LARGE_BOX",
+        "displayText": "FedEx Large Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER_REFUSED_INSPECTION",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_LARGE_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "5",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "REFUSED_INSPECTION_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_LARGE_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_LARGE_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "5",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "FEDEX_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_LARGE_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "10",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_LARGE_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "696555982",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "5803 Summit St",
+          null,
+          null
+        ],
+        "city": "SHAWNEE",
+        "stateOrProvinceCode": "KS",
+        "postalCode": "66216-4919",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "WILLSINGH DAVID",
+        "company": {
+          "name": "TNF SALES LOCATION"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "8707419000",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

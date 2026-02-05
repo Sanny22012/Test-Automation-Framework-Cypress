@@ -1,0 +1,137 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "4070",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_CANADA_FedEx International Priority_YOUR_Commodities__Exporter___Standard_COMBINEDPRINTEDDOCUMENT",
+      "testRequestJson" : "4070.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@123"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Standard",
+        "dim" : {
+          "length" : "8",
+          "width" : "12",
+          "height" : "15"
+        },
+        "wt" : "20",
+        "declVal" : "300",
+        "custVal" : "550",
+        "paa" : "Packed by FedEx, Damage Known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "K1N1G8",
+        "brokerCity" : "Ottawa",
+        "brokerCountry" : "Canada",
+        "brokerState" : "CN"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Canada",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "Business",
+        "city" : "Ottawa",
+        "phoneNumber" : "4699804372",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "4",
+        "UnitofMeasure" : "board feet",
+        "COM" : "Andorra"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+      "usmcaCertificateOfOrigin" : {
+        "customerProvidedUSMCA" : "N",
+        "certifier" : "Exporter",
+        "variousproducers" : "N",
+        "producerAvailableOnRequest" : "N",
+        "company" : "FedEx",
+        "country" : "United States",
+        "address" : "7900 Legacy Dr",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "postalcode" : "21218",
+        "combinedPrintedDocument" : "Y",
+        "skip" : "N"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2942",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_SHIPPER_AUSTRIA_FedEx International Priority_FEDEX_EXPRESS_Document_____Express Tube",
+      "testRequestJson" : "2942.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "AUSTRIA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Vienna",
+        "phoneNumber" : "4699804371",
+        "state" : "WN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1100",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Other",
+        "describe" : "Des@520"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Tube",
+        "dim" : { },
+        "wt" : "15",
+        "declVal" : "50",
+        "custVal" : "100",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "1100",
+        "brokerCity" : "Vienna",
+        "brokerCountry" : "AUSTRIA",
+        "brokerState" : "WN"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "AUSTRIA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Vienna",
+        "phoneNumber" : "4699804372",
+        "state" : "WN",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "1100",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "carats",
+        "COM" : "Jamaica"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "testcaseid":"RTShip_07",
+    "testcasename":"Validate labels to print scenario for different shipment",
+    "username":"3643173",
+    "password":"3643173",
+    "locationid":"DNEK",
+    "shipment":"",
+    "action":"login,add_Location,validate_labeltoprint"
+}

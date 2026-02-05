@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_41",
+    "testcasename": "Validate max no of shipments getting added in aceptPremetered flow and validate warning Model",
+    "locationid": "DFWD",
+    "name": "Jayakumar",
+    "action": "new_login,add_Location,addMultiple_shipments_validateMaxLimit_acceptPreFlow",
+    "locationtype": "Office"
+  }

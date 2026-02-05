@@ -1,0 +1,9 @@
+{
+    "testcaseid":"RTShip_05",
+    "testcasename":"Invalid tracking number validation",
+    "username":"3643173",
+    "password":"3643173",
+    "locationid":"DNEK",
+    "shipment":"DOM_GND_ASR.xml",
+    "action":"login,add_Location,verify_datetimelog"
+}

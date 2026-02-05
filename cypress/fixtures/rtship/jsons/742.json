@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "742",
+      "testcasename" : "_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_201233",
+      "testRequestJson" : "742.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "201233",
+      "skuQty" : "25"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

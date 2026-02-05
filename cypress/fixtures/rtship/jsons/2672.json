@@ -1,0 +1,115 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2672",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_Estonia_FedEx International Economy_YOUR_Commodities_____Non-Standard Box",
+      "testRequestJson" : "2672.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Estonia",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Aadami",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@250"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Non-Standard Box",
+        "dim" : {
+          "length" : "10",
+          "width" : "15",
+          "height" : "20"
+        },
+        "wt" : "11",
+        "declVal" : "150",
+        "custVal" : "500",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Aadami",
+        "brokerCountry" : "Estonia"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Estonia",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Aadami",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "jewels",
+        "COM" : "Israel"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

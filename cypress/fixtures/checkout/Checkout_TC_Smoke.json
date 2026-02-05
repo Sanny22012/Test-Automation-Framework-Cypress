@@ -1,0 +1,11 @@
+{
+  "testcases": [
+    
+{
+      "testcaseid": "Checkout_Demo_001",
+      "testname": "Verify Entering valid and invalid SKU to the cart",
+      "jsonname": "Checkout_Demo_001.json"
+    }
+    
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "811",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CHECK_SKU_6457",
+      "testRequestJson" : "811.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "50001",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO205 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

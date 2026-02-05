@@ -1,0 +1,82 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "1144",
+      "testcasename" : "DE_Shipment_EXPRESS_HNLA_ACCOUNT_RECIPIENT_Business_FEDEX_EXPRESS_Express Small Box_Inspected by FedEx, Damage known_Ion Contained in Equipment (UN3481, PI967);Metal Packed with Equipment (UN3091, PI969)_FedEx First Overnight_STANDARD RATE",
+      "testRequestJson" : "1144.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Small Box",
+        "dim" : { },
+        "wt" : "20",
+        "declVal" : "250",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Ion Contained in Equipment (UN3481, PI967)", "Metal Packed with Equipment (UN3091, PI969)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx First Overnight",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "address2" : "Suite A",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "087000001"
+    } ]
+  }
+}

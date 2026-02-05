@@ -1,0 +1,216 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.10"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-01-15T05:43:57.884+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": false,
+      "expressAfterPickup": false,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_2_DAY",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "7900 Legacy Dr",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "Recp Name",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.co.in"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "HOLD_AT_LOCATION",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": {
+          "locationId": "ADSKD",
+          "address": {
+            "streetLines": [
+              "5901 Winthrop St",
+              ""
+            ],
+            "city": "Plano",
+            "stateOrProvinceCode": "TX",
+            "postalCode": "75024",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "company": {
+            "name": "FedEx Office Print & Ship Center"
+          },
+          "phoneNumber": {
+            "phoneNumber": {
+              "number": "9723243017"
+            }
+          },
+          "displayName": "FedEx Office Print & Ship Center",
+          "locationType": null
+        },
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_2_DAY",
+        "serviceName": "FedEx 2Day",
+        "description": "2Day"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "length": "5",
+            "width": "5",
+            "height": "5",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER_REFUSED_INSPECTION",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "BATTERY",
+              "specialServiceSubType": "",
+              "displayText": "Lithium Batteries/Cells",
+              "description": "Excepted Lithium Battery"
+            },
+            {
+              "specialServiceType": "NON_STANDARD_CONTAINER",
+              "specialServiceSubType": "",
+              "displayText": "Non-Standard Box",
+              "description": "Additional Handling Service Uncheck"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [
+            "LITHIUM_ION_CONTAINED_IN_EQUIPMENT"
+          ],
+          "customerReferences": [],
+          "physicalPackagingType": "NON_STANDARD_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "140844063",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "10921 Shady Trl",
+          "Ste 105",
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75220-1322",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "SWAPNIL PATIL",
+        "company": {
+          "name": "CSCS TESTING"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "2143510382",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

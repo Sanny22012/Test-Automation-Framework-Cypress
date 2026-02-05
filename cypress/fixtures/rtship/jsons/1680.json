@@ -1,0 +1,87 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "1680",
+      "testcasename" : "DE_Shipment_OFFICE_ADSKI_ACCOUNT_THIRD-PARTY_RESIDENTIAL_YOUR_Handles/ Straps_Packed by FedEx_0.76_FedEx Express Saver_STANDARD RATE",
+      "testRequestJson" : "1680.json"
+    },
+    "locationId" : "ADSKI",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "8100 Memorial Ln",
+        "address2" : "Apt 1025",
+        "addressType" : "RESIDENTIAL",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Handles/ Straps",
+        "dim" : {
+          "length" : "18",
+          "width" : "18",
+          "height" : "24"
+        },
+        "wt" : "0.8",
+        "declVal" : "600",
+        "paa" : "Packed by FedEx"
+      },
+      "specialServices" : {
+        "dryIce" : {
+          "dryIceWt" : "0.76"
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Express Saver",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Indirect"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "address2" : "Suite A",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD-PARTY",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

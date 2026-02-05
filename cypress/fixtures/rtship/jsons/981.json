@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "981",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CASH_SKU_14080",
+      "testRequestJson" : "981.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "14080",
+      "skuQty" : "25"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

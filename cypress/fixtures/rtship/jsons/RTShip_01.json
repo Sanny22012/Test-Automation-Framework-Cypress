@@ -1,0 +1,5 @@
+{
+    "testcaseid":"RTShip_01",
+    "locationid":"DNEK",
+    "action":"login,add_Location,RecipientCountryValidation"
+}

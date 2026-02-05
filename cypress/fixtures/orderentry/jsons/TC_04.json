@@ -1,0 +1,188 @@
+{
+    "locationId": "DNEK",
+    "documents": [{
+        "fileName": "2_Page_8.5_11.xlsx",
+        "id": "2_PAGE_XLSX"
+    }],
+    "contactinfo": [{
+        "lastName": "DSLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitediscovercc",
+        "firstName": "DSFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "DSFedex",
+        "id": "Client_SiteMember_DiscoverCC5",
+        "state": "TX",
+        "email": "aswini.katta@atos.net",
+        "username": "L3AutoSitediscover5"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_DiscoverCC5",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "N"
+        },
+        {
+            "contactId": "Client_SiteMember_DiscoverCC5",
+            "orderId": 2,
+            "id": "site_Selection",
+            "page": "SITE_SUMMARY"
+        },
+        {
+            "orderId": 3,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11_CSS_IVORY_FCLR_BBW_ONE_POR_BIN_NONE_HAFO_TE_IN",
+            "orderId": 4,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 5,
+            "docId": "2_PAGE_XLSX",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 6,
+            "docId": "2_PAGE_XLSX",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11_CSS_IVORY_FCLR_BBW_ONE_POR_BIN_NONE_HAFO_TE_IN",
+            "orderId": 7,
+            "id": "select_PrintProperties",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11_CSS_IVORY_FCLR_BBW_ONE_POR_BIN_NONE_HAFO_TE_IN",
+            "orderId": 8,
+            "id": "select_FinishingOptions",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 9,
+            "id": "add_to_cart",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 10,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 11,
+            "id": "delivery",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 12,
+            "id": "shippingInfo",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_DiscoverCC"
+        },
+        {
+            "orderId": 13,
+            "delOptionId": "STANDARD_OVERNIGHT",
+            "id": "deliveryOptionSelect_ManualShippingAcc",
+            "page": "DELIVERY",
+            "payId": "DISCOVER_Payment_Shipping_account"
+        },
+        {
+            "contactId": "Client_SiteMember_DiscoverCC5",
+            "orderId": 14,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 15,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "DISCOVER_Payment_Shipping_account"
+        },
+        {
+            "contactId": "Client_SiteMember_DiscoverCC5",
+            "orderId": 16,
+            "docId": "2_PAGE_XLSX",
+            "delOptionId": "STANDARD_OVERNIGHT",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "DISCOVER_Payment_Shipping_account",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_DiscoverCC"
+        }
+    ],
+    "payment": [{
+        "shippingAccNo": "140844063",
+        "cvv": "442",
+        "address2": "Apt 1123",
+        "city": "Baltimore",
+        "address1": "123 Test",
+        "postalCode": "21218",
+        "type": "Credit Card",
+        "ccName": "Test User",
+        "expMonth": "12",
+        "ccNumber": "6011000991300009",
+        "payType": "DISCOVER",
+        "expYear": "2022",
+        "company": "Fedex",
+        "id": "DISCOVER_Payment_Shipping_account",
+        "state": "MD"
+    }],
+    "id": "TC_260",
+    "recipientInfo": [{
+        "lastName": "DSLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitediscovercc",
+        "firstName": "DSFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "DSFedex",
+        "id": "Client_SiteMember_DiscoverCC",
+        "state": "TX",
+        "email": "Akash.c@atos.net",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestShipDate": "2020-03-24",
+        "deliveryType": "delivery",
+        "id": "STANDARD_OVERNIGHT"
+    }],
+    "desc": "260.Upload a txt document,shipping as delivery to address, enter shipping account number, order submission with SavedDiscoverCredit.",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Portrait ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Ivory (65 lb.)",
+                "type": "Card Stocks and Specialty"
+            },
+            "color": "First Page Color, remaining pages Black & White",
+            "printPerPage": "One",
+            "sides": "Double-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {"folding": {
+            "type": "Half-Fold",
+            "direction": "Text In"
+        }},
+        "tabs": [],
+        "id": "CPMS_DS_8.5x11_CSS_IVORY_FCLR_BBW_ONE_POR_BIN_NONE_HAFO_TE_IN",
+        "product_Name": "Multi Sheet",
+        "blankSheet": []
+    }]
+}

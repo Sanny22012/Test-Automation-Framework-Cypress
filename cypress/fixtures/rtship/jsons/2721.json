@@ -1,0 +1,130 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2721",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CASH_Bahrain_FedEx International Priority__Commodities___3_Standard_",
+      "testRequestJson" : "2721.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Bahrain",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Adliya",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@299"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "11",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "12",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "13",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "1320"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Adliya",
+        "brokerCountry" : "Bahrain"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Bahrain",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Adliya",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "content kilogram",
+        "COM" : "Dominican Republic"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "1001",
+      "testcasename" : "_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_201236",
+      "testRequestJson" : "1001.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "201236",
+      "skuQty" : "4"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

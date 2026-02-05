@@ -1,0 +1,123 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3081",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CASH_MICRONESIA_FedEx International Priority__Document___2_Other Non-Standard_",
+      "testRequestJson" : "3081.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "MICRONESIA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Pohnpei",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@659"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Other Non-Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "35",
+          "mpsDeclVal" : "120",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "35",
+          "mpsDeclVal" : "120",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "250"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Pohnpei",
+        "brokerCountry" : "MICRONESIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "MICRONESIA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Pohnpei",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "cord",
+        "COM" : "Trinidad & Tobago"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

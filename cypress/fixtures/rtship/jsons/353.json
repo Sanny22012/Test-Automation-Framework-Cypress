@@ -1,0 +1,79 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "353",
+      "testcasename" : "DE_Shipment_EXPRESS_DNEA_NON_ACCOUNT_CASH_BUSINESS_FEDEX_EXPRESS_Express Pak_Inspected by FedEx_FedEx 2Day AM_ONE RATE",
+      "testRequestJson" : "353.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "50 Monument Sq",
+        "addressType" : "BUSINESS",
+        "city" : "Portland",
+        "phoneNumber" : "4699804371",
+        "state" : "ME",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "04101",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Pak",
+        "dim" : { },
+        "wt" : "1",
+        "declVal" : "500",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day AM",
+        "serviceRateType" : "ONE RATE",
+        "signatureType" : "No"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : {
+          "poNumber" : "PO123"
+        },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

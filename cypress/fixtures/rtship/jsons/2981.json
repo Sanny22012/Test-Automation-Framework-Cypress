@@ -1,0 +1,128 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2981",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CASH_COLOMBIA_FedEx International Priority__Commodities___2_Standard_",
+      "testRequestJson" : "2981.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "COLOMBIA",
+        "address1" : "Av. El Dorado no 103-9",
+        "addressType" : "BUSINESS",
+        "city" : "El Dorado",
+        "phoneNumber" : "4699804371",
+        "state" : "ME",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "506027",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Use",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@559"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "300"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "506027",
+        "brokerCity" : "El Dorado",
+        "brokerCountry" : "COLOMBIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "COLOMBIA",
+        "address1" : "Av. El Dorado no 103-9",
+        "addressType" : "Business",
+        "city" : "El Dorado",
+        "phoneNumber" : "4699804372",
+        "state" : "ME",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "506027",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "items",
+        "COM" : "Finland"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

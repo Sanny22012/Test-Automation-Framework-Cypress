@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_27",
+    "testcasename":"Validate ToDo functionality",
+    "locationid":"DNEK",
+    "shipment":"DOMGND_HAL.xml",
+    "action":"shipment_Creation,login,add_Location,acceptpremetered,add_Barcode,validate_Print_Receipt"
+}

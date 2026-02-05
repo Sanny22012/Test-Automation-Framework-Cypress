@@ -1,0 +1,126 @@
+{
+    "documents": [{
+        "fileName": "100_Page_85_x_14.pdf",
+        "id": "100_PAGE_PDF_CLTG"
+    }],
+    "contactinfo": [{
+        "lastName": "FLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitefedexacc",
+        "firstName": "FFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "FFedex",
+        "id": "Client_SiteMember_FedexAcc",
+        "state": "TX",
+        "email": "5197047@fedex.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_FedexAcc",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "N"
+        },
+        {
+            "contactId": "Client_SiteMember_FedexAcc",
+            "orderId": 2,
+            "id": "site_Selection",
+            "page": "SITE_SUMMARY"
+        },
+        {
+            "orderId": 3,
+            "id": "select_Catalog",
+            "page": "HOME"
+        },
+        {
+            "orderId": 4,
+            "docId": "100_PAGE_PDF_CLTG",
+            "id": "select_Document",
+            "page": "CATALOG_PAGE"
+        },
+        {
+            "orderId": 5,
+            "id": "add_Cart_Footer",
+            "page": "CATALOG_PAGE"
+        },
+        {
+            "orderId": 6,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 7,
+            "id": "pickup",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 8,
+            "delOptionId": "PICKUP_DATE_VALID",
+            "id": "pickup_Info",
+            "page": "PICKUP",
+            "recId": "Client_SiteMember_FedexAcc"
+        },
+        {
+            "contactId": "Client_SiteMember_FedexAcc",
+            "orderId": 9,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 10,
+            "id": "payment_Info",
+            "payId": "STORED_ACCOUNT",
+            "page": "PAYMENT"
+        },
+        {
+            "contactId": "Client_SiteMember_FedexAcc",
+            "orderId": 11,
+            "docId": "100_PAGE_PDF_CLTG",
+            "delOptionId": "PICKUP_DATE_VALID",
+            "id": "submit_Order",
+            "payId": "STORED_ACCOUNT",
+            "page": "REVIEW",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_FedexAcc"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "FEDEX_ACCOUNT",
+        "id": "STORED_ACCOUNT",
+        "type": "FedEx Account"
+    }],
+    "id": "TC_01",
+    "recipientInfo": [{
+        "lastName": "FLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitefedexacc",
+        "firstName": "FFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "FFedex",
+        "id": "Client_SiteMember_FedexAcc",
+        "state": "TX",
+        "email": "5197047@fedex.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestPickupDate": "2019-07-26",
+        "center": "0798",
+        "deliveryType": "pick",
+        "id": "PICKUP_DATE_VALID"
+    }],
+    "desc": "Add a Catalog Document and shipping as pickup in center,enter a PO/Billing Reference fields, order submission with SavedFedexAcc.",
+    "productInfo": []
+}

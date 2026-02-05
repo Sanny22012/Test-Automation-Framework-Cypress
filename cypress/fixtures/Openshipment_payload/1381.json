@@ -1,0 +1,173 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "ERIK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.10"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-01-08T13:40:56.557+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "ERIK",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "5755 Peach St"
+          ],
+          "city": "Erie",
+          "stateOrProvinceCode": "PA",
+          "postalCode": "16509",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FIRST_OVERNIGHT",
+      "packagingType": "FEDEX_EXTRA_LARGE_BOX",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "7900 Legacy Dr",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "Recp Name",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "FEDEX_ONE_RATE",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FIRST_OVERNIGHT",
+        "serviceName": "FedEx First Overnight",
+        "description": "First Overnight"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_EXTRA_LARGE_BOX",
+        "displayText": "FedEx Extra Large Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "8.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_EXTRA_LARGE_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "087000001",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "1885 Appling Rd",
+          null,
+          null
+        ],
+        "city": "CORDOVA",
+        "stateOrProvinceCode": "TN",
+        "postalCode": "38016-4903",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "RANDY HYNEMAN",
+        "company": {
+          "name": "FDX EXP/BARTLETT- MEMPHIS"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "9013874900",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

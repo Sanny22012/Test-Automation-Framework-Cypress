@@ -1,0 +1,121 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2623",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_SHIPPER_Sweden_FedEx International Economy__Document___2_Express Medium Box_",
+      "testRequestJson" : "2623.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Sweden",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Stockholm-Arlanda 0",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "19045",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@201"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FedEx_Express",
+        "pkgSubType" : "Express Medium Box",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsWeight" : "12",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        }, {
+          "mpsWeight" : "13",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Inspected by FedEx"
+        } ],
+        "custval" : "1200"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Bravo",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "19045",
+        "brokerCity" : "Stockholm-Arlanda 0",
+        "brokerCountry" : "Sweden"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Sweden",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Stockholm-Arlanda 0",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "19045",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "cubic centimeters",
+        "COM" : "New Caledonia"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

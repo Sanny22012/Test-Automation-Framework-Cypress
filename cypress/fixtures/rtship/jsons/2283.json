@@ -1,0 +1,96 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2283",
+      "testcasename" : "DE_Shipment_EXPRESS_DFWD_NON_ACCOUNT_CASH_FedEx Standard Overnight_STANDARD RATE_Adult_2_YOUR_Luggage",
+      "testRequestJson" : "2283.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "1885 APPLING ROAD",
+        "addressType" : "BUSINESS",
+        "city" : "CORDOVA",
+        "phoneNumber" : "4699804371",
+        "state" : "TN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "38016",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RECP_HAL_FLG"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Luggage",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "6",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "900",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : { }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "2000",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Standard Overnight",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

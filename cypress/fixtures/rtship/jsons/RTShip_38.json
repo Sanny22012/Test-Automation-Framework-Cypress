@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_37",
+    "testcasename": "HalFlow_Inventory Log Validation",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,InventoryLog_Validation",
+    "locationtype": "Office"
+  }

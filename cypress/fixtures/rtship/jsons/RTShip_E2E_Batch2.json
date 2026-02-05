@@ -1,0 +1,9 @@
+{
+    "testcases": [
+      {
+        "testcaseid" : "RTShip_JsonUtility402",
+        "jsonname" : "402.json",
+        "testname" : "402.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_BUSINESS_FEDEX_EXPRESS_Express Medium Box_Inspected by FedEx_FedEx Standard Overnight_ONE RATE"
+      }
+     ]
+  }

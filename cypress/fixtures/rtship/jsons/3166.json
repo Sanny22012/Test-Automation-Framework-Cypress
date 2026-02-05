@@ -1,0 +1,117 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3166",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_DJIBOUTI_FedEx International Priority__Document___2_Express Tube_",
+      "testRequestJson" : "3166.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "DJIBOUTI",
+        "address1" : "Ambouli Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Camp Lemonnier",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@744"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Tube",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsWeight" : "8",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsWeight" : "8",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Camp Lemonnier",
+        "brokerCountry" : "DJIBOUTI"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "DJIBOUTI",
+        "address1" : "Ambouli Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Camp Lemonnier",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "content pound",
+        "COM" : "Niger"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

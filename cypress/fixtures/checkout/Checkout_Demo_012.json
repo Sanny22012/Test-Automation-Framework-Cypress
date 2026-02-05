@@ -1,0 +1,44 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_012",
+      "testcasename": "Verify View cart is displaying without Tax "
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "1",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0001",
+        "skuQty": "1",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0001",
+        "skuQty": "1",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],                         
+    "action": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Action_ViewCart",
+        "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022201254"
+  }
+}

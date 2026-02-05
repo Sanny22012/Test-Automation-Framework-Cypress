@@ -1,0 +1,116 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3054",
+      "testcasename" : "IN_Shipment_ERIK_ACCOUNT_SHIPPER_REUNION_FedEx International Priority_YOUR_Commodities_____Barrel/ Bucket/ Tube",
+      "testRequestJson" : "3054.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "REUNION",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "St Clothilde",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Other",
+        "describe" : "Des@632"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Barrel/ Bucket/ Tube",
+        "dim" : {
+          "length" : "8",
+          "width" : "9",
+          "height" : "10"
+        },
+        "wt" : "25",
+        "declVal" : "80",
+        "custVal" : "100",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "St Clothilde",
+        "brokerCountry" : "REUNION"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "REUNION",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "St Clothilde",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "hundredweight",
+        "COM" : "Argentina"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

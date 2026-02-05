@@ -1,0 +1,101 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2181",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx 2Day_STANDARD RATE_Adult_2_YOUR_Standard",
+      "testRequestJson" : "2181.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14197 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

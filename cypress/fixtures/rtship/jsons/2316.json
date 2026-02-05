@@ -1,0 +1,94 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2316",
+      "testcasename" : "DE_Shipment_EXPRESS_DFWD_NON_ACCOUNT_CHECK_FedEx Express Saver_ONE RATE_Adult_3_FEDEX_EXPRESS_Express Envelope",
+      "testRequestJson" : "2316.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "312 E Wisconsin Ave",
+        "addressType" : "BUSINESS",
+        "city" : "Milwaukee",
+        "phoneNumber" : "4699804371",
+        "state" : "WI",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "53202",
+        "phoneExtn" : "1234"
+      } ],
+      "hal" : {
+        "halId" : "1",
+        "halflg" : "RECP_HAL_FLG"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Envelope",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "7",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Express Saver",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

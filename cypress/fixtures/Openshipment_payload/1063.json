@@ -1,0 +1,173 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.10"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2024-12-19T08:37:28.198+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_2_DAY_AM",
+      "packagingType": "FEDEX_ENVELOPE",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "5062 MAIN ST",
+            "",
+            ""
+          ],
+          "city": "FRISCO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75033-2978",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "Recp Name",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "FEDEX_ONE_RATE",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_2_DAY_AM",
+        "serviceName": "FedEx 2Day AM",
+        "description": "2DAY AM"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_ENVELOPE",
+        "displayText": "FedEx Envelope"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "300",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "0.70",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_ENVELOPE"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "140844063",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "10921 Shady Trl",
+          "Ste 105",
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75220-1322",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "SWAPNIL PATIL",
+        "company": {
+          "name": "CSCS TESTING"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "2143510382",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

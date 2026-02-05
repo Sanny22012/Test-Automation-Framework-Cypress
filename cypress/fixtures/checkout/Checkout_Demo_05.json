@@ -1,0 +1,35 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_05",
+      "testcasename": "Verify Entering valid and invalid SKU to the cart"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],                         
+    "action": "login,add_Location,Empty_cart,sku_add_valdn",
+        "discount": {
+      "disc_no": 2,
+      "promoCd": "FXO220"
+      
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022201254"
+  }
+}

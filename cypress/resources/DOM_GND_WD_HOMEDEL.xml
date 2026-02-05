@@ -1,0 +1,175 @@
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v21="http://fedex.com/ws/ship/v21">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <v21:ProcessShipmentRequest>
+         <v21:WebAuthenticationDetail>
+            <v21:ParentCredential>
+               <v21:Key>A4YlC6CtrGp0oAv7</v21:Key>
+               <v21:Password>GMd9tbHm3tDLUKuYkQQUJAI1a</v21:Password>
+            </v21:ParentCredential>
+            <v21:UserCredential>
+               <v21:Key>MzFgqt08rlRz8WAB</v21:Key>
+               <v21:Password>i9yy72V1TfLQfr8gO6wB3Wgsw</v21:Password>
+            </v21:UserCredential>
+         </v21:WebAuthenticationDetail>
+         <v21:ClientDetail>
+            <v21:AccountNumber>606741006</v21:AccountNumber>
+            <v21:MeterNumber>100247946</v21:MeterNumber>
+         </v21:ClientDetail>
+         <v21:TransactionDetail>
+            <v21:CustomerTransactionId>US toUS</v21:CustomerTransactionId>
+         </v21:TransactionDetail>
+         <v21:Version>
+            <v21:ServiceId>ship</v21:ServiceId>
+            <v21:Major>21</v21:Major>
+            <v21:Intermediate>0</v21:Intermediate>
+            <v21:Minor>0</v21:Minor>
+         </v21:Version>
+         <v21:RequestedShipment>
+            <v21:ShipTimestamp>2018-02-08T10:34:56-06:00</v21:ShipTimestamp>
+            <v21:DropoffType>REGULAR_PICKUP</v21:DropoffType>
+            <v21:ServiceType>GROUND_HOME_DELIVERY</v21:ServiceType>
+            <v21:PackagingType>YOUR_PACKAGING</v21:PackagingType>
+            <v21:TotalInsuredValue>
+               <v21:Currency>USD</v21:Currency>
+               <v21:Amount>500</v21:Amount>
+            </v21:TotalInsuredValue>
+            <v21:PreferredCurrency>USD</v21:PreferredCurrency>
+            <v21:Shipper>
+               <v21:Contact>
+                  <v21:PersonName>January 2017 Corp Load</v21:PersonName>
+                  <v21:CompanyName>TC261</v21:CompanyName>
+                  <v21:PhoneNumber>4122224444</v21:PhoneNumber>
+               </v21:Contact>
+               <v21:Address>
+                  <v21:StreetLines>100000 FedEx Gnd Drive fourth floor</v21:StreetLines>
+                  <v21:StreetLines>West Wing</v21:StreetLines>
+                  <v21:City>ROUND_ROCK</v21:City>
+                  <v21:StateOrProvinceCode>TX</v21:StateOrProvinceCode>
+                  <v21:PostalCode>78664</v21:PostalCode>
+                  <v21:CountryCode>US</v21:CountryCode>
+                  <v21:Residential>1</v21:Residential>
+               </v21:Address>
+            </v21:Shipper>
+            <v21:Recipient>
+               <v21:Contact>
+                  <v21:PersonName>SHIP TO CONTACT ME WITH LG30</v21:PersonName>
+                  <v21:CompanyName>SHIP TO COMPANY ME WITH LG30</v21:CompanyName>
+                  <v21:PhoneNumber>4121234567</v21:PhoneNumber>
+               </v21:Contact>
+               <v21:Address>
+                  <v21:StreetLines>Ship To Street line 1</v21:StreetLines>
+                  <v21:StreetLines>Ship to Street line 2</v21:StreetLines>
+                  <v21:City>MEMPHIS</v21:City>
+                  <v21:StateOrProvinceCode>TN</v21:StateOrProvinceCode>
+                  <v21:PostalCode>38117</v21:PostalCode>
+                  <v21:CountryCode>US</v21:CountryCode>
+                  <v21:Residential>1</v21:Residential>
+               </v21:Address>
+            </v21:Recipient>
+            <v21:ShippingChargesPayment>
+               <v21:PaymentType>SENDER</v21:PaymentType>
+               <v21:Payor>
+                  <v21:ResponsibleParty>
+                     <v21:AccountNumber>606741006</v21:AccountNumber>
+                     <v21:Contact>
+                        <v21:CompanyName>TC261</v21:CompanyName>
+                        <v21:PhoneNumber>1234567890</v21:PhoneNumber>
+                     </v21:Contact>
+                     <v21:Address>
+                        <v21:StreetLines>100000 FedEx Gnd Drive fourth floor</v21:StreetLines>
+                        <v21:StreetLines>West Wing</v21:StreetLines>
+                        <v21:City>Pittsburgh</v21:City>
+                        <v21:StateOrProvinceCode>PA</v21:StateOrProvinceCode>
+                        <v21:PostalCode>15108</v21:PostalCode>
+                        <v21:CountryCode>US</v21:CountryCode>
+                     </v21:Address>
+                  </v21:ResponsibleParty>
+               </v21:Payor>
+            </v21:ShippingChargesPayment>
+            
+            <v21:CustomsClearanceDetail>
+               <v21:DutiesPayment>
+                  <v21:PaymentType>SENDER</v21:PaymentType>
+                  <v21:Payor>
+                     <v21:ResponsibleParty>
+                        <v21:AccountNumber>606741006</v21:AccountNumber>
+                        <v21:Contact>
+                           <v21:CompanyName>TC315</v21:CompanyName>
+                           <v21:PhoneNumber>1234567890</v21:PhoneNumber>
+                        </v21:Contact>
+                        <v21:Address>
+                           <v21:StreetLines>100000 FedEx Gnd Drive fourth floor</v21:StreetLines>
+                           <v21:StreetLines>Ship to Street line 2</v21:StreetLines>
+                           <v21:City>Pittsburgh</v21:City>
+                           <v21:StateOrProvinceCode>PA</v21:StateOrProvinceCode>
+                           <v21:PostalCode>15108</v21:PostalCode>
+                           <v21:CountryCode>US</v21:CountryCode>
+                        </v21:Address>
+                     </v21:ResponsibleParty>
+                  </v21:Payor>
+               </v21:DutiesPayment>
+               <v21:CustomsValue>
+                  <v21:Currency>USD</v21:Currency>
+                  <v21:Amount>100.00</v21:Amount>
+               </v21:CustomsValue>
+               <v21:CommercialInvoice>
+                  <v21:TermsOfSale>FOB</v21:TermsOfSale>
+               </v21:CommercialInvoice>
+               <v21:Commodities>
+                  <v21:NumberOfPieces>1</v21:NumberOfPieces>
+                  <v21:Description>ABCD</v21:Description>
+                  <v21:CountryOfManufacture>US</v21:CountryOfManufacture>
+                  <v21:Weight>
+                     <v21:Units>LB</v21:Units>
+                     <v21:Value>10</v21:Value>
+                  </v21:Weight>
+                  <v21:Quantity>1</v21:Quantity>
+                  <v21:QuantityUnits>cm</v21:QuantityUnits>
+                  <v21:UnitPrice>
+                     <v21:Currency>USD</v21:Currency>
+                     <v21:Amount>1.000000</v21:Amount>
+                  </v21:UnitPrice>
+                  <v21:CustomsValue>
+                     <v21:Currency>USD</v21:Currency>
+                     <v21:Amount>100.000000</v21:Amount>
+                  </v21:CustomsValue>
+               </v21:Commodities>
+               <v21:ExportDetail>
+                  <v21:ExportComplianceStatement>30.37(f)</v21:ExportComplianceStatement>
+               </v21:ExportDetail>
+            </v21:CustomsClearanceDetail>
+            <v21:LabelSpecification>
+               <v21:LabelFormatType>COMMON2D</v21:LabelFormatType>
+               <v21:ImageType>PDF</v21:ImageType>
+               <v21:LabelStockType>PAPER_8.5X11_TOP_HALF_LABEL</v21:LabelStockType>
+               <v21:LabelPrintingOrientation>TOP_EDGE_OF_TEXT_FIRST</v21:LabelPrintingOrientation>
+            </v21:LabelSpecification>
+            <v21:RateRequestTypes>LIST</v21:RateRequestTypes>
+            <v21:PackageCount>1</v21:PackageCount>
+            <v21:RequestedPackageLineItems>
+               <v21:SequenceNumber>1</v21:SequenceNumber>
+               <v21:InsuredValue>
+                  <v21:Currency>USD</v21:Currency>
+                  <v21:Amount>500</v21:Amount>
+               </v21:InsuredValue>
+               <v21:Weight>
+                  <v21:Units>LB</v21:Units>
+                  <v21:Value>10</v21:Value>
+               </v21:Weight>
+               <v21:Dimensions>
+                  <v21:Length>10</v21:Length>
+                  <v21:Width>10</v21:Width>
+                  <v21:Height>10</v21:Height>
+                  <v21:Units>IN</v21:Units>
+               </v21:Dimensions>
+               <v21:CustomerReferences>
+                  <v21:CustomerReferenceType>CUSTOMER_REFERENCE</v21:CustomerReferenceType>
+                  <v21:Value>string</v21:Value>
+               </v21:CustomerReferences>
+                
+            </v21:RequestedPackageLineItems>
+         </v21:RequestedShipment>
+      </v21:ProcessShipmentRequest>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>

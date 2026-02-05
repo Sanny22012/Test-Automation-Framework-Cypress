@@ -1,0 +1,240 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2580",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_CANADA_FedEx International Ground_YOUR_Commodities_____Non-Standard Box",
+      "testRequestJson" : "2580.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+       "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@158"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "10",
+        "mpsDim" : [ {
+          "mpsLength" : "9",
+          "mpsWidth" : "9",
+          "mpsHeight" : "9",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+           
+
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            
+
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+           
+          }
+        },
+        {
+          "mpsLength" : "9",
+          "mpsWidth" : "9",
+          "mpsHeight" : "9",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+          
+
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+         
+
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+           
+
+          }
+        },{
+          "mpsLength" : "9",
+          "mpsWidth" : "9",
+          "mpsHeight" : "9",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+           
+
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "8",
+          "mpsHeight" : "8",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+           
+
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+           
+
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            
+
+          }
+        }  ],
+        "custval" : "2000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Chadiza",
+        "brokerCountry" : "Zambia"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Zambia",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Chadiza",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "meters",
+        "COM" : "Slovak Republic"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },"usmcaCertificateOfOrigin": {
+          "customerProvidedUSMCA": "Y",
+          "variousproducers": "N",
+          "producerAvailableOnRequest": "N",
+          "company": "FedEx",
+          "country": "United States",
+          "address": "7900 Legacy Dr",
+          "city": "Plano",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "postalcode": "21218",
+          "combinedPrintedDocument": "N",
+          "skip": null
+
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK",
+      "isInterline":[{
+      "interline_Comp_Name" : "FedEx Employee",
+      "interline_Emp_ID" : "805"
+    }]
+    } ]
+  }
+}

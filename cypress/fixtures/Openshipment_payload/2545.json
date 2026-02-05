@@ -1,0 +1,392 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "13.71.2-A16-BETA"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-12-22T11:59:40.878+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "INTERNATIONAL_ECONOMY",
+      "documentDescription": "BUSINESS_DOCUMENT-Des@124",
+      "packagingType": "FEDEX_SMALL_BOX",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Road",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "5312231552",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "490 SUSSEX DRIVE",
+            "",
+            ""
+          ],
+          "city": "OTTAWA",
+          "stateOrProvinceCode": "ON",
+          "postalCode": "K1N1G8",
+          "countryCode": "CA",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "SAMPLE",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "DAP",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "TG",
+            "customsValue": {
+              "amount": "80.00",
+              "currency": "USD"
+            },
+            "description": "Testing",
+            "name": "DOCUMENTS",
+            "numberOfPieces": 2,
+            "quantity": "1",
+            "quantityUnits": "Cubic Feet",
+            "unitPrice": {
+              "amount": 80,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "20.00"
+            },
+            "harmonizedCode": "9019.10.00.10",
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": "C"
+          }
+        ],
+        "documentContent": "DOCUMENTS_ONLY",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "RECIPIENT",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "80",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 Southwest 87th Avenue",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCertificateOfOrigin": false,
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [
+        {
+          "shippingDocumentTypes": "USMCA_COMMERCIAL_INVOICE_CERTIFICATION_OF_ORIGIN",
+          "shippingDocumentSpecDetail": {
+            "blanketPeriodBegins": "2025-22-12",
+            "blanketPeriodEnds": "2025-26-12",
+            "certifierSpecification": "EXPORTER",
+            "producerSpecification": "SAME_AS_EXPORTER",
+            "documentFormat": {
+              "imageType": "PDF",
+              "stockType": "PAPER_LETTER",
+              "localization": {
+                "languageCode": "en",
+                "localeCode": "EN"
+              }
+            },
+            "producer": {
+              "address": {
+                "streetLines": [
+                  "7900 Legacy Drive",
+                  ""
+                ],
+                "city": "PLANO",
+                "postalCode": "75024",
+                "countryCode": "US",
+                "addressClassification": "BUSINESS"
+              },
+              "contact": {
+                "personName": "FedEx",
+                "company": {},
+                "emailDetails": {
+                  "emailAddress": "abc@xyz.com"
+                },
+                "phoneNumberDetails": [
+                  {
+                    "phoneNumber": {
+                      "number": "4699807456"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "numberOfCopiesRequired": 3
+        }
+      ],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "INTERNATIONAL_ECONOMY",
+        "serviceName": "FedEx International Economy",
+        "description": "International Two Day"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_SMALL_BOX",
+        "displayText": "FedEx Small Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "50",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED_DAMAGE_KNOWN",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_SMALL_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "20",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_SMALL_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "750982840",
+      "responsibleParty": "RECIPIENT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Road",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": "abc@xyz.com"
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "5312231552",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

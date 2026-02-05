@@ -1,0 +1,142 @@
+{
+  "testcases": [
+    {
+      "testcaseid": "Checkout_Demo_001",
+      "testname": "Verify Entering valid and invalid SKU to the cart",
+      "jsonname": "Checkout_Demo_001.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_003",
+      "testname": "Verify Tender Payment with CASH flow",
+      "jsonname": "Checkout_Demo_003.json"
+    },
+
+    {
+      "testcaseid": "Checkout_Demo_004",
+      "testname": "Verify Tender Payment with CHECK Flow",
+      "jsonname": "Checkout_Demo_004.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_005",
+      "testname": "Verify Enter Multiple Promo and Cust Satisfaction then tender",
+      "jsonname": "Checkout_Demo_005.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_006",
+      "testname": "Verify Tender Payment and Refund with CASH flow",
+      "jsonname": "Checkout_Demo_006.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_007",
+      "testname": "Verify Tender and Refund Payment with CHECK Flow",
+      "jsonname": "Checkout_Demo_007.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_011",
+      "testname": "Verify SKU model is getting closed,can add same retail item and add SKU item is disabled",
+      "jsonname": "Checkout_Demo_011.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_012",
+      "testname": "Verify View cart is displaying without Tax",
+      "jsonname": "Checkout_Demo_012.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_013",
+      "testname": "Verify able to complete order through Cash with Huge amount",
+      "jsonname": "Checkout_Demo_013.json"
+    },
+    {
+      "testcaseid": "Checkout_Demo_014",
+      "testname": "Verify able to complete order through Check with Huge amount",
+      "jsonname": "Checkout_Demo_014.json"
+    },
+    {
+      "testcaseid": "Checkout_Func_11",
+      "testname": "Validate Single Promo Enter and  Assert",
+      "jsonname": "Checkout_Func_11.json"
+    },
+    {
+      "testcaseid": "Checkout_Func_12",
+      "testname": "Validate Enter Customer Satisfaction and Assert",
+      "jsonname": "Checkout_Func_12.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_01",
+      "testname": "Verify single Shipment able to add cart with Express Overnight service type and tender with CASH payment type",
+      "jsonname": "Checkout_Ship_01.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_02",
+      "testname": "Verify single Shipment able to add cart with Express Overnight service type and tender with CHECK payment type",
+      "jsonname": "Checkout_Ship_02.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_03",
+      "testname": "Verify single Shipment associated with SHIPPER account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_03.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_04",
+      "testname": "Verify single Shipment associated with RECEPIENT account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_04.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_05",
+      "testname": "Verify single Shipment associated with THIRD PARTH account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_05.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_06",
+      "testname": "Verify single GROUND Shipment item able to add to cart and complete transaction with CHECK Payment",
+      "jsonname": "Checkout_Ship_06.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_07",
+      "testname": "Verify single HOME DELIVERY Shipment item able to add to cart and complete transaction with CHECK Payment",
+      "jsonname": "Checkout_Ship_07.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_08",
+      "testname": "Verify single HOME EVENING DELIVERY Shipment item with able to add to cart and complete transaction with CHECK Payment",
+      "jsonname": "Checkout_Ship_08.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_09",
+      "testname": "Verify single HOME APPOINTMENT DELIVERY Shipment item with able to add to cart and complete transaction with CHECK Payment",
+      "jsonname": "Checkout_Ship_09.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_10",
+      "testname": "Verify STOP shipment functionality",
+      "jsonname": "Checkout_Ship_10.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_11",
+      "testname": "Verify whether retail and shipment item can be added and tendered in a single transaction MIXED cart",
+      "jsonname": "Checkout_Ship_11.json"
+    },
+    {
+      "testcaseid": "Checkout_Ship_12",
+      "testname": "Verify after adding shipment associated with ACCOUNT Enter SKU button should be disable",
+      "jsonname": "Checkout_Ship_12.json"
+    },
+    
+    {
+      "testcaseid": "Checkout_Ship_12",
+      "testname": "Verify after adding shipment associated with ACCOUNT Enter SKU button should be disable",
+      "jsonname": "Checkout_Ship_12.json"
+    },
+
+ {
+      "testcaseid": "Checkout_Ship_13",
+      "testname": "Verify after adding shipment HOME delivery with date certain",
+      "jsonname": "Checkout_Ship_13.json"
+    },
+    {
+      "testcaseid": "Checkout_Adv_Srch",
+      "testname": "Verify Advanced Search feature",
+      "jsonname": "Checkout_Adv_Srch.json"
+    }
+  ]
+}

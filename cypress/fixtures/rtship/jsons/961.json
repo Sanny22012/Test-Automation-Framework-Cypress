@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "961",
+      "testcasename" : "_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_14060",
+      "testRequestJson" : "961.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "14060",
+      "skuQty" : "20"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO204 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

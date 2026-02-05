@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "913",
+      "testcasename" : "_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_14002",
+      "testRequestJson" : "913.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "14002",
+      "skuQty" : "4"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

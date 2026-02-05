@@ -1,0 +1,191 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2061",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_NON_ACCOUNT_FedEx 2Day_STANDARD RATE_Adult_10_FEDEX_EXPRESS_Express Tube",
+      "testRequestJson" : "2061.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Tube",
+        "pkgCount" : "10",
+        "mpsDim" : [ {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ,{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ,{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ,{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }  ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Express Server",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK",
+      "isInterline":[{
+      "interline_Comp_Name" : "FedEx Employee",
+      "interline_Emp_ID" : "805"
+    }]
+    } ]
+  }
+}

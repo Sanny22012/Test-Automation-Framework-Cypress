@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_08",
+    "testcasename":"Validate date and time updation in Shipment log",
+    "locationid":"DNEK",
+    "shipment":"794851889907",
+    "action":"add_Location,verify_datetimelog"
+}

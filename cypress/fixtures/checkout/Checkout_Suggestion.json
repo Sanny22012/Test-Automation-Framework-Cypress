@@ -1,0 +1,40 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Suggestion",
+      "testcasename": "Verify CASH suggestion box modal"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "50298",
+        "skuQty": "1848",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,Clk_Checkout_assrt,sku_add,Suggestion_Modal",
+    "action_1": "login,add_Location,Empty_cart,transaction_Summary_CASH_Flow",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021052600351",
+    "Tracking_details": [
+      {
+        "trx_no": "DNEK0012021092107072"
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3065",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_FedEx International Economy_STANDARD RATE_Direct_2_FEDEX_EXPRESS_Express Large Box",
+      "testRequestJson" : "3065.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Honduras",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "El Negrito",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@643"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Large Box",
+         "pkgCount" : "10",
+        "mpsDim" : [ {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        } ],
+        "custval" : "600"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "isSAID" : {
+        "SenseAwareID" : "Y"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "El Negrito",
+        "brokerCountry" : "Honduras"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Honduras",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "El Negrito",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Car",
+        "Quantity" : "1",
+        "UnitofMeasure" : "carats",
+        "COM" : "Suriname"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH",
+      "isInterline":[{
+      "interline_Comp_Name" : "Air Jamaica",
+      "interline_Emp_ID" : "805"
+    }]
+    } ]
+  }
+}

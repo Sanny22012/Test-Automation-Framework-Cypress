@@ -1,0 +1,7 @@
+{
+    "testcaseid":"Checkout_07",
+    "testcasename":"Adding Multiple items to cart",
+    "locationid":"DNEKO",
+    "skucode":"0001,0002,0003,0004,0005,0006,0007,0071,0218,0219",
+    "action":"login,add_Location,add_MutlipleRetailitem"
+}

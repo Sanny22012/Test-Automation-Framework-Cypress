@@ -1,0 +1,117 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3077",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CASH_Liberia_FedEx International Priority__Document___2_Express Small Box_",
+      "testRequestJson" : "3077.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Liberia",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Monrovia",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@655"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Small Box",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "70",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "70",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        } ],
+        "custval" : "200"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Monrovia",
+        "brokerCountry" : "Liberia"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Liberia",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Monrovia",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "cubic meters",
+        "COM" : "Turks And Caicos Islands"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

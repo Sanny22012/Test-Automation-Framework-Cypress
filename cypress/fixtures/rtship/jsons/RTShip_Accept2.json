@@ -1,0 +1,28 @@
+
+
+{
+    "createOpenShipment": {
+      "testcase": {
+        "tescaseid": "2",
+        "testcasename": "search tracking number validation in shipment log",
+        "testRequestJson": "RTShip_Accept2.json"
+      },
+      "locationId": "DNEK",
+      "shipment":"",
+      "shipmentrequest": [
+        {
+        
+        }
+      ],
+      "merchandiseRequest": [
+       
+      ],
+      "discount": {
+       
+      },
+      "expected": {
+        "id": ""
+      },
+      "action": "login,add_Location,verify_searchtracking"
+    }
+  }

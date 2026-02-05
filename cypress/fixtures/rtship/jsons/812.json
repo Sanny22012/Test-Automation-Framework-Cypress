@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "812",
+      "testcasename" : "_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_12830",
+      "testRequestJson" : "812.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "12830",
+      "skuQty" : "20"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

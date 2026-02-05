@@ -1,0 +1,6 @@
+{
+    "testcaseid":"RTShip_22",
+    "testcasename":"Verify HAL US domestic",
+    "locationid":"DNEK",
+    "action":"login,add_Location,verify_US_Domestic_HAL"
+}

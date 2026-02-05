@@ -1,0 +1,211 @@
+{
+    "testcases": [
+        {
+            "testcaseid": "Checkout_Func_09",
+            "jsonname": "Checkout_09.json",
+            "testname": "Validate Refund an item with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Func_01",
+            "jsonname": "Checkout_Func_01.json",
+            "testname": "Validate Refund an item with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Func_02",
+            "jsonname": "Checkout_Func_02.json",
+            "testname": "Validate Empty Cart Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_03",
+            "jsonname": "Checkout_Func_03.json",
+            "testname": "Validate Remove Single Retail item"
+        },
+        {
+            "testcaseid": "Checkout_Func_04",
+            "jsonname": "Checkout_Func_04.json",
+            "testname": "Validate Remove ALL from Cart"
+        },
+        {
+            "testcaseid": "Checkout_Func_05",
+            "jsonname": "Checkout_Func_05.json",
+            "testname": "Validate Add multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_06",
+            "jsonname": "Checkout_Func_06.json",
+            "testname": "Validate Edit QTY to multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_07",
+            "jsonname": "Checkout_Func_07.json",
+            "testname": "Validate _payment_modal_assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_08",
+            "jsonname": "Checkout_Func_08.json",
+            "testname": "Validate Discount Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_09",
+            "jsonname": "Checkout_Func_09.json",
+            "testname": "Validate Customer Satisfaction Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_10",
+            "jsonname": "Checkout_Func_10.json",
+            "testname": "Validate Enter Multiple Promo Discount and Cust Satisfaction"
+        },
+        {
+            "testcaseid": "Checkout_Func_11",
+            "jsonname": "Checkout_Func_11.json",
+            "testname": "Validate Single Promo Enter and  Asser"
+        },
+        {
+            "testcaseid": "Checkout_Func_12",
+            "jsonname": "Checkout_Func_12.json",
+            "testname": "Validate Enter Customer Satisfaction and Assert"
+        },
+        {
+            "testcaseid": "Checkout_Func_13",
+            "jsonname": "Checkout_Func_13.json",
+            "testname": "Validate Enter Customer Satisfaction and Assert"
+        },
+        {
+            "testcaseid": "Checkout_Func_02",
+            "jsonname": "Checkout_Func_02.json",
+            "testname": "Validate Empty Cart Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_03",
+            "jsonname": "Checkout_Func_03.json",
+            "testname": "Validate Remove Single Retail item"
+        },
+        {
+            "testcaseid": "Checkout_Func_04",
+            "jsonname": "Checkout_Func_04.json",
+            "testname": "Validate Remove ALL from Cart"
+        },
+        {
+            "testcaseid": "Checkout_Func_05",
+            "jsonname": "Checkout_Func_05.json",
+            "testname": "Validate Add multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_06",
+            "jsonname": "Checkout_Func_06.json",
+            "testname": "Validate Edit QTY to multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_07",
+            "jsonname": "Checkout_Func_07.json",
+            "testname": "Validate _payment_modal_assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_08",
+            "jsonname": "Checkout_Func_08.json",
+            "testname": "Validate Discount Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_09",
+            "jsonname": "Checkout_Func_09.json",
+            "testname": "Validate Customer Satisfaction Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_10",
+            "jsonname": "Checkout_Func_10.json",
+            "testname": "Validate Enter Multiple Promo Discount and Cust Satisfaction"
+        },
+        {
+            "testcaseid": "Checkout_Func_11",
+            "jsonname": "Checkout_Func_11.json",
+            "testname": "Validate Single Promo Enter and  Asser"
+        },
+        {
+            "testcaseid": "Checkout_Func_12",
+            "jsonname": "Checkout_Func_12.json",
+            "testname": "Validate Enter Customer Satisfaction and Assert"
+        },
+        {
+            "testcaseid": "Checkout_Func_13",
+            "jsonname": "Checkout_Func_13.json",
+            "testname": "Validate Enter Customer Satisfaction and Assert"
+        },
+        {
+            "testcaseid": "Checkout_Func_01",
+            "jsonname": "Checkout_Func_01.json",
+            "testname": "Validate Refund an item with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Func_02",
+            "jsonname": "Checkout_Func_02.json",
+            "testname": "Validate Empty Cart Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_03",
+            "jsonname": "Checkout_Func_03.json",
+            "testname": "Validate Remove Single Retail item"
+        },
+        {
+            "testcaseid": "Checkout_Func_04",
+            "jsonname": "Checkout_Func_04.json",
+            "testname": "Validate Remove ALL from Cart"
+        },
+        {
+            "testcaseid": "Checkout_Func_05",
+            "jsonname": "Checkout_Func_05.json",
+            "testname": "Validate Add multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_06",
+            "jsonname": "Checkout_Func_06.json",
+            "testname": "Validate Edit QTY to multiple item"
+        },
+        {
+            "testcaseid": "Checkout_Func_07",
+            "jsonname": "Checkout_Func_07.json",
+            "testname": "Validate _payment_modal_assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_08",
+            "jsonname": "Checkout_Func_08.json",
+            "testname": "Validate Discount Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_09",
+            "jsonname": "Checkout_Func_09.json",
+            "testname": "Validate Customer Satisfaction Modal Assertion"
+        },
+        {
+            "testcaseid": "Checkout_Func_10",
+            "jsonname": "Checkout_Func_10.json",
+            "testname": "Validate Enter Multiple Promo Discount and Cust Satisfaction"
+        },
+        {
+            "testcaseid": "Checkout_Func_11",
+            "jsonname": "Checkout_Func_11.json",
+            "testname": "Validate Single Promo Enter and  Asser"
+        },
+        {
+            "testcaseid": "Checkout_Func_12",
+            "jsonname": "Checkout_Func_12.json",
+            "testname": "Validate Enter Customer Satisfaction and Assert"
+        },
+        {
+            "testcaseid": "Checkout_Func_13",
+            "jsonname": "Checkout_Func_13.json",
+            "testname": "Validate CHECK FLOW till refund"
+        },
+         
+        {
+            "testcaseid": "Checkout_Demo_002",
+            "jsonname": "Checkout_Demo_11.json",
+            "testname": "Verify add to cart disable after Max retail item validation "
+        },
+        {
+            "testcaseid": "Checkout_Demo_002",
+            "jsonname": "Checkout_Ship_12.json",
+            "testname": "Verify add to cart disable after adding shipment item with account"
+        }
+  
+    ]
+}

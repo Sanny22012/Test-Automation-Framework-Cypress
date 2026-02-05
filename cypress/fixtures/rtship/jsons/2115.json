@@ -1,0 +1,175 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2115",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CHECK_FedEx Priority Overnight_STANDARD RATE_Direct_7_YOUR_Handles/Straps",
+      "testRequestJson" : "2115.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "129 Pohakulana Pl",
+        "addressType" : "BUSINESS",
+        "city" : "Honolulu",
+        "phoneNumber" : "4699804371",
+        "state" : "Hl",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "96819",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Handles/ Straps",
+        "pkgCount" : "7",
+        "mpsDim" : [ {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "6",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "6",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "6",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "6",
+          "mpsDeclVal" : "6",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Contained in Equipment (UN3481, PI967)"
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "7",
+          "mpsDeclVal" : "7",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "7",
+          "mpsDeclVal" : "7",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "5",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE ",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

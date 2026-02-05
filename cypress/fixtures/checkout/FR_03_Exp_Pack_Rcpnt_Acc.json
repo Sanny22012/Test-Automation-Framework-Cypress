@@ -1,0 +1,105 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "FR_03",
+      "testcasename": "Express Package paid by recipient account",
+      "testRequestJson": "FR_03.json"
+    },
+    "locationId": "DNEK",
+    "locationtype": "OFFICE",
+    "action": "login,add_Location,Empty_cart,temp_ship,Pay_btn_click,label_alert,reciept_skip,Transaction_sum_chkot",
+    "shipmentrequest": [
+      {
+        "recipient": [
+          {
+            "name": "Recp Name",
+            "company": "Recp Comp",
+            "country": "United States",
+            "address1": "7900 Legacy Dr",
+            "addressType": "Business",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "state": "TX",
+            "email": "abc@xyz.com",
+            "suggestedAddressType": "RECOMMENDED",
+            "postalcode": "75024",
+            "phoneExtn": "1234"
+          }
+        ],
+        "hal": {
+          "halId": "1",
+          "halflg": "RECP_HAL_FLG"
+        },
+        "packaging": {
+          "type": "FEDEX_EXPRESS",
+          "subtype": "Express Envelope",
+          "dim": {},
+          "wt": "0.1",
+          "declVal": "100",
+          "paa": "Customer packed/ Prepacked"
+        },
+        "specialServices": {
+          "satDelvFlg": "N"
+        },
+        "serviceRateOption": {
+          "serviceType": "FedEx Express Saver",
+          "serviceRateType": "STANDARD RATE",
+          "signatureType": "Adult Signature Required",
+          "Tracking_Number": ""
+        },
+        "customer": {
+          "customerSameAsRecipient": "N",
+          "name": "CustFirst CustLast",
+          "company": "CUST Company",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699804372",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "additionalEmail": "abc@xyz.com",
+          "govtIdType": "Driver's License",
+          "shipperReference": {
+            "reference": "Ref123",
+            "invoiceNumber": "Ship123",
+            "poNumber": "PO123",
+            "deptNumber": "Ref123"
+          },
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "7890"
+        },
+        "shipper": {
+          "customerDifferentThanShipper": "N",
+          "name": "ShipperFirst ShipperLast",
+          "company": "Comp INC.",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "address2": "Suite A",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "4567"
+        }
+      }
+    ],
+    "payment": [
+      {
+        "type": "ACCOUNT",
+        "payor": "RECIPIENT",
+        "accountNumber": "140844063"
+      }
+    ],
+    "retailTransactionId": "DNEK0012021060601008",
+    "Tracking_details": [
+      {
+        "trx_no": "DNEK0012021072703648",
+        "track_no": "794809009525"
+      }
+    ]
+  }
+}

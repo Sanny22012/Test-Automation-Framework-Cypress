@@ -1,0 +1,106 @@
+ modified:   fixtures/checkout/Checkout_09 copy 2.json
+        modified:   fixtures/checkout/Checkout_09.json
+        modified:   fixtures/checkout/Checkout_Demo_002.json
+        modified:   fixtures/checkout/Checkout_Demo_003.json
+        modified:   fixtures/checkout/Checkout_Demo_004.json
+        modified:   fixtures/checkout/Checkout_Demo_005.json
+        modified:   fixtures/checkout/Checkout_Demo_006.json
+        modified:   fixtures/checkout/Checkout_Demo_007.json
+        modified:   fixtures/checkout/Checkout_Demo_013.json
+        modified:   fixtures/checkout/Checkout_Demo_014.json
+        modified:   fixtures/checkout/Checkout_Demo_03.json
+        modified:   fixtures/checkout/Checkout_Demo_04.json
+        modified:   fixtures/checkout/Checkout_Demo_06.json
+        modified:   fixtures/checkout/Checkout_Demo_07.json
+        modified:   fixtures/checkout/Checkout_Func_04.json
+        modified:   fixtures/checkout/Checkout_Func_05.json
+        modified:   fixtures/checkout/Checkout_Func_06.json
+        modified:   fixtures/checkout/Checkout_Func_10.json
+        modified:   fixtures/checkout/Checkout_Func_11.json
+        modified:   fixtures/checkout/Checkout_Func_12.json
+        modified:   fixtures/checkout/Checkout_Func_13.json
+        modified:   fixtures/checkout/Checkout_Ship_01.json
+        modified:   fixtures/checkout/Checkout_Ship_02.json
+        modified:   fixtures/checkout/Checkout_Ship_03.json
+        modified:   fixtures/checkout/Checkout_Ship_04.json
+        modified:   fixtures/checkout/Checkout_Ship_05.json
+        modified:   fixtures/checkout/Checkout_Ship_06.json
+        modified:   fixtures/checkout/Checkout_Ship_07.json
+        modified:   fixtures/checkout/Checkout_Ship_08.json
+        modified:   fixtures/checkout/Checkout_Ship_10.json
+        modified:   fixtures/checkout/Checkout_Ship_11.json
+        modified:   fixtures/checkout/Checkout_TC.json
+        modified:   fixtures/checkout/Checkout_TC_FR.json
+        modified:   fixtures/checkout/Checkout_TC_FR_Backup.json
+        modified:   fixtures/checkout/Checkout_TC_Smoke - Copy.json
+        modified:   fixtures/checkout/Checkout_TC_Smoke.json
+        modified:   fixtures/checkout/FR_01_Exp_Pack_Ship_Acc.json
+        modified:   fixtures/checkout/FR_02_Exp_Pack_Ship_Acc_Rfnd.json
+        modified:   fixtures/checkout/FR_03_Exp_Pack_Rcpnt_Acc.json
+        modified:   fixtures/checkout/FR_04_Exp_Pack_Rcpnt_Acc_rfnd.json.json
+        modified:   fixtures/checkout/FR_05_Exp_Pack_TRD_PRTY_Acc.json
+        modified:   fixtures/checkout/FR_06_Exp_Pack_TRD_PRTY_Acc_Rfnd.json
+        modified:   fixtures/checkout/FR_07_Exp_Pack_CASH.json
+        modified:   fixtures/checkout/FR_08_Exp_Pack_CASH_Rfnd.json
+        modified:   fixtures/checkout/FR_09_Exp_Pack_CHECK.json
+        modified:   fixtures/checkout/FR_10_Exp_Pack_CHECK_Rfnd.json
+        modified:   fixtures/checkout/FR_11_Grnd_Pack_Ship_Acc.json
+        modified:   fixtures/checkout/FR_12_Grnd_Pack_Ship_Acc_Rfnd.json
+        modified:   fixtures/checkout/FR_15_Grnd_Pack_TRD_PRTY_Acc.json
+        modified:   fixtures/checkout/FR_16_Grnd_Pack_TRD_PRTY_Acc_Rfnd.json
+        modified:   fixtures/checkout/FR_17_Grnd_Pack_CASH.json
+        modified:   fixtures/checkout/FR_18_Grnd_Pack_CASH_Rfnd.json
+        modified:   fixtures/checkout/FR_19_Grnd_Pack_CHECK.json
+        modified:   fixtures/checkout/FR_20_Grnd_Pack_CHECK_Rfnd.json
+        modified:   fixtures/checkout/FR_21_Grnd_Pack_CHECK_Intrln.json
+        modified:   fixtures/checkout/FR_22_Exp_Pack_CASH_Intrln.json
+        modified:   fixtures/checkout/FR_23_Rtl_Itm_CASH_NoChng.json
+        modified:   fixtures/checkout/FR_24_Rtl_Itm_CHECK.json
+        modified:   fixtures/checkout/FR_25_5_Rtl_Itm_CHECK.json
+        modified:   fixtures/checkout/FR_26_Cust_Sat_Cash_NoChange.json
+        modified:   fixtures/checkout/FR_27_Cust_Sat_CHECK.json
+        modified:   fixtures/checkout/FR_29_Discount_Cash_NoChange.json
+        modified:   fixtures/checkout/FR_30_Discount_CHECK.json
+        modified:   fixtures/checkout/FR_31_Check_5rtl_Item_Rfnd.json
+        modified:   fixtures/checkout/FR_32_CASH_5rtl_Item_1_Rfnd.json
+        modified:   fixtures/checkout/FR_33_Discount_Cash_Change.json
+        modified:   fixtures/checkout/FR_34_Cust_Sat_Cash_Change.json
+        modified:   fixtures/checkout/FR_35_Rtl_Itm_CASH_Chng.json
+        modified:   fixtures/checkout/FR_36_Grnd_Pack_CASH_Change.json
+        modified:   fixtures/checkout/FR_37_Grnd_Pack_CASH_changeRfnd.json
+        modified:   fixtures/checkout/FR_38_Exp_Pack_CASH_change.json
+        modified:   fixtures/properties/Env_Credentials.json
+        modified:   fixtures/rtship/jsons/RTShip_E2E.json
+        modified:   plugins/index.js
+        modified:   support/AcceptCommands.js
+        modified:   support/CheckoutCommands.js
+        modified:   support/LoginCommands.js
+        modified:   support/drivers/CheckoutDriver.js
+        modified:   support/index.js
+        modified:   ../package.json
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        fixtures/checkout/Checkout_Demo_Remove.json
+        fixtures/checkout/Checkout_Ship_MPS_001.json
+        fixtures/checkout/Checkout_Ship_MPS_002.json
+        fixtures/checkout/Checkout_Ship_MPS_01.json
+        fixtures/checkout/Checkout_Ship_MPS_02.json
+        fixtures/checkout/Checkout_Ship_MPS_03.json
+        fixtures/checkout/Checkout_Ship_MPS_04.json
+        fixtures/checkout/Checkout_Ship_MPS_05.json
+        fixtures/checkout/Checkout_Suggestion.json
+        fixtures/checkout/Checkout_TC_FR_Backup - Copy.json
+        fixtures/checkout/Checkout_TC_backup.json
+        fixtures/checkout/Checkout_TC_backup_nov23.json
+        fixtures/checkout/Checkout_dummy_1.json
+        fixtures/checkout/FR_02_Exp_Pack_Ship_Acc_Rfnd
+        fixtures/checkout/Megha_trial.json
+        fixtures/checkout/new 1
+        fixtures/checkout/temp.json
+        fixtures/properties/Untitled-1.js
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\5198491\fuse-shipping-automation\fuse-shipping-automation\cypress>
+
+

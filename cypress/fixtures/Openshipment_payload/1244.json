@@ -1,0 +1,190 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.10"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-01-02T12:33:15.980+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_2_DAY_AM",
+      "packagingType": "FEDEX_MEDIUM_BOX",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "7900 Legacy Dr",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "Recp Name",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": ""
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "FEDEX_ONE_RATE",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_2_DAY_AM",
+        "serviceName": "FedEx 2Day AM",
+        "description": "2DAY AM"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_MEDIUM_BOX",
+        "displayText": "FedEx Medium Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "250",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "20.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_MEDIUM_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "087000001",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "1885 Appling Rd",
+          null,
+          null
+        ],
+        "city": "CORDOVA",
+        "stateOrProvinceCode": "TN",
+        "postalCode": "38016-4903",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "RANDY HYNEMAN",
+        "company": {
+          "name": "FDX EXP/BARTLETT- MEMPHIS"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "9013874900",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "action": "login,add_Location,ParcelManagement,select_Inbound"
+    },
+    "locationId": "JMDKX",
+    "Inbound": {
+      "Inbound_Process": [
+        {
+          "recipientName": "Liam",
+          "carrierName": "DHL",
+          "weight": "46",
+          "parcelType": "Envelope",
+          "group": "Gift",
+          "recipientEmail": "liam@example.com",
+          "recipientPhone": "0704162114",
+          "senderName": "Main St",
+          "eventName": "Promo Items",
+          "roomNumber": "1111",
+          "boothNumber": "4321",
+          "employeeID": "1234",
+          "location": "A02"
+        }
+      ]
+    }
+  }
+}

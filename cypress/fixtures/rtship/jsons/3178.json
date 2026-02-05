@@ -1,0 +1,121 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3178",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_RECIPIENT_FRENCH GUIANA_FedEx International Economy__Document___3_Express Large Box_",
+      "testRequestJson" : "3178.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "FRENCH GUIANA",
+        "address1" : "Faa airport",
+        "addressType" : "BUSINESS",
+        "city" : "Macouria",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@756"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Large Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Macouria",
+        "brokerCountry" : "FRENCH GUIANA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "FRENCH GUIANA",
+        "address1" : "Faa airport",
+        "addressType" : "BUSINESS",
+        "city" : "Macouria",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "barrels",
+        "COM" : "Montenegro"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

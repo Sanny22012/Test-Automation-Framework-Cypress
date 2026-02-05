@@ -1,0 +1,308 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DFWD-FUSE",
+        "softwareId": "RESA",
+        "appName": "FUSE",
+        "appVersionId": "11.076.1"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-03-21T06:37:21.022+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DFWD",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "INTERNATIONAL_ECONOMY",
+      "documentDescription": "BUSINESS_DOCUMENT-Des@144",
+      "packagingType": "FEDEX_SMALL_BOX",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "5312231552",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "Airport",
+            "",
+            ""
+          ],
+          "city": "ANIWA CRAIG",
+          "postalCode": "",
+          "countryCode": "VU",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "SAMPLE",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "DAP",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "VI",
+            "customsValue": {
+              "amount": "500.00",
+              "currency": "USD"
+            },
+            "description": "books",
+            "name": "DOCUMENTS",
+            "numberOfPieces": 1,
+            "quantity": "2",
+            "quantityUnits": "Hertz",
+            "unitPrice": {
+              "amount": 250,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "10.00"
+            },
+            "harmonizedCode": null,
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": null
+          }
+        ],
+        "documentContent": "DOCUMENTS_ONLY",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "RECIPIENT",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "500",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 SW 87th Ave",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "INTERNATIONAL_ECONOMY",
+        "serviceName": "FedEx International Economy",
+        "description": "International Economy"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_SMALL_BOX",
+        "displayText": "FedEx Small Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_SMALL_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "140844063",
+      "responsibleParty": "RECIPIENT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abc@xyz.com",
+          "alternateEmailAddress": "abc@xyz.com"
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "5312231552",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

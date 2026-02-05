@@ -1,0 +1,230 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.6"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2024-12-13T09:30:22.860+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": true,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "STANDARD_OVERNIGHT",
+      "packagingType": "FEDEX_PAK",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": ""
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804372",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "7900 Legacy Dr",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "HOLD_AT_LOCATION",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          },
+          {
+            "specialServiceType": "FEDEX_ONE_RATE",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": {
+          "locationId": "ADSKD",
+          "address": {
+            "streetLines": [
+              "5901 Winthrop St",
+              ""
+            ],
+            "city": "Plano",
+            "stateOrProvinceCode": "TX",
+            "postalCode": "75024",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "company": {
+            "name": "FedEx Office Print & Ship Center"
+          },
+          "phoneNumber": {
+            "phoneNumber": {
+              "number": "9723243017"
+            }
+          },
+          "displayName": "FedEx Office Print & Ship Center",
+          "locationType": null
+        },
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "STANDARD_OVERNIGHT",
+        "serviceName": "FedEx Standard Overnight",
+        "description": "Standard Overnight"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_PAK",
+        "displayText": "FedEx Pak"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "100",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER_REFUSED_INSPECTION",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_PAK"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

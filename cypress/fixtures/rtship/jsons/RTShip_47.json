@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_47",
+    "testcasename": "FRT Validation Print mobile flow",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,Print_Mobile_flow",
+    "locationtype": "Office"
+}

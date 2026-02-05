@@ -1,0 +1,113 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "DG_05",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_MALI_FedEx International Economy_FEDEX_EXPRESS_Commodities_____Express Medium Box",
+      "testRequestJson" : "DG_05.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "MALI",
+        "address1" : "AIRPORT",
+        "addressType" : "BUSINESS",
+        "city" : "Bamako",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@131"
+      },
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Medium Box",
+        "dim" : { },
+        "wt" : "30",
+        "declVal" : "50",
+        "custVal" : "100",
+        "paa" : "Packed by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)", "Ion Contained in Equipment (UN3481, PI967)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "BAMAKO",
+        "brokerCountry" : "MALI"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "MALI",
+        "address1" : "AIRPORT",
+        "addressType" : "Business",
+        "city" : "Bamako",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Car",
+        "Quantity" : "2",
+        "UnitofMeasure" : "content gram",
+        "COM" : "Syria"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

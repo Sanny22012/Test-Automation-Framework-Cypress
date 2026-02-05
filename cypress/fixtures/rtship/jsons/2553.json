@@ -1,0 +1,133 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2553",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_THIRD PARTY_MALI_FedEx International Economy__Document___3_Barrel/ Bucket/ Tube_",
+      "testRequestJson" : "2553.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "MALI",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Bamako",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Other",
+        "describe" : "Des@132"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Barrel/ Bucket/ Tube",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "15",
+          "mpsHeight" : "20",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "BAMAKO",
+        "brokerCountry" : "MALI"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "clean yield kilogram",
+        "COM" : "Switzerland"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

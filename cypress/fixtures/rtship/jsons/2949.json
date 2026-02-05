@@ -1,0 +1,122 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2949",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_THIRD PARTY_ALGERIA_FedEx International Economy__Commodities___3_Express Medium Box_",
+      "testRequestJson" : "2949.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "ALGERIA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Achabou",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@527"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Medium Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "30",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "40",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "250"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Achabou",
+        "brokerCountry" : "ALGERIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "ALGERIA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Achabou",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "pieces",
+        "COM" : "Indonesia"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

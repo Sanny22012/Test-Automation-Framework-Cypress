@@ -1,0 +1,26 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "750",
+      "testcasename" : "_Retail_OFFICE_ERIK_NON_ACCOUNT_CASH_SKU_4236",
+      "testRequestJson" : "750.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "4236",
+      "skuQty" : "25"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "5",
+        "discountReason" : "Other-please explain",
+        "discountReasonText" : "Text message for Other-please explain"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

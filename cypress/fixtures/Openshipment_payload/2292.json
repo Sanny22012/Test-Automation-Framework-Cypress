@@ -1,0 +1,286 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "13.71.2-A16-BETA"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-12-18T10:15:22.295+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": true,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "GROUND_HOME_DELIVERY",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Road",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": ""
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804372",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "8100 Memorial Lane",
+            "",
+            ""
+          ],
+          "city": "PLANO",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75024",
+          "countryCode": "US",
+          "addressClassification": "HOME"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "GROUND_HOME_DELIVERY",
+        "serviceName": "FedEx Home Delivery",
+        "description": "FedEx Home Delivery"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "height": "1",
+            "length": "1",
+            "width": "1",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "800",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER_REFUSED_INSPECTION",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "BATTERY",
+              "specialServiceSubType": "",
+              "displayText": "Lithium Batteries/Cells",
+              "description": "Excepted Lithium Battery"
+            },
+            {
+              "specialServiceType": "NON_STANDARD_CONTAINER",
+              "specialServiceSubType": "",
+              "displayText": "Barrel/ Bucket/ Tube",
+              "description": "Additional Handling Service"
+            },
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "DIRECT",
+              "displayText": "Direct Signature Required",
+              "description": "Direct Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [
+            "LITHIUM_ION_PACKED_WITH_EQUIPMENT"
+          ],
+          "customerReferences": [],
+          "physicalPackagingType": "BARREL_BUCKET_TUBE"
+        },
+        {
+          "dimensions": {
+            "height": "5",
+            "length": "2",
+            "width": "3",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "500",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "DIRECT",
+              "displayText": "Direct Signature Required",
+              "description": "Direct Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "10.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "BARREL_BUCKET_TUBE"
+        },
+        {
+          "dimensions": {
+            "height": "5",
+            "length": "2",
+            "width": "3",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "200",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "NON_STANDARD_CONTAINER",
+              "specialServiceSubType": "",
+              "displayText": "Barrel/ Bucket/ Tube",
+              "description": "Additional Handling Service"
+            },
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "DIRECT",
+              "displayText": "Direct Signature Required",
+              "description": "Direct Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "20.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "BARREL_BUCKET_TUBE"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Road",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

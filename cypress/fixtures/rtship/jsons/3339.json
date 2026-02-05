@@ -1,0 +1,120 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3339",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_SHIPPER_Aruba_FedEx International Economy__Commodities___2_Express Large Box_",
+      "testRequestJson" : "3339.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+       "company" : "Recp Comp",
+        "country" : "PERU",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Acochaca",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Gift",
+        "documenttype" : "Business Document (e.g. contract)",
+        "describe" : "Des@911"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FedEx_Express",
+        "pkgSubType" : "Express Large Box",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Packed by FedEx, Damage known"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "30",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "1200"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Dakota",
+        "brokerCountry" : "Aruba"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Aruba",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Dakota",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "cubic feet",
+        "COM" : "American Samoa"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063",
+       "isMWAB":[{
+      "Form_ID" : "0402"
+    }]
+    } ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2849",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CASH_ECUADOR_FedEx International Priority__Commodities___3_Express Extra Large Box_",
+      "testRequestJson" : "2849.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "ECUADOR",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Cuenca",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "010101",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@427"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FedEx_Express",
+        "pkgSubType" : "Express Extra Large Box",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "300",
+          "mpsPAA" : "Packed by FedEx, Damage Known"
+        } ],
+        "custval" : "2000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon Snow",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "010101",
+        "brokerCity" : "Cuenca",
+        "brokerCountry" : "ECUADOR"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312000000",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "degree",
+        "COM" : "South Africa"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

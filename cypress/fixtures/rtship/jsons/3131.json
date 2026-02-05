@@ -1,0 +1,138 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3131",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_SHIPPER_BELIZE_FedEx International Economy__Commodities___4_Luggage_",
+      "testRequestJson" : "3131.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "BELIZE",
+        "address1" : "International airport road",
+        "addressType" : "BUSINESS",
+        "city" : "Ladyville",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@709"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Luggage",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "20",
+          "mpsHeight" : "10",
+          "mpsWeight" : "70",
+          "mpsDeclVal" : "80",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "20",
+          "mpsHeight" : "5",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "40",
+          "mpsHeight" : "15",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Ladyville",
+        "brokerCountry" : "BELIZE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "BELIZE",
+        "address1" : "International airport road",
+        "addressType" : "BUSINESS",
+        "city" : "Ladyville",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "kilohertz",
+        "COM" : "Senegal"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

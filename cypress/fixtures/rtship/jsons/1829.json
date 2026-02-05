@@ -1,0 +1,88 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "1829",
+      "testcasename" : "DE_Shipment_OFFICE_DNEKO_ACCOUNT_THIRD-PARTY_Business_YOUR_Other Non-Standard_Packed by FedEx_22.1_Ion Packed with Equipment (UN3481, PI966);Metal Packed with Equipment (UN3091, PI969)_FedEx Standard Overnight_STANDARD RATE",
+      "testRequestJson" : "1829.json"
+    },
+    "locationId" : "DFWD",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Other Non-Standard",
+        "dim" : {
+          "length" : "12",
+          "width" : "12",
+          "height" : "18"
+        },
+        "wt" : "10.5",
+        "declVal" : "150",
+        "paa" : "Inspected by FedEx"
+      },
+      "specialServices" : {
+        "dryIce" : {
+          "dryIceWt" : "4.1"
+        },
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Ion Packed with Equipment (UN3481, PI966)", "Metal Packed with Equipment (UN3091, PI969)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Standard Overnight",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "address2" : "Suite A",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "THIRD PARTY",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

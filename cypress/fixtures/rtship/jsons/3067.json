@@ -1,0 +1,108 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3067",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_FedEx International Economy_STANDARD RATE_Direct_2_YOUR_Other Non-Standard",
+      "testRequestJson" : "3067.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "Honduras",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "El Negrito",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Other",
+        "describe" : "Des@645"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Other Non-Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "15",
+          "mpsWidth" : "15",
+          "mpsHeight" : "15",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "120",
+          "mpsPAA" : "Refused Inspection, Damage Known"
+        }, {
+          "mpsLength" : "15",
+          "mpsWidth" : "14",
+          "mpsHeight" : "13",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "120",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "550"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "El Negrito",
+        "brokerCountry" : "Honduras"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

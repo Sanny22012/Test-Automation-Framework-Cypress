@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_34",
+    "testcasename": "Accept-Premetered Flow Dom_Exp_SPS & DOM_Ground_SPS",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation1,Accept_EXP&Ground_Shipment",
+    "locationtype": "Office"
+  }

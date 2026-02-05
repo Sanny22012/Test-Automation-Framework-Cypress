@@ -1,0 +1,467 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DNEK-FUSE",
+        "softwareId": "ROSA",
+        "appName": "FUSE",
+        "appVersionId": "13.22.01-A14"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-08-29T10:17:39.601+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": false,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DNEK",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "8290 State Hwy 121"
+          ],
+          "city": "Frisco",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75034",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_EXPRESS_SAVER",
+      "packagingType": "FEDEX_TUBE",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14182 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ShipperFirst ShipperLast",
+          "company": {
+            "name": "Comp INC."
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699807456",
+                "extension": "4567"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "950 Bennett Rd",
+            "",
+            ""
+          ],
+          "city": "ORLANDO",
+          "stateOrProvinceCode": "FL",
+          "postalCode": "32803",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "Recp Name",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_EXPRESS_SAVER",
+        "serviceName": "FedEx Express Saver",
+        "description": "Express Saver"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_TUBE",
+        "displayText": "FedEx Tube"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "BATTERY",
+              "specialServiceSubType": "",
+              "displayText": "Lithium Batteries/Cells",
+              "description": "Excepted Lithium Battery"
+            },
+            {
+              "specialServiceType": "NON_STANDARD_CONTAINER",
+              "specialServiceSubType": "",
+              "displayText": "Express Tube",
+              "description": "Additional Handling Service"
+            },
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [
+            "LITHIUM_ION_PACKED_WITH_EQUIPMENT",
+            "LITHIUM_ION_CONTAINED_IN_EQUIPMENT",
+            "LITHIUM_METAL_PACKED_WITH_EQUIPMENT",
+            "LITHIUM_METAL_CONTAINED_IN_EQUIPMENT"
+          ],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "BATTERY",
+              "specialServiceSubType": "",
+              "displayText": "Lithium Batteries/Cells",
+              "description": "Excepted Lithium Battery"
+            },
+            {
+              "specialServiceType": "NON_STANDARD_CONTAINER",
+              "specialServiceSubType": "",
+              "displayText": "Express Tube",
+              "description": "Additional Handling Service"
+            },
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [
+            "LITHIUM_ION_PACKED_WITH_EQUIPMENT",
+            "LITHIUM_ION_CONTAINED_IN_EQUIPMENT",
+            "LITHIUM_METAL_PACKED_WITH_EQUIPMENT",
+            "LITHIUM_METAL_CONTAINED_IN_EQUIPMENT"
+          ],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "15",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": [
+            {
+              "specialServiceType": "SIGNATURE_OPTION",
+              "specialServiceSubType": "ADULT",
+              "displayText": "Adult Signature Required",
+              "description": "Adult Signature Required"
+            }
+          ],
+          "weight": {
+            "units": "LB",
+            "value": "15.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_TUBE"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS",
+      "interlineId": "100259"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14182 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abcd@xyz.com",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": {
+      "interlineId": "100259",
+      "interlineCode": "ES",
+      "interlineNumber": "023",
+      "interlineName": "Fedex Employee",
+      "employeeId": "805"
+    }
+  }
+}

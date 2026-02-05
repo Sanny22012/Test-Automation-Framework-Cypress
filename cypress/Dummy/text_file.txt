@@ -1,0 +1,316 @@
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_201241, ,JANK0012021020100245, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_680654, ,DNEK0012021020100811, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_680655, ,NQAA0072021020100361, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_201236, ,ANCA0012021013100172, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_201240, ,DNEA0012021020100143, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_201239, ,DNEKO0072021020100491, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_201238, ,ADSKI0012021020100241, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_680657, ,JANK0012021020100246, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CHECK_SKU_201236, ,ORLA0072021020100081, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_680659, ,ANCA0012021013100173, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_201234, ,DNEKO0072021020100493, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_201233, ,ADSKI0012021020100242, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_13666, ,DNEK0012021020100813, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_0001;0002, ,NQAA0072021020100363, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_6872, ,DNEA0012021020100144, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_201235, ,JANK0012021020100247, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_680654, ,ANCA0012021013100176, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CHECK_SKU_680656, ,DNEKO0072021020100496, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CHECK_SKU_680655, ,ORLA0072021020100082, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CHECK_SKU_201236, ,ADSKI0012021020100243, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_201240, ,NQAA0072021020100364, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_201238, ,JANK0012021020100248, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_680658, ,DNEK0012021020100814, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_201237, ,ANCA0012021013100177, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CHECK_SKU_201236, ,OLVA0012021020100154, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CHECK_SKU_201233, ,DNEKO0072021020100498, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CHECK_SKU_201235, ,ORLA0072021020100084, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CHECK_SKU_680659, ,ADSKI0012021020100278, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_6800, ,DNEK0012021020100849, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_13665, ,HNLA0012021013100132, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_13666, ,ANCA0012021013100195, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CASH_SKU_13667, ,OLVA0012021020100171, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_13669, ,DNEKO0072021020100516, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_7269, ,ADSKI0012021020100279, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_6791, ,JANK0012021020100283, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_4227, ,DNEK0012021020100851, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_3852, ,DNEA0012021020100165, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_6792, ,HNLA0012021013100140, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_13630, ,ANCA0012021013100202, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_12193, ,DNEKO0072021020100519, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_4234, ,ADSKI0012021020100280, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_4237, ,JANK0012021020100286, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CHECK_SKU_4231, ,NQAA0072021020100384, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_6793, ,DNEK0012021020100862, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CHECK_SKU_6794, ,DNEA0012021020100166, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_6582, ,ANCA0012021013100203, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_12831, ,DNEKO0072021020100520, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_4232, ,ADSKI0012021020100281, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CASH_SKU_4279, ,ORLA0072021020100085, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_5616, ,JANK0012021020100287, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_6868, ,NQAA0072021020100385, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_5612, ,DNEK0012021020100863, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CHECK_SKU_7320, ,OLVA0012021020100175, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CASH_SKU_5614, ,ORLA0072021020100086, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_7278, ,JANK0012021020100288, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_6929, ,DNEK0012021020100868, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_6933, ,ANCA0012021020100204, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_5615, ,DNEKO0072021020100522, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_3887, ,HNLA0012021013100141, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_9161, ,DNEKO0072021020100523, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CASH_SKU_5611, ,OLVA0012021020100176, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_6916, ,ADSKI0012021020100282, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_5617, ,JANK0012021020100289, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_5618, ,DNEK0012021020100869, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_1092, ,DNEA0012021020100167, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CHECK_SKU_1065, ,DNEKO0072021020100525, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_12560, ,DNEK0012021020100870, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_7269, ,ANCA0012021020100205, ,undefined
+
+
+FEB-02
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_13613, ,DNEA0012021020200168, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_209471, ,DNEKO0072021020200555, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_13046, ,ADSKI0012021020200285, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_13706, ,JANK0012021020200291, ,undefined
+_Retail_EXPRESS_ORLA_NON_ACCOUNT_CASH_SKU_210484, ,ORLA0072021020200087, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_4214, ,DNEK0012021020200904, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_6456, ,NQAA0072021020200410, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_12830, ,ANCA0012021020100208, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_50534, ,JANK0012021020200292, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_50534, ,DNEK0012021020200905, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_300841, ,DNEKO0072021020200571, ,undefined
+_Retail_OFFICE_ADSKI_NON_ACCOUNT_CASH_SKU_50542, ,ADSKI0012021020200286, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_50536, ,HNLA0012021020100142, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CHECK_SKU_50538, ,OLVA0012021020200178, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_50539, ,JANK0012021020200293, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_50540, ,DNEK0012021020200906, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CHECK_SKU_50653, ,ANCA0012021020100210, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_50655, ,DNEA0012021020200169, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_50694, ,DNEK0012021020200907, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_50696, ,ANCA0012021020100211, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_50697, ,NQAA0072021020200429, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_50869, ,DNEKO0072021020200576, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_50536, ,HNLA0012021020200144, ,undefined
+_Retail_EXPRESS_OLVA_NON_ACCOUNT_CHECK_SKU_50538, ,OLVA0012021020200182, ,undefined
+_Retail_OFFICE_JANK_NON_ACCOUNT_CHECK_SKU_50539, ,JANK0012021020200301, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CHECK_SKU_50540, ,DNEK0012021020200910, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_50654, ,DNEKO0072021020200580, ,undefined
+_Retail_EXPRESS_DNEA_NON_ACCOUNT_CASH_SKU_50655, ,DNEA0012021020200173, ,undefined
+_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_50671, ,HNLA0012021020200145, ,undefined
+_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_50694, ,DNEK0012021020200911, ,undefined
+_Retail_OFFICE_ANCA_NON_ACCOUNT_CASH_SKU_50696, ,ANCA0012021020200215, ,undefined
+_Retail_EXPRESS_NQAA_NON_ACCOUNT_CASH_SKU_50697, ,NQAA0072021020200433, ,undefined
+_Retail_OFFICE_DNEKO_NON_ACCOUNT_CASH_SKU_50869, ,DNEKO0072021020200581, ,undefined
+
+
+
+
+
+{
+    "testcaseid":"Checkout_09",
+    "testcasename":"Transaction history validation-Retail item",
+    "locationId":"DNEK",
+    "retailTransactionId":"DNEK0012020121700270",
+    "sku":"0001",
+    "action":"login,add_Location,paywithcash,transaction_history",
+    "price":"$0.15,$0.00,$0.15,$0.00"
+ 
+
+
+case "transaction_history":
+                                cy.Transaction_History_Validation(tc.jsonname);
+                                cy.log('Transaction History page validation successful')
+                                break;
+
+                            case "Refund":
+                                cy.Refund_items(tc.jsonname);
+                                cy.log('Refund screen validation completed')
+                                break;
+
+                                Cypress.Commands.add('Transaction_History_Validation',(jsonname) => {
+                                    cy.fixture('/checkout/' + jsonname).then((data) => {
+                                        cy.get('span').contains('Transaction History').click()
+                                        cy.log("In transaction history page")
+                                        cy.get('div.cart-heading').should('contain.text', 'Transaction History')
+                                        cy.get('input[placeholder="Scan receipt or search by receipt #"]').should('exist')
+                                        cy.get('div.store > span.store-title').should('contain.text', 'Store ' + data.locationId)
+                                        cy.log('Location is matching with entered location' + data.locationId)
+                                        cy.get('.store > span.store-item-count').should('contain.text', 'items')
+                                        cy.get('edl-table-column:nth-child(1)>span').eq(2).should('contain.text', 'ITEM')
+                                        cy.get('edl-table-column:nth-child(2)').should('contain.text', 'DATE & TIME')
+                                        cy.get('edl-table-column:nth-child(3)').should('contain.text', 'PAYMENT TYPE')
+                                        cy.get('edl-table-column:nth-child(4)').should('contain.text', 'TOTAL')
+                                        cy.get('div.no-items-container--header').should('contain.text', 'TRANSACTION HISTORY SEARCH RESULTS')
+                                        cy.get('div.no-items-container--note').should("contain.text", "Scan the customer's receipt or enter the receipt number to locate a transaction.")
+                                        cy.log('Empty Transaction history screen validation Done')
+                                
+                                        cy.get('input[placeholder="Scan receipt or search by receipt #"]').clear().type(data.retailTransactionId, { force: true })
+                                        cy.get('.inline-icon > edl-icon').click()
+                                        cy.get('div.cart-heading').should('contain.text', ' Transaction #' + data.retailTransactionId + ' ')
+                                        cy.get('h4.title').eq(0).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' Transaction Information ')
+                                        })
+                                        cy.get('span.info-title').eq(0).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' TRANSACTION TYPE ')
+                                        })
+                                        cy.get('span.info-title').eq(1).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' TRANSACTION DATE & TIME ')
+                                        })
+                                        cy.get('span.info-title').eq(2).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' PAYMENT TYPE ')
+                                        })
+                                        cy.get('h4.title').eq(1).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' Store Information ')
+                                        })
+                                        cy.get('span.info-title').eq(3).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' STORE LOCATION ')
+                                        })
+                                        cy.get('span.info-title').eq(4).invoke('text').then((title) => {
+                                            expect(title).to.be.equal(' EMPLOYEE ')
+                                        })
+                                
+                                        /*checkout summary*/
+                                        cy.get('div.checkout-title').invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Total Charged')
+                                            console.log('Checkout summary present')
+                                        })
+                                
+                                        cy.get('div.summary-name').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Subtotal')
+                                            console.log(' Subtotal present ')
+                                        })
+                                
+                                        cy.get('div.summary-name').eq(1).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Tax')
+                                            console.log(' Tax object text present ')
+                                        })
+                                
+                                        cy.get('div.summary-name').eq(2).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Total')
+                                            console.log(' Tax Total present ')
+                                        })
+                                
+                                        cy.get('div.summary-name').eq(3).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Savings')
+                                            cy.log(' Total Savings present ')
+                                        })
+                                
+                                        /*Buttons*/
+                                        cy.get('button').contains(' RECEIPT OPTIONS ').should('be.enabled')
+                                        cy.get('button').contains(' REFUND ITEMS ').should('be.disabled')
+                                        /*Refund part*/
+                                        cy.get('span.refund-title').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal(' Select items to refund ')
+                                            cy.log(' Select items to refund present')
+                                        })
+                                        cy.get('edl-table-column').eq(2).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('ITEM')
+                                        })
+                                        cy.get('edl-table-column').eq(3).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('SKU')
+                                        })
+                                        cy.get('edl-table-column').eq(4).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('AVAILABLE QTY')
+                                        })
+                                        cy.get('edl-table-column').eq(5).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('UNIT PRICE')
+                                        })
+                                        cy.get('edl-table-column').eq(6).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('SAVINGS')
+                                        })
+                                        cy.get('edl-table-column').eq(7).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('TOTAL')
+                                        })
+                                          /* select shipemt/retail item*/
+                                        if(cy.get('div.info-title').eq(1))
+                                        {
+                                            cy.get('div.info-title').eq(0).invoke('text').then((txt) => {
+                                                expect(txt).to.equal('RECIPIENT')
+                                            })
+                                            cy.get('div.info-title').eq(1).invoke('text').then((txt) => {
+                                                expect(txt).to.equal(' HOLD AT LOCATION')
+                                            })
+                                            cy.get('div.info-title').eq(2).invoke('text').then((txt) => {
+                                                expect(txt).to.equal(' WEIGHT ')
+                                            })
+                                            cy.get('div.info-title').eq(3).invoke('text').then((txt) => {
+                                                expect(txt).to.equal(' DIMENSIONS')
+                                            })
+                                            cy.get('div.info-title').eq(4).invoke('text').then((txt) => {
+                                                expect(txt).to.equal(' DECLARED VALUE')
+                                            })
+                                            cy.get('div.info-title').eq(5).invoke('text').then((txt) => {
+                                                expect(txt).to.equal(' TOTAL ')
+                                            })
+                                        }
+                                        else
+                                        {
+                                        cy.get('body').then($body => {
+                                            var items = $body.find('edl-checkbox > label > div.visual-checkbox > edl-icon').length
+                                            cy.log('Total number of items in order' + items)
+                                            for (var i = 0; i < items; i++) {
+                                                cy.get('edl-checkbox > label > div.visual-checkbox > edl-icon').eq(i).should('not.be.checked')
+                                                cy.get('edl-checkbox > label > div.visual-checkbox > edl-icon').eq(i).click()
+                                                cy.get('button').contains(' REFUND ITEMS ').should('be.enabled')
+                                                cy.get('edl-checkbox > label > div.visual-checkbox > edl-icon').eq(i).click()
+                                                cy.get('button').contains(' REFUND ITEMS ').should('be.disabled')
+                                                cy.log(i + ' done')
+                                            }
+                                        })
+                                        }
+                                    })
+                                
+                                })
+                                
+                                
+                                Cypress.Commands.add('Refund_items', (jsonname) => {
+                                    cy.fixture('/checkout/' + jsonname).then((data) => {
+                                        cy.get('edl-checkbox > label > div.visual-checkbox > edl-icon').eq(1).click()
+                                        cy.get('button').contains(' REFUND ITEMS ').click()
+                                        cy.log('Entered refund screen')
+                                        //cy.get('div.cart-heading').should('contain.text', ' Refund #' + data.retailTransactionId + ' ')
+                                        cy.get('div.cart-heading').should('contain.text', ' Refund')
+                                        cy.get('button').contains(' Edit Refund items ').click()
+                                        cy.log('Entered Transaction history page')
+                                        cy.get('button').contains(' REFUND ITEMS ').click()
+                                        cy.get('.item-description').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal(' ITEM(S) ')
+                                        })
+                                        cy.get('.item-value__qty').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal(' QTY ')
+                                        })
+                                        cy.get('.item-value__total').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal(' TOTAL ')
+                                        })
+                                        cy.get('.refund-summary').eq(0).invoke('text').then((txt) => {
+                                            expect(txt).to.equal('Refund Summary')
+                                        })
+                                        cy.get('div').contains('Subtotal').should('exist')
+                                        cy.get('div').contains('Tax').should('exist')
+                                        cy.get('div').contains('Total').should('exist')
+                                        cy.get('div').contains('Amount Due').should('exist')
+                                        cy.get('div>span').contains(' Refunded as CASH ').should('exist')
+                                        cy.get('edl-dropdown > label').contains('REFUND REASON CODE').should('exist')
+                                        cy.get('button').contains('REFUND ').should('be.disabled')
+                                        cy.get('div.dropdown-row').find('edl-dropdown-item').each((options, index, $list) => {
+                                            var dropdownoption = options.text()
+                                            cy.get('input[placeholder="Please select a reason code"]').click()
+                                            cy.get('div.dropdown-row edl-dropdown-item').contains(dropdownoption).click()
+                                            if (dropdownoption.includes(' Other-please explain ')) {
+                                                cy.get('button').contains('REFUND ').should('be.disabled')
+                                            }
+                                            else {
+                                                cy.get('button').contains('REFUND ').should('be.enabled')
+                                            }
+                                        })
+                                        cy.get('edl-textarea > div > label').invoke('text').then((txt) => {
+                                            expect(txt).to.equal('ENTER REFUND REASON')
+                                        })
+                                        //cy.get('textarea[placeholder="Enter the reason for this refund"]').text('Misplaced item')
+                                        //cy.get('button').contains('REFUND ').should('be.enabled') 
+                                    })
+                                
+                                })
+
+                                        }

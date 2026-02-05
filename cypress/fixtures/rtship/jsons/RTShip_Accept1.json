@@ -1,0 +1,27 @@
+
+{
+    "createOpenShipment": {
+      "testcase": {
+        "tescaseid": "1",
+        "testcasename": "Validate all UI elements text in accept premetered table",
+        "testRequestJson": "RTShip_Accept1.json"
+      },
+      "locationId": "DNEK",
+      "shipment":"DOM_EXP_ASR.xml",
+      "shipmentrequest": [
+        {
+        
+        }
+      ],
+      "merchandiseRequest": [
+       
+      ],
+      "discount": {
+       
+      },
+      "expected": {
+        "id": ""
+      },
+      "action": "login,add_Location,validate_ElementsUI"
+    }
+  }

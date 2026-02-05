@@ -1,0 +1,246 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DFWD-FUSE",
+        "softwareId": "RESA",
+        "appName": "FUSE",
+        "appVersionId": "11.076.1"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-03-24T09:45:53.570+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": false,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DFWD",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "FEDEX_EXPRESS_SAVER",
+      "packagingType": "FEDEX_MEDIUM_BOX",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "ShipperFirst ShipperLast",
+          "company": {
+            "name": "Comp INC."
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699807456",
+                "extension": "4567"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "St Johns Ct",
+            "",
+            ""
+          ],
+          "city": "",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "76258",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "FEDEX_EXPRESS_SAVER",
+        "serviceName": "FedEx Express Saver",
+        "description": "Express Saver"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_MEDIUM_BOX",
+        "displayText": "FedEx Medium Box"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "7",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "CUSTOMER",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "5.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_MEDIUM_BOX"
+        },
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "5",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "8.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "Ref123"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "PO123"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "Ship123"
+            },
+            {
+              "referenceType": "DEPARTMENT_NUMBER",
+              "value": "Ref123"
+            }
+          ],
+          "physicalPackagingType": "FEDEX_MEDIUM_BOX"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14182 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "abcd@xyz.com",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "STATE_ID",
+    "interlineShippingDetails": null
+  }
+}

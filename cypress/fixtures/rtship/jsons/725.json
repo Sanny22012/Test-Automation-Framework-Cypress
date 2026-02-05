@@ -1,0 +1,34 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "725",
+      "testcasename" : "_Retail_OFFICE_DNEK_NON_ACCOUNT_CASH_SKU_201238;201241;706;14085;14082;13378",
+      "testRequestJson" : "725.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "201238",
+      "skuQty" : "1"
+    }, {
+      "skuCd" : "201241",
+      "skuQty" : "2"
+    }, {
+      "skuCd" : "706",
+      "skuQty" : "3"
+    }, {
+      "skuCd" : "14085",
+      "skuQty" : "4"
+    }, {
+      "skuCd" : "14082",
+      "skuQty" : "5"
+    }, {
+      "skuCd" : "13378",
+      "skuQty" : "6"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

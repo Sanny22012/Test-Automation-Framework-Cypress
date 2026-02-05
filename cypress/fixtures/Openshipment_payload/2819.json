@@ -1,0 +1,327 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "OLVA-FUSE",
+        "softwareId": "RESA",
+        "appName": "FUSE",
+        "appVersionId": "11.076.1"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2025-04-16T04:24:52.638+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": null,
+    "sameShipperAndCustomer": null,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "OLVA",
+        "address": {
+          "streetLines": [
+            "4450 Distriplex Cv"
+          ],
+          "city": "Memphis",
+          "stateOrProvinceCode": "TN",
+          "postalCode": "38118",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "4450 Distriplex Cv"
+          ],
+          "city": "Memphis",
+          "stateOrProvinceCode": "TN",
+          "postalCode": "38118",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "INTERNATIONAL_ECONOMY",
+      "documentDescription": "OTHER-Des@397",
+      "packagingType": "YOUR_PACKAGING",
+      "senseawareTagged": false,
+      "shipper": null,
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "Airport",
+            "",
+            ""
+          ],
+          "city": "OLSZTYN",
+          "stateOrProvinceCode": "OL",
+          "postalCode": "10014",
+          "countryCode": "PL",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Recp Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.com"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        },
+        "emailLocale": "en"
+      },
+      "customsClearanceDetail": {
+        "commercialInvoice": {
+          "shipmentPurpose": "PERSONAL_EFFECTS",
+          "specialInstructions": "FunctionalTesting",
+          "freightCharge": {
+            "currency": "USD",
+            "amount": 30
+          },
+          "insuranceCost": {
+            "currency": "USD",
+            "amount": 120
+          },
+          "otherCost": {
+            "currency": "USD",
+            "amount": 60
+          },
+          "originatorName": "OriginatiorName",
+          "termsOfSale": "DAP",
+          "shipperTaxId": "6584",
+          "recipientTaxId": "9657",
+          "customerReferences": [
+            {
+              "referenceType": "CUSTOMER_REFERENCE",
+              "value": "54321"
+            },
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            },
+            {
+              "referenceType": "INVOICE_NUMBER",
+              "value": "87654"
+            }
+          ]
+        },
+        "commodities": [
+          {
+            "countryOfManufacture": "MP",
+            "customsValue": {
+              "amount": "2100.00",
+              "currency": "USD"
+            },
+            "description": "Asian paints",
+            "name": "DOCUMENTS",
+            "numberOfPieces": 2,
+            "quantity": "2",
+            "quantityUnits": "Kilowatts",
+            "unitPrice": {
+              "amount": 1050,
+              "currency": "USD"
+            },
+            "weight": {
+              "measurementType": "MANUAL",
+              "units": "LB",
+              "value": "90.00"
+            },
+            "harmonizedCode": null,
+            "harmonizedCodeDescription": null,
+            "usmcaOriginCriterionCode": null
+          }
+        ],
+        "documentContent": "DOCUMENTS_ONLY",
+        "dutiesPayment": {
+          "paymentType": "ACCOUNT",
+          "responsibleParty": "SENDER",
+          "paymentSource": "SPOS",
+          "payor": {
+            "accountNumber": "140844063"
+          }
+        },
+        "totalCustomsValue": {
+          "amount": "2100",
+          "currency": "USD"
+        },
+        "importerOfRecord": {
+          "accountNumber": "140844063",
+          "address": {
+            "streetLines": [
+              "7800 SW 87th Ave",
+              ""
+            ],
+            "city": "Miami",
+            "stateOrProvinceCode": "FL",
+            "postalCode": "33173",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "contact": {
+            "personName": "Miller",
+            "company": {
+              "name": "Miller"
+            },
+            "emailDetails": {
+              "emailAddress": ""
+            },
+            "phoneNumberDetails": [
+              {
+                "phoneNumber": {
+                  "number": "4699804371"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "customerProvidedCommercialInvoice": false,
+      "shippingDocuments": [
+        {
+          "shippingDocumentTypes": "COMMERCIAL_INVOICE",
+          "shippingDocumentSpecDetail": {
+            "documentFormat": {
+              "imageType": "PDF",
+              "stockType": "PAPER_LETTER",
+              "localization": {
+                "languageCode": "en",
+                "localeCode": "EN"
+              }
+            }
+          },
+          "numberOfCopiesRequired": 4
+        }
+      ],
+      "specialServicesRequested": {
+        "specialServices": null,
+        "holdAtLocationDetail": null,
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "INTERNATIONAL_ECONOMY",
+        "serviceName": "FedEx International Economy",
+        "description": "International Economy"
+      },
+      "packagingDetail": {
+        "packagingType": "YOUR_PACKAGING",
+        "displayText": "Your Packaging"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": {
+            "height": "8",
+            "length": "8",
+            "width": "8",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "400",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "40.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "HANDLES_STRAPS"
+        },
+        {
+          "dimensions": {
+            "height": "8",
+            "length": "8",
+            "width": "8",
+            "units": "IN"
+          },
+          "insuredValue": {
+            "amount": "500",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "REFUSED_INSPECTION_DAMAGE_KNOWN",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "50.00",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [
+            {
+              "referenceType": "P_O_NUMBER",
+              "value": "12345"
+            }
+          ],
+          "physicalPackagingType": "HANDLES_STRAPS"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "ACCOUNT",
+      "accountNumber": "140844063",
+      "responsibleParty": "SENDER",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "10921 Shady Trl",
+          "Ste 105",
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75220-1322",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "SWAPNIL PATIL",
+        "company": {
+          "name": "CSCS TESTING"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "2143510382",
+              "extension": ""
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": null,
+    "interlineShippingDetails": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "action": "login,add_Location,ParcelManagement,select_Inbound"
+    },
+    "locationId": "JMDKX",
+    "Inbound": {
+      "Inbound_Release": [
+        {
+          "location": "A02"
+        }
+      ]
+    }
+  }
+}

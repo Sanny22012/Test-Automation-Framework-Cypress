@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "729",
+      "testcasename" : "_Retail_EXPRESS_ORLA_NON_ACCOUNT_CHECK_SKU_680655",
+      "testRequestJson" : "729.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "680655",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "percentOff" : "10",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

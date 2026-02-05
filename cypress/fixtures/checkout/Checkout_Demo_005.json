@@ -1,0 +1,48 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_005",
+      "testcasename": "Verify Enter Multiple Promo and Cust Satisfaction then tender"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "250",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0002",
+        "skuQty": "200"
+      },
+      {
+        "skuCd": "0009",
+        "skuQty": "100"
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Multiple_promo,Pay_btn_click,Cash_modal_drawer_asert,reciept_skip,Transaction_sum_chkot",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021052100310",
+    "Tracking_details": [
+      {
+        "total_price": "$45.01",
+        "trx_no": "ADSKK0012022013001421"
+      }
+    ]
+  }
+}

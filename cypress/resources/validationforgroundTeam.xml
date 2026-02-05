@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<LssiXmlServices xmlns="http://lssi.fedex.com/xsd/lssiXmlServices" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://lssi.fedex.com/xsd/lssiXmlServices"> 
+<Header> 
+<ClientID>’YOUR CLIENT ID’</ClientID> 
+<SchemaVersion>1.0.0</SchemaVersion> 
+</Header> 
+<UserRequest> 
+<Inputs> 
+<ServiceName>getLocation</ServiceName> 
+<Parameter> 
+<Name>locationCd</Name> 
+<Value>SYD</Value> 
+</Parameter> 
+<Parameter> 
+<Name>targetDt</Name> 
+<Value>10/20/2015</Value> 
+</Parameter>
+</Inputs> 
+</UserRequest> 
+</LssiXmlServices>

@@ -1,0 +1,22 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "726",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CHECK_SKU_201241;14063",
+      "testRequestJson" : "726.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "201241",
+      "skuQty" : "5"
+    }, {
+      "skuCd" : "14063",
+      "skuQty" : "5"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

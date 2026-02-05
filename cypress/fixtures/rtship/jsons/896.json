@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "896",
+      "testcasename" : "_Retail_EXPRESS_OLVA_NON_ACCOUNT_CHECK_SKU_13984",
+      "testRequestJson" : "896.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "13984",
+      "skuQty" : "3"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

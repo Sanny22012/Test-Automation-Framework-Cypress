@@ -1,0 +1,10 @@
+if (data.sposRequest.hasOwnProperty("shipmentrequest")) {
+    if (data.sposRequest.shipmentrequest[0].hasOwnProperty("shipment_type")) {
+    var shipment_type = data.sposRequest.shipmentrequest[0].shipment_type;
+   if(shipment_type=="MPS_SHIPMENT")
+    {
+for()}
+else{
+}
+
+

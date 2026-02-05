@@ -1,0 +1,39 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_015",
+      "testcasename": "Validate Prompt for SKU Price functionality"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "2201",
+        "skuQty": "250",
+        "unit_price": " $0.1500 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CHECK"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,sku_add,Pay_btn_click,Payby_Check,Check_No_Prnt_Rcpt,Transaction_sum_chkot",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022201254",
+    "Tracking_details": [
+      {
+        "trx_no": "DNEK0012021080203925"
+      }
+    ]
+  }
+}

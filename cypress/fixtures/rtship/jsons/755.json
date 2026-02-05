@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "755",
+      "testcasename" : "_Retail_EXPRESS_HNLA_NON_ACCOUNT_CASH_SKU_6792",
+      "testRequestJson" : "755.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "6792",
+      "skuQty" : "25"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO205 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "489",
+      "testcasename" : "DE_Shipment_EXPRESS_ORLA_NON_ACCOUNT_CASH_BUSINESS_FEDEX_EXPRESS_Express Tube_Refused Inspection, Damage Known_1_FedEx Priority Overnight_ONE RATE",
+      "testRequestJson" : "489.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "199 Main St",
+        "addressType" : "BUSINESS",
+        "city" : "Burlington",
+        "phoneNumber" : "4699804371",
+        "state" : "VT",
+        "email" : "abc@xyz.co.in",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "05401",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Tube",
+        "dim" : { },
+        "wt" : "50",
+        "declVal" : "700",
+        "paa" : "Refused Inspection, Damage Known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "ONE RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

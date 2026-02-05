@@ -1,0 +1,192 @@
+{"locationId": "DNEK",
+    "documents": [{
+        "fileName": "25_Page.pdf",
+        "id": "25_PAGE_PDF"
+    }],
+    "contactinfo": [{
+        "lastName": "VLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitevisacc",
+        "firstName": "VFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "VFedex",
+        "id": "Client_SiteMember_VisaCC7",
+        "state": "TX",
+        "email": "aswini.katta@atos.net",
+        "username": "L3AutoSitevisa7"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_VisaCC7",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "N"
+        },
+        {
+            "contactId": "Client_SiteMember_VisaCC7",
+            "orderId": 2,
+            "id": "site_Selection",
+            "page": "SITE_SUMMARY"
+        },
+        {
+            "orderId": 3,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11CSS_SDSTNE_BW_ONE_LAN_BCB_BFSTP_NONE_B_FNT_BLK_VIN_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 4,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 5,
+            "docId": "25_PAGE_PDF",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 6,
+            "docId": "25_PAGE_PDF",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11CSS_SDSTNE_BW_ONE_LAN_BCB_BFSTP_NONE_B_FNT_BLK_VIN_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 7,
+            "id": "select_PrintProperties",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11CSS_SDSTNE_BW_ONE_LAN_BCB_BFSTP_NONE_B_FNT_BLK_VIN_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 8,
+            "id": "select_FinishingOptions",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11CSS_SDSTNE_BW_ONE_LAN_BCB_BFSTP_NONE_B_FNT_BLK_VIN_B_BCK_NO_COVER_PUN_NONE",
+            "orderId": 9,
+            "id": "select_TabsAndPages",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 10,
+            "id": "add_to_cart",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 11,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 12,
+            "id": "delivery",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 13,
+            "id": "shippingInfo",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_VisaCC"
+        },
+        {
+            "orderId": 14,
+            "delOptionId": "TWO_DAY",
+            "id": "deliveryOption_Select",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_VisaCC"
+        },
+        {
+            "contactId": "Client_SiteMember_VisaCC7",
+            "orderId": 15,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 16,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "STORED_CC"
+        },
+        {
+            "contactId": "Client_SiteMember_VisaCC7",
+            "orderId": 17,
+            "docId": "25_PAGE_PDF",
+            "delOptionId": "TWO_DAY",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "STORED_CC",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_VisaCC"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "Credit Card",
+        "id": "STORED_CC",
+        "type": "Credit Card"
+    }],
+    "id": "TC_290",
+    "recipientInfo": [{
+        "lastName": "VLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitevisacc",
+        "firstName": "VFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "VFedex",
+        "id": "Client_SiteMember_VisaCC",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestShipDate": "2020-03-24",
+        "deliveryType": "delivery",
+        "id": "TWO_DAY"
+    }],
+    "desc": "290.Upload pdf  and shipping as delivery to address, order submission with SavedVisa.",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Landscape ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Sand Stone (80 lb.)",
+                "type": "Card Stocks and Specialty"
+            },
+            "color": "Black & White",
+            "printPerPage": "One",
+            "sides": "Double-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {
+            "holePunching": "None",
+            "binding": {
+                "type": "Comb",
+                "frontBindingCover": {
+                    "paper": "Black Vinyl ",
+                    "type": "Standard"
+                },
+                "backBindingCover": {
+                    "paper": "None",
+                    "type": "Standard"
+                }
+            }
+        },
+        "tabs": [],
+        "id": "CPMS_DS_8.5x11CSS_SDSTNE_BW_ONE_LAN_BCB_BFSTP_NONE_B_FNT_BLK_VIN_B_BCK_NO_COVER_PUN_NONE",
+        "product_Name": "Multi Sheet",
+        "blankSheet": []
+    }]
+}

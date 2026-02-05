@@ -1,0 +1,101 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Ship_02",
+      "testcasename": "DE_Both_OFFICE_ERIK_NON_ACCOUNT_CHECK_SKU_6872;4214_BUSINESS_YOUR_Standard_Inspected by FedEx_1_FedEx First Overnight_STANDARD RATE",
+      "testRequestJson": "Checkout_Ship_02.json"
+    },
+    "locationId": "DNEK",
+    "locationtype": "OFFICE",
+    "action": "login,add_Location,Empty_cart,T-log",
+    "shipmentrequest": [
+      {
+        "recipient": [
+          {
+            "name": "RecpFirst RecpLast",
+            "company": "Comp",
+            "country": "United States",
+            "address1": "7900 Legacy Dr",
+            "addressType": "BUSINESS",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "state": "TX",
+            "suggestedAddressType": "RECOMMENDED",
+            "postalcode": "75024",
+            "phoneExtn": "1234"
+          }
+        ],
+        "packaging": {
+          "type": "YOUR",
+          "subtype": "Standard",
+          "dim": {
+            "length": "5",
+            "width": "5",
+            "height": "6"
+          },
+          "wt": "5",
+          "declVal": "200",
+          "paa": "Inspected by FedEx"
+        },
+        "specialServices": {
+          "satDelvFlg": "N"
+        },
+        "serviceRateOption": {
+          "serviceType": "FedEx First Overnight",
+          "serviceRateType": "STANDARD RATE",
+          "Tracking_Number": " FedEx First Overnight "
+        },
+        "customer": {
+          "customerSameAsRecipient": "Y",
+          "name": "CustFirst CustLast",
+          "company": "CUST Company",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699804372",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "additionalEmail": "abc@xyz.com",
+          "govtIdType": "Passport",
+          "shipperReference": {},
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "7890"
+        },
+        "shipper": {
+          "customerDifferentThanShipper": "N",
+          "name": "ShipperFirst ShipperLast",
+          "company": "Comp INC.",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "4567"
+        }
+      }
+    ],
+    "merchandiseRequest": [
+      {
+        "skuCd": "6872",
+        "skuQty": "5"
+      },
+      {
+        "skuCd": "4214",
+        "skuQty": "5"
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CHECK"
+      }
+    ],
+    "retailTransactionId": "DNEK0012021052100301"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "829",
+      "testcasename" : "_Retail_OFFICE_PRIK_NON_ACCOUNT_CHECK_SKU_50652",
+      "testRequestJson" : "829.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "50652",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO221 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

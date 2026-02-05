@@ -1,0 +1,98 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "DG_03",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_FedEx Ground_STANDARD RATE_Adult_2_YOUR_Other Non-Standard",
+      "testRequestJson" : "DG_03.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "129 Pohakulana Pl",
+        "addressType" : "Business",
+        "city" : "Honolulu",
+        "phoneNumber" : "4699804371",
+        "state" : "HI",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "96819",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Other Non-Standard",
+        "pkgCount" : "2",
+        "mpsDim" : [ {
+          "mpsLength" : "2",
+          "mpsWidth" : "3",
+          "mpsHeight" : "4",
+          "mpsWeight" : "24",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+
+          }
+        }, {
+          "mpsLength" : "2",
+          "mpsWidth" : "4",
+          "mpsHeight" : "6",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Drivers",
+        "shipperReference" : {
+          
+        },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

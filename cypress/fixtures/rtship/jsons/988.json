@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "988",
+      "testcasename" : "_Retail_OFFICE_JANK_NON_ACCOUNT_CASH_SKU_14124",
+      "testRequestJson" : "988.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "12683",
+      "skuQty" : "10"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO205 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

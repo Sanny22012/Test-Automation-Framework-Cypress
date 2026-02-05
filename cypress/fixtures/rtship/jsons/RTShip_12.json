@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_12",
+    "testcasename":"Validate ascending descending functionality in Shipment log",
+    "locationid":"DNEK",
+    "shipment":"",
+    "action":"add_Location,validate_ascdec"
+}

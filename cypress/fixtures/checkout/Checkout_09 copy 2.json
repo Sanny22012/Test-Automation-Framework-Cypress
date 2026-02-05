@@ -1,0 +1,57 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_01",
+      "testcasename": "Validate sku functionality in checkout page"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "250"
+      },
+      {
+        "skuCd": "0002",
+        "skuQty": "200"
+      },
+      {
+        "skuCd": "0009",
+        "skuQty": "100",
+        "unit_price": " $0.3000 "
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CHECK"
+      }
+    ],
+    "action_verify_discount": "login,add_Location,Clk_Checkout_assrt,sku_add,edit_qty,verify_discount",
+    "action": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Testing",
+    "action_1": "login,add_Location,Empty_cart,Clk_Checkout_assrt,sku_add,edit_qty,Pay_btn_click,Payby_Check,Check_Prnt_Rcpt,Transaction_sum_chkot,transaction_Summary_Check_Flow",
+    "action_empty_cart": "login,add_Location,Clk_Checkout_assrt",
+    "action_remove_single_item": "login,add_Location,Empty_cart,Clk_Checkout_assrt,add_MutlipleRetailitem,Remove_rtl_single_item",
+    "action_remove_all": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Remove_all_item_cart",
+    "action_edit_multiple_item": "login,add_Location,Empty_cart,add_MutlipleRetailitem",
+    "action_payment_modal_assertion": "login,add_Location,Empty_cart,sku_add,Pay_btn_click,Payment_modal_assertion",
+    "action_promo_modal_assertion": "login,add_Location,Empty_cart,verify_discount",
+    "action_discount_modal_assrt": "login,add_Location,Empty_cart,enter_Discount_chk",
+    "action_multiple_promo": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Multiple_promo",
+    "action_single_promo": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Single_promo",
+    "action_single_cust_sat": "login,add_Location,Empty_cart,add_MutlipleRetailitem,Enter_Cust_sat",
+    "action_cashh": "login,add_Location,Empty_cart,Clk_Checkout_assrt,sku_add,edit_qty,Pay_btn_click,Payby_Cash,Cash_modal_drawer_asert,Transaction_sum_chkot,transaction_Summary_CASH_Flow",
+    "action_cash": "login,add_Location,transaction_Summary_CASH_Flow",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021022301274"
+  }
+
+}

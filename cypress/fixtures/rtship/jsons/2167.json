@@ -1,0 +1,128 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2167",
+      "testcasename" : "DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx 2Day_ONE RATE_Adult_10_FEDEX_EXPRESS_Express Envelop",
+      "testRequestJson" : "2167.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "525 E Big Beaver Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Troy",
+        "phoneNumber" : "4699804371",
+        "state" : "MI",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "48083",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "FEDEX_EXPRESS",
+        "pkgSubType" : "Express Medium Box",
+        "pkgCount" : "10",
+        "mpsDim" : [ {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "2",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "5",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "8",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : { }
+        }, {
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : { }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14183 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

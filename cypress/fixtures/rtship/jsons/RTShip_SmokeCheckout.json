@@ -1,0 +1,81 @@
+{
+    "testcases" : [ 
+        {
+            "testcaseid" : "RTShip_JsonUtility320",
+            "jsonname" : "320.json",
+            "testname" : "320.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_12345_CASH_RESIDENTIAL_FEDEX_EXPRESS_Express Envelope_Refused Inspection_FedEx 2Day_STANDARD RATE"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility1083",
+            "jsonname" : "1083.json",
+            "testname" : "1083.DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_Business_FEDEX_EXPRESS_Express Pak_Inspected by FedEx_FedEx Standard Overnight_STANDARD RATE"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility1063",
+            "jsonname" : "1063.json",
+            "testname" : "1063.DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_Business_FEDEX_EXPRESS_Express Pak_Refused Inspection_FedEx First Overnight_STANDARD RATE"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility1947",
+            "jsonname" : "1947.json",
+            "testname" : "1947.DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_Business_RECP_YOUR_Unpackaged Parts_Inspected by FedEx_FedEx Ground_STANDARD RATE"
+                  },
+          {
+            "testcaseid" : "RTShip_JsonUtility2032",
+            "jsonname" : "2032.json",
+            "testname" : "2032.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_FedEx Ground_STANDARD RATE_Adult_2_YOUR_Non-Standard Box"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility2052",
+            "jsonname" : "2052.json",
+            "testname" : "2052.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CHECK_FedEx Home Delivery_STANDARD RATE_Direct_2_YOUR_Non-Standard Box"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility2177",
+            "jsonname" : "2177.json",
+            "testname" : "2177.DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx 2Day_ONE RATE_Direct_2_FEDEX_EXPRESS_Express Medium Box"
+          },
+          
+          {
+            "testcaseid" : "RTShip_JsonUtility2241",
+            "jsonname" : "2241.json",
+            "testname" : "2241.DE_Shipment_OFFICE_DNEK_ACCOUNT_THIRD PARTY_FedEx Express Saver_STANDARD RATE_Direct_2_FEDEX_EXPRESS_Express Extra Large Box"
+            },
+            {
+                "testcaseid" : "RTShip_JsonUtility2758",
+                "jsonname" : "2758.json",
+                "testname" : "2758.DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_YOUR_Unpackaged Parts_FedEx International Economy_STANDARD RATE_Direct"
+              },
+          {
+            "testcaseid" : "RTShip_JsonUtility2544",
+            "jsonname" : "2544.json",
+            "testname" : "2544.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_YOUR_Standard_FedEx_International_Ground_STANDARD_RATE"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility2802",
+            "jsonname" : "2802.json",
+            "testname" : "2802.DE_Shipment_OFFICE_DNEK_ACCOUNT_THIRD PARTY_FEDEX_EXPRESS_Express 25kg Box_FedEx International Priority_STANDARD RATE_Direct"
+          },
+           {
+            "testcaseid" : "RTShip_JsonUtility2546",
+            "jsonname" : "2546.json",
+            "testname" : "2546.DE_Shipment_OFFICE_DNEK_NON_ACCOUNT_CASH_FEDEX_EXPRESS_Express_Pak_FedEx_International_Priority_STANDARD_RATE"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility3334",
+            "jsonname" : "3334.json",
+            "testname" : "3334.DE_Shipment_OFFICE_DNEK_ACCOUNT_SHIPPER_FedEx International Economy_STANDARD RATE_Direct_YOUR_Shrink Wrapped"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility2545",
+            "jsonname" : "2545.json",
+            "testname" : "2545.DE_Shipment_OFFICE_DNEK_ACCOUNT_RECIPIENT_FedEx International Economy_STANDARD RATE_Adult_2_FedEx_Express_Express Small Box"
+          },
+          {
+            "testcaseid" : "RTShip_JsonUtility2553",
+            "jsonname" : "2553.json",
+            "testname" : "2553.DE_Shipment_OFFICE_DNEK_ACCOUNT_THIRD PARTY_FedEx International Economy_STANDARD RATE_Direct_3_YOUR_Barrel/ Bucket/ Tube"
+          } 
+
+  ]
+  }

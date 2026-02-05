@@ -1,0 +1,8 @@
+{
+  "testcaseid": "RTShip_44",
+  "testcasename": "HalEntry_E2E_Flow_(Ground Error validation, Edit Shelf and Label, Post HAL, Duplicate Check, Extend the expiry date",
+  "locationid": "DFWD",
+  "name": "Jayakumar",
+  "action": "new_login,add_Location,HalEntry_E2E_Flow",
+  "locationtype": "Office"
+}

@@ -1,0 +1,136 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2547",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_SHIPPER_PUERTO RICO_FedEx International Economy__Commodities___3_Standard_",
+      "testRequestJson" : "2547.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "PUERTO RICO",
+        "address1" : "Rue De Havre",
+        "addressType" : "BUSINESS",
+        "city" : "Miramar",
+        "phoneNumber" : "4699804371",
+        "state" : "PR",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "00907",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Use",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@126"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "80",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "15",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "200"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "00907",
+        "brokerCity" : "Miramar",
+        "brokerCountry" : "PUERTO RICO",
+        "brokerState" : "PR"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "PUERTO RICO",
+        "address1" : "Rue De Havre",
+        "addressType" : "BUSINESS",
+        "city" : "Miramar",
+        "phoneNumber" : "4699804371",
+        "state" : "PR",
+        "email" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "00907",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "crate",
+        "COM" : "Thailand"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Ex Works",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

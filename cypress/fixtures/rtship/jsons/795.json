@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "795",
+      "testcasename" : "_Retail_OFFICE_DNEKO_NON_ACCOUNT_CHECK_SKU_1065",
+      "testRequestJson" : "795.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "200876",
+      "skuQty" : "10"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

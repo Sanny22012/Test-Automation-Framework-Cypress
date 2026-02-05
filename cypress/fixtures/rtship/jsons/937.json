@@ -1,0 +1,23 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "937",
+      "testcasename" : "_Retail_OFFICE_ADSKI_NON_ACCOUNT_CHECK_SKU_14017",
+      "testRequestJson" : "937.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "12699",
+      "skuQty" : "10"
+    } ],
+    "discount" : {
+      "promoCd" : "FXO220 ",
+      "custSatisfaction" : { }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

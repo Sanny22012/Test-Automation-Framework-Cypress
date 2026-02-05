@@ -1,0 +1,138 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "4067",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_RECIPIENT_CANADA_FedEx International Priority_YOUR_Document__Producer___Standard",
+      "testRequestJson" : "4067.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Return and Repair",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@123"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Standard",
+        "dim" : {
+          "length" : "5",
+          "width" : "7",
+          "height" : "9"
+        },
+        "wt" : "16",
+        "declVal" : "120",
+        "custVal" : "800",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "K1N1G8",
+        "brokerCity" : "Ottawa",
+        "brokerCountry" : "Canada",
+        "brokerState" : "CN"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Canada",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "Business",
+        "city" : "Ottawa",
+        "phoneNumber" : "4699804372",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "pieces",
+        "COM" : "Antarctica"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+      "usmcaCertificateOfOrigin" : {
+        "customerProvidedUSMCA" : "N",
+        "certifier" : "Producer",
+        "variousproducers" : "N",
+        "producerAvailableOnRequest" : "N",
+        "company" : "FedEx",
+        "country" : "United States",
+        "address" : "7900 Legacy Dr",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "postalcode" : "21218",
+        "combinedPrintedDocument" : "N",
+        "skip" : "N"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

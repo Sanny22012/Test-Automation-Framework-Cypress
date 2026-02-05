@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_10",
+    "testcasename":"Validate log details for different shipment in Shipment log",
+    "locationid":"DNEK",
+    "shipment":"",
+    "action":"add_Location,verify_diffpckglog"
+}

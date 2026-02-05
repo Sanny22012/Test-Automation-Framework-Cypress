@@ -1,0 +1,65 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "action": "login,add_Location"
+    },
+    "locationId": "JMDKX",
+    "Inbound": {
+      "Inbound_Stage": [
+        {
+          "recipientName": "Ava",
+          "carrierName": "FedEx Express",
+          "weight": "10",
+          "parcelType": "Package",
+          "group": "Guest",
+          "recipientEmail": "ava.smith@example.com",
+          "recipientPhone": "0825447415",
+          "senderName": "Main St",
+          "eventName": "12345",
+          "roomNumber": "1111",
+          "boothNumber": "4321",
+          "employeeID": "1234"
+        }
+      ],
+      "Inbound_Process": [
+        {
+          "recipientName": "Ava",
+          "carrierName": "FedEx Express",
+          "weight": "10",
+          "parcelType": "Package",
+          "group": "Guest",
+          "recipientEmail": "ava.smith@example.com",
+          "recipientPhone": "0825447415",
+          "senderName": "Main St",
+          "eventName": "12345",
+          "roomNumber": "1111",
+          "boothNumber": "4321",
+          "employeeID": "1234"
+        }
+      ],
+      "Inbound_Release": [
+      {
+            "location": "A01"
+          
+      }
+    ],
+      "Inbound_Receive": [
+      {
+            "recipientName": "Ava",
+            "carrierName": "FedEx Express",
+            "weight": "10",
+            "parcelType": "Package",
+            "group": "Guest",
+            "recipientEmail": "ava.smith@example.com",
+            "recipientPhone": "0825447415",
+            "senderName": "Main St",
+            "eventName": "12345",
+            "roomNumber": "1111",
+            "boothNumber": "4321",
+            "employeeID": "1234"
+          
+      }
+    ]    
+  }
+  }
+}

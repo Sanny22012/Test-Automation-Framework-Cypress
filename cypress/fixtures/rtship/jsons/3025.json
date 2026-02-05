@@ -1,0 +1,137 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3025",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CHECK_TONGA_FedEx International Economy__Document___4_Shrink Wrapped_",
+      "testRequestJson" : "3025.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "TONGA",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "Eua Island",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Other",
+        "describe" : "Des@603"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Shrink Wrapped",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "15",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "100",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Eua Island",
+        "brokerCountry" : "TONGA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "TONGA",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Eua Island",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "football",
+        "Quantity" : "2",
+        "UnitofMeasure" : "cubic feet",
+        "COM" : "Bosnia-Herzegovina"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

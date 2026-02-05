@@ -1,0 +1,25 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "761",
+      "testcasename" : "_Retail_EXPRESS_NQAA_NON_ACCOUNT_CHECK_SKU_4231",
+      "testRequestJson" : "761.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "merchandiseRequest" : [ {
+      "skuCd" : "4231",
+      "skuQty" : "3"
+    } ],
+    "discount" : {
+      "custSatisfaction" : {
+        "dollarsOff" : "1",
+        "discountReason" : "Job Completed Late"
+      }
+    },
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

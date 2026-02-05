@@ -1,0 +1,131 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3017",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_SHIPPER_EGYPT_FedEx International Economy__Document___3_Other Non-Standard_",
+      "testRequestJson" : "3017.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "EGYPT",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "15th May City",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@595"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Other Non-Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Refused Inspection, Damage Known"
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "6",
+          "mpsHeight" : "6",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Inspected by FedEx, Damage known"
+        } ],
+        "custval" : "250"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "15th May City",
+        "brokerCountry" : "EGYPT"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "EGYPT",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "15th May City",
+        "phoneNumber" : "4699804372",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "bushels",
+        "COM" : "Cameroon"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered At Terminal",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "SHIPPER",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

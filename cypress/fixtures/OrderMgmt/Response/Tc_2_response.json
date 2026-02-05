@@ -1,0 +1,50 @@
+{
+  "output": {
+    "orderGTN": "9000575536850032",
+    "currency": "USD",
+    "productRates": [
+      {
+        "instanceId": "1612179450540",
+        "id": "1452203988882",
+        "priceable": false,
+        "unitPrice": "$11.62",
+        "unitDiscount": "$0.00",
+        "quantity": 1,
+        "linePrice": "$11.62",
+        "lineDiscountAmount": "$0.00",
+        "discountDetails": []
+      }
+    ],
+    "shipments": {},
+    "pickup": {
+      "center": "9957"
+    },
+    "orderPrices": {
+      "priceable": true,
+      "productSubtotal": "$11.62",
+      "handlingAndPacking": "$0.00",
+      "totalProductionAmountBeforeDiscount": "$11.62",
+      "handlingAndPackingDiscount": "$0.00",
+      "shippingAmount": "$0.00",
+      "shippingDiscount": "$0.00",
+      "subtotal": "$11.62",
+      "orderDiscount": "$0.00",
+      "tax": "$1.03",
+      "total": "$12.65",
+      "discountType": "NONE",
+      "promotionDiscountAmount": "$0.00"
+    },
+    "productionCenterDetails": {
+      "address1": "747 3rd Ave",
+      "address2": "",
+      "city": "New York",
+      "stateOrProvinceCode": "NY",
+      "postalCode": "10017",
+      "countryCode": "US",
+      "phone": "2145507532"
+    },
+    "orderMessage": "Thank you, your order has been submitted!",
+    "alerts": []
+  },
+  "successful": true
+}

@@ -1,0 +1,38 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "BS_01",
+      "testcasename" : "BS_Shipment_0661_OFFICE_DNEK_FEDEX_EXPRESS_Express Medium Box_FedEx 2Day_ONE RATE",
+      "testRequestJson" : "BS_01.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "129 Pohakulana Pl",
+        "addressType" : "BUSINESS",
+        "city" : "Honolulu",
+        "phoneNumber" : "4699804371",
+        "state" : "Hl",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "96819",
+        "phoneExtn" : "1234"
+      } ],
+      "packaging" : {
+        "type" : "FEDEX_EXPRESS",
+        "subtype" : "Express Medium Box",
+        "dim" : { },
+        "wt" : "10",
+        "declVal" : "900"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx 2Day",
+        "serviceRateType" : "Standard RATE"
+      }
+    } ]
+  }
+}

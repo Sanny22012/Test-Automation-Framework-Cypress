@@ -1,0 +1,73 @@
+{
+  "createOpenShipment": {
+    "testcase": {
+      "tescaseid": "1",
+      "testcasename": "Verify packaging tab functions in start shipment page",
+      "testRequestJson": "RTShip_packaging.json"
+    },
+    "locationId": "DNEK",
+    "shipmentrequest": [
+      {
+        "payment": [
+          {
+            "type": "NON_ACCOUNT",
+            "payor": "CASH"
+          }
+        ],
+        "recipient": [
+          {
+            "name": "name",
+            "company": "Fedex",
+            "country": "United States",
+            "address1": "7900 Legacy Dr",
+            "address2": "address2",
+            "address3": "address3",
+            "addressType": "Business",
+            "postalCode": "75024",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "phoneExt": "1234",
+            "state": "TX",
+            "email": "3643173@fedex.com",
+            "suggestedAddressType": "RECOMMNDED"
+          }
+        ],
+        "hal": {
+          "halFlg": "RECP_HAL_FL",
+          "halId": "1"
+        },
+        "packaging": {
+          "type": "express",
+          "subType": "Express Envelope",
+          "dim": {
+            "length": "5",
+            "width": "5",
+            "height": "5"
+          },
+          "wt": "10",
+          "declVal": "100",
+          "PAA": "Customer Packed/Prepacked"
+        },
+        "specialServices": {
+          "dryIce": {
+            "dryIceWt": ""
+          },
+          "lithiumBattery": {
+            "lithiumBatteryType": []
+          }
+        },
+        "serviceRateOption": {},
+        "customer": {},
+        "shipper": {}
+      }
+    ],
+    "merchandiseRequest": [
+      {}
+    ],
+    "discount": {},
+    "expected": {
+      "id": ""
+    },
+    "action": "Verify_startshipmentpackaging_UItext"
+  }
+}

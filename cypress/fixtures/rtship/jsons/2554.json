@@ -1,0 +1,137 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2554",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CASH_CANADA_FedEx International Priority_YOUR_Document__Importer___10",
+      "testRequestJson" : "2554.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@133"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "10",
+        "dim" : {
+          "length" : "10",
+          "width" : "10",
+          "height" : "10"
+        },
+        "wt" : "40",
+        "declVal" : "1000",
+        "custVal" : "1500",
+        "paa" : "Refused Inspection"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "K1N1G8",
+        "brokerCity" : "Ottawa",
+        "brokerCountry" : "Canada",
+        "brokerState" : "CN"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Canada",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "Business",
+        "city" : "Ottawa",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Shipper FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "clean yield gram",
+        "COM" : "Sweden"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Free Carrier",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+      "usmcaCertificateOfOrigin" : {
+        "customerProvidedUSMCA" : "N",
+        "certifier" : "Importer",
+        "variousproducers" : "N",
+        "producerAvailableOnRequest" : "N",
+        "company" : "FedEx",
+        "country" : "United States",
+        "address" : "7900 Legacy Dr",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "postalcode" : "21218",
+        "combinedPrintedDocument" : "N",
+        "skip" : "N"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

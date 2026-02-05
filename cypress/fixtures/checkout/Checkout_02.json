@@ -1,0 +1,7 @@
+{
+    "testcaseid":"Checkout_02",
+    "testcasename":"Validate Ui text in checkout page",
+    "locationid":"DNEK",
+    "sku":"",
+    "action":"login,add_Location,verify_UItext"
+}

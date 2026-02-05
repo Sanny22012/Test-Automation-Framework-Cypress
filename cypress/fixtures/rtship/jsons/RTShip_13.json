@@ -1,0 +1,7 @@
+{
+    "testcaseid":"RTShip_13",
+    "testcasename":"Validate search package functionality in Shipment log",
+    "locationid":"DNEK",
+    "shipment":"",
+    "action":"add_Location,verify_searchtracking"
+}

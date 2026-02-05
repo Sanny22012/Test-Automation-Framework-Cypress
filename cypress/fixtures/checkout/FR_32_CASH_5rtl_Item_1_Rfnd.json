@@ -1,0 +1,54 @@
+{
+  "sposRequest": {
+    "testcase": {
+          "testcaseid": "FR_31",
+      "testcasename": "5 Retail Item Paid by Check, refund 5 items",
+	  "testRequestJson": "FR_31.json"
+},
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0002",
+        "skuQty": "20"
+      },
+      {
+        "skuCd": "0009",
+        "skuQty": "100"
+      },
+	   {
+        "skuCd": "0072",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "2332",
+        "skuQty": "10",
+        "unit_price": " $0.1500 "
+      }
+     
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,Clk_Checkout_assrt,add_MutlipleRetailitem,Pay_btn_click,Cash_modal_drawer_asert,reciept_skip,Transaction_sum_chkot,reciept_skip,transaction_Summary_CASH_Flow",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021030401573"
+  }
+}

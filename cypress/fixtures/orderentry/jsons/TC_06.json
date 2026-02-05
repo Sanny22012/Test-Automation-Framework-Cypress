@@ -1,0 +1,176 @@
+{
+    "locationId": "DNEK",
+    "documents": [{
+        "addPrintInstructions": "SI order",
+        "fileName": "100_Page.docx",
+        "normalization": "Don't convert - Keep this size",
+        "id": "100_PAGE_DOCX"
+    }],
+    "contactinfo": [{
+        "lastName": "VLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitevisacc",
+        "firstName": "VFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "VFedex",
+        "id": "Client_SiteMember_VisaCC6",
+        "state": "TX",
+        "email": "aswini.katta@atos.net",
+        "username": "L3AutoSitevisa6"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_VisaCC6",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "Y"
+        },
+        {
+            "orderId": 2,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_SS_8.5x11CSS_ANTGRY_BW_ONE_POR_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_FROSTED_COVER_PUN_NONE",
+            "orderId": 3,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 4,
+            "docId": "100_PAGE_DOCX",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 5,
+            "docId": "100_PAGE_DOCX",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 6,
+            "docId": "100_PAGE_DOCX",
+            "id": "file_Conversion",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 7,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 8,
+            "id": "delivery",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 9,
+            "id": "shippingInfo",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_VisaCC"
+        },
+        {
+            "orderId": 10,
+            "delOptionId": "LOCAL_DELIVERY_AM",
+            "id": "deliveryOption_Select",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_VisaCC"
+        },
+        {
+            "contactId": "Client_SiteMember_VisaCC6",
+            "orderId": 11,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 12,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "STORED_CC"
+        },
+        {
+            "contactId": "Client_SiteMember_VisaCC6",
+            "orderId": 13,
+            "docId": "100_PAGE_DOCX",
+            "delOptionId": "LOCAL_DELIVERY_AM",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "STORED_CC",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_VisaCC"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "Credit Card",
+        "id": "STORED_CC",
+        "type": "Credit Card"
+    }],
+    "id": "TC_268",
+    "recipientInfo": [{
+        "lastName": "VLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitevisacc",
+        "firstName": "VFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "VFedex",
+        "id": "Client_SiteMember_VisaCC",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestShipDate": "2020-03-24",
+        "deliveryType": "delivery",
+        "id": "LOCAL_DELIVERY_AM"
+    }],
+    "desc": "268.Upload doc  and shipping as delivery to address, order submission with SavedVisa.",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Portrait ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Antique Gray (80 lb.)",
+                "type": "Professional Color Papers"
+            },
+            "color": "Black & White",
+            "printPerPage": "One",
+            "sides": "Single-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {
+            "holePunching": "None",
+            "binding": {
+                "type": "Coil",
+                "frontBindingCover": {
+                    "paper": "Frosted Cover ",
+                    "type": "Standard"
+                },
+                "backBindingCover": {
+                    "paper": "Frosted Cover",
+                    "type": "Standard"
+                }
+            }
+        },
+        "tabs": [],
+        "id": "CPMS_SS_8.5x11CSS_ANTGRY_BW_ONE_POR_BCL_BFSTP_NONE_B_FNT_FRO_COV_B_BCK_FROSTED_COVER_PUN_NONE",
+        "product_Name": "Multi Sheet",
+        "blankSheet": [{
+            "paper": "Antique Gray (80 lb.)",
+            "start": "51",
+            "end": "51"
+        }]
+    }]
+}

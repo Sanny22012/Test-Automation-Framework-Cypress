@@ -1,0 +1,140 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3235",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_RECIPIENT_MALTA_FedEx International Priority__Commodities___4_Ice Chests/ Coolers_",
+      "testRequestJson" : "3235.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "MALTA",
+        "address1" : "4000 Luqa LQA ",
+        "addressType" : "BUSINESS",
+        "city" : "Luqa",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@813"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Ice Chests/ Coolers",
+        "pkgCount" : "4",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "10",
+          "mpsHeight" : "5",
+          "mpsWeight" : "45",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "10",
+          "mpsHeight" : "5",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "20",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "65",
+          "mpsPAA" : "Packed by FedEx, Damage known"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "10",
+          "mpsHeight" : "20",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Luqa",
+        "brokerCountry" : "MALTA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "3",
+        "UnitofMeasure" : "curie",
+        "COM" : "Guam"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "750982840"
+    } ]
+  }
+}

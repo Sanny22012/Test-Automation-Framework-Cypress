@@ -1,0 +1,146 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3126",
+      "testcasename" : "IN_Shipment_ERIK_NON_ACCOUNT_CHECK_BELARUS_FedEx International Economy__Document___5_Unpackaged Parts_",
+      "testRequestJson" : "3126.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "BELARUS",
+        "address1" : "National Minsk",
+        "addressType" : "BUSINESS",
+        "city" : "Migay",
+        "phoneNumber" : "4699804371",
+        "state" : "HO",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Use",
+        "documenttype" : "Other",
+        "describe" : "Des@704"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Unpackaged Parts",
+        "pkgCount" : "5",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "80",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Migay",
+        "brokerCountry" : "BELARUS",
+        "brokerState" : "HO"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "BELARUS",
+        "address1" : "National Minsk",
+        "addressType" : "BUSINESS",
+        "city" : "Migay, HO",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "leaf",
+        "COM" : "Slovak Republic"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

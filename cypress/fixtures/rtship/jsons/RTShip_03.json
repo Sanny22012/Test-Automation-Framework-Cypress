@@ -1,0 +1,9 @@
+{
+    "testcaseid":"RTShip_03",
+    "testcasename":"Validate undo functionality in accept premetered table",
+    "username":"3643173",
+    "password":"3643173",
+    "locationid":"DNEK",
+    "shipment":"DOM_GND_ASR.xml",
+    "action":"shipment_Creation,login,add_Location,validate_removeundo"
+}

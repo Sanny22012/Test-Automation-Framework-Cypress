@@ -1,0 +1,6 @@
+{
+    "testcaseid":"RTShip_21",
+    "testcasename":"Verify HAL popup error messages",
+    "locationid":"DNEK",
+    "action":"login,add_Location,verify_HAL_Popup_Errormsgs"
+}

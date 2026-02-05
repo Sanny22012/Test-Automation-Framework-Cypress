@@ -1,0 +1,224 @@
+{
+  "createOpenShipmentRequest": {
+    "headerDetails": {
+      "workstationDetails": {
+        "deviceId": "DFWD-FUSE",
+        "softwareId": "RESA",
+        "appName": "FUSE",
+        "appVersionId": "11.026.0-rc.6"
+      },
+      "teamMemberId": "6223267",
+      "requestDateTime": "2024-12-16T12:01:16.412+00:00"
+    },
+    "outboundTrackingNumber": null,
+    "modifyShipment": false,
+    "sameShipperAndRecipient": false,
+    "sameShipperAndCustomer": true,
+    "locationDetails": {
+      "groundAfterPickup": true,
+      "expressAfterPickup": true,
+      "transactionLocationInfo": {
+        "code": "DFWD",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      },
+      "servingLocationInfo": {
+        "code": "",
+        "address": {
+          "streetLines": [
+            "2963 N Airfield Dr"
+          ],
+          "city": "Dallas",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75261",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        }
+      }
+    },
+    "requestedShipment": {
+      "serviceType": "STANDARD_OVERNIGHT",
+      "packagingType": "FEDEX_ENVELOPE",
+      "senseawareTagged": false,
+      "shipper": {
+        "address": {
+          "streetLines": [
+            "14181 Noel Rd",
+            null,
+            null
+          ],
+          "city": "DALLAS",
+          "stateOrProvinceCode": "TX",
+          "postalCode": "75254",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "CustFirst CustLast",
+          "company": {
+            "name": "CUST Company"
+          },
+          "emailDetails": {
+            "emailAddress": ""
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804372",
+                "extension": "7890"
+              }
+            }
+          ]
+        }
+      },
+      "recipient": {
+        "address": {
+          "streetLines": [
+            "3515c S Jefferson St",
+            "",
+            ""
+          ],
+          "city": "FALLS CHURCH",
+          "stateOrProvinceCode": "VA",
+          "postalCode": "22041",
+          "countryCode": "US",
+          "addressClassification": "BUSINESS"
+        },
+        "contact": {
+          "personName": "RecpFirst RecpLast",
+          "company": {
+            "name": "Comp"
+          },
+          "emailDetails": {
+            "emailAddress": "abc@xyz.co.in"
+          },
+          "phoneNumberDetails": [
+            {
+              "phoneNumber": {
+                "number": "4699804371",
+                "extension": "1234"
+              }
+            }
+          ]
+        }
+      },
+      "shippingDocuments": [],
+      "specialServicesRequested": {
+        "specialServices": [
+          {
+            "specialServiceType": "HOLD_AT_LOCATION",
+            "specialServiceSubType": "",
+            "displayText": "",
+            "description": ""
+          }
+        ],
+        "holdAtLocationDetail": {
+          "locationId": "NDVNY",
+          "address": {
+            "streetLines": [
+              "5101 Wilson Blvd",
+              ""
+            ],
+            "city": "Arlington",
+            "stateOrProvinceCode": "VA",
+            "postalCode": "22205",
+            "countryCode": "US",
+            "addressClassification": "BUSINESS"
+          },
+          "company": {
+            "name": "Safeway 1358"
+          },
+          "phoneNumber": {
+            "phoneNumber": {
+              "number": ""
+            }
+          },
+          "displayName": "FedEx at Safeway",
+          "locationType": null
+        },
+        "homeDeliveryDetail": null
+      },
+      "serviceDetail": {
+        "serviceType": "STANDARD_OVERNIGHT",
+        "serviceName": "FedEx Standard Overnight",
+        "description": "Standard Overnight"
+      },
+      "packagingDetail": {
+        "packagingType": "FEDEX_ENVELOPE",
+        "displayText": "FedEx Envelope"
+      },
+      "requestedPackageLineItems": [
+        {
+          "dimensions": null,
+          "insuredValue": {
+            "amount": "200",
+            "currency": "USD"
+          },
+          "specialHandlingDetail": "INSPECTED",
+          "specialServicesRequested": null,
+          "weight": {
+            "units": "LB",
+            "value": "0.20",
+            "measurementType": "MANUAL"
+          },
+          "dryIceWeight": null,
+          "batteryClassifications": [],
+          "customerReferences": [],
+          "physicalPackagingType": "FEDEX_ENVELOPE"
+        }
+      ]
+    },
+    "paymentOption": {
+      "paymentType": "NON_ACCOUNT",
+      "paymentSource": "SPOS"
+    },
+    "customer": {
+      "address": {
+        "streetLines": [
+          "14181 Noel Rd",
+          null,
+          null
+        ],
+        "city": "DALLAS",
+        "stateOrProvinceCode": "TX",
+        "postalCode": "75254",
+        "countryCode": "US",
+        "addressClassification": "BUSINESS"
+      },
+      "contact": {
+        "personName": "CustFirst CustLast",
+        "company": {
+          "name": "CUST Company"
+        },
+        "emailDetails": {
+          "emailAddress": "",
+          "alternateEmailAddress": ""
+        },
+        "phoneNumberDetails": [
+          {
+            "phoneNumber": {
+              "number": "4699804372",
+              "extension": "7890"
+            }
+          }
+        ]
+      }
+    },
+    "labelSpecification": {
+      "formatType": "COMMON2D",
+      "imageType": "ZPLII",
+      "stockType": "STOCK_4X6",
+      "printingOrientation": "TOP_EDGE_OF_TEXT_FIRST"
+    },
+    "customerVerificationMethod": "DRIVING_LICENSE",
+    "interlineShippingDetails": null
+  }
+}

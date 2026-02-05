@@ -1,0 +1,147 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "3295",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_RECIPIENT_SLOVENIA_FedEx International Priority__Commodities___5_Unpackaged Parts_",
+      "testRequestJson" : "3295.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "SLOVENIA",
+        "address1" : "6333 19  Secoviljie ",
+        "addressType" : "BUSINESS",
+        "city" : "Slovenj Gradec",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Commodities",
+        "shipmentpurpose" : "Personal Use",
+        "documenttype" : "Other",
+        "describe" : "Des@873"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Unpackaged Parts",
+        "pkgCount" : "5",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "40",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Refused Inspection, Damage known"
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "20",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "4",
+          "mpsHeight" : "5",
+          "mpsWeight" : "30",
+          "mpsDeclVal" : "30",
+          "mpsPAA" : "Refused Inspection"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Priority",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Raj",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Slovenj Gradec",
+        "brokerCountry" : "SLOVENIA"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "1",
+        "UnitofMeasure" : "gross lines",
+        "COM" : "Burundi"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

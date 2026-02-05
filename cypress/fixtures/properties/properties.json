@@ -1,0 +1,20 @@
+{
+    
+  "fuse": [
+      {
+        "level": "L1",
+        "URL": "https://devsso.secure.fedex.com/oe/",
+        "NGAPI":"https://apibase.idev.fedex.com/order/fedexoffice/v1/orders"
+      },
+      {
+        "level": "L3",
+        "URL": "https://fuse-order-entry-test.devapp.paas.fedex.com/oe/",
+        "NGAPI":"https://apidrt.idev.fedex.com/order/fedexoffice/v1/orders"
+      },
+      {
+        "level": "L6",
+        "URL": "https://stagesso.secure.fedex.com/oe/",
+        "NGAPI":"https://apibase.idev.fedex.com/order/fedexoffice/v1/orders"
+      }
+    ]
+}

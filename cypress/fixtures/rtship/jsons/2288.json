@@ -1,0 +1,138 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2288",
+      "testcasename" : "DE_Shipment_EXPRESS_DFWD_NON_ACCOUNT_CHECK_FedEx Ground_STANDARD RATE_Direct_5_YOUR_Handles/ Straps",
+      "testRequestJson" : "2288.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "BUSINESS",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Handles/ Straps",
+        "pkgCount" : "5",
+        "mpsDim" : [ {
+          "mpsLength" : "1",
+          "mpsWidth" : "1",
+          "mpsHeight" : "1",
+          "mpsWeight" : "5",
+          "mpsDeclVal" : "400",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Packed with Equipment (UN3481, PI966)"
+            }
+          }
+        }, {
+          "mpsLength" : "2",
+          "mpsWidth" : "2",
+          "mpsHeight" : "2",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "500",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "3",
+          "mpsWidth" : "3",
+          "mpsHeight" : "3",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "600",
+          "mpsPAA" : "Inspected by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "4",
+          "mpsWidth" : "4",
+          "mpsHeight" : "4",
+          "mpsWeight" : "80",
+          "mpsDeclVal" : "700",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes"
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "5",
+          "mpsHeight" : "5",
+          "mpsWeight" : "100",
+          "mpsDeclVal" : "800",
+          "mpsPAA" : "Refused Inspection, Damage Known",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Contained in Equipment (UN3091, PI970)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "N",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

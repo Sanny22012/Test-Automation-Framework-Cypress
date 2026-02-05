@@ -1,0 +1,192 @@
+{
+    "locationId": "DNEKO",
+    "documents": [{
+        "fileName": "25_Page.pdf",
+        "id": "25_PAGE_PDF"
+    }],
+    "contactinfo": [{
+        "lastName": "ALastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Siteamexcc",
+        "firstName": "AFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "AFedex",
+        "id": "Client_SiteMember_AmexCC2",
+        "state": "TX",
+        "email": "aswini.katta@atos.net",
+        "username": "L3AutoSiteamex2"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "Y"
+        },
+        {
+            "orderId": 2,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_LZ60_FC_ONE_LAN_BCL_BFSTP_NONE_B_FNT_ANTIQUE_GRAY_B_BCK_BLUE_VINYL_PUN_NONE",
+            "orderId": 3,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 4,
+            "docId": "25_PAGE_PDF",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 5,
+            "docId": "25_PAGE_PDF",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_LZ60_FC_ONE_LAN_BCL_BFSTP_NONE_B_FNT_ANTIQUE_GRAY_B_BCK_BLUE_VINYL_PUN_NONE",
+            "orderId": 6,
+            "id": "select_PrintProperties",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_LZ60_FC_ONE_LAN_BCL_BFSTP_NONE_B_FNT_ANTIQUE_GRAY_B_BCK_BLUE_VINYL_PUN_NONE",
+            "orderId": 7,
+            "id": "select_FinishingOptions",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_LZ60_FC_ONE_LAN_BCL_BFSTP_NONE_B_FNT_ANTIQUE_GRAY_B_BCK_BLUE_VINYL_PUN_NONE",
+            "orderId": 8,
+            "id": "select_TabsAndPages",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 9,
+            "id": "add_to_cart",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 10,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 11,
+            "id": "delivery",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 12,
+            "id": "shippingInfo",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_AmexCC"
+        },
+        {
+            "orderId": 13,
+            "delOptionId": "TWO_DAY",
+            "id": "deliveryOption_Select",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_AmexCC"
+        },
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 14,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 15,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "STORED_CC"
+        },
+        {
+            "contactId": "Client_SiteMember_AmexCC2",
+            "orderId": 16,
+            "docId": "25_PAGE_PDF",
+            "delOptionId": "TWO_DAY",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "STORED_CC",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_AmexCC"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "Credit Card",
+        "id": "STORED_CC",
+        "type": "Credit Card"
+    }],
+    "id": "TC_272",
+    "recipientInfo": [{
+        "lastName": "ALastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Siteamexcc",
+        "firstName": "AFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "AFedex",
+        "id": "Client_SiteMember_AmexCC",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm1"
+    }],
+    "deliveryOption": [{
+        "requestShipDate": "2020-03-24",
+        "deliveryType": "delivery",
+        "id": "TWO_DAY"
+    }],
+    "desc": "272.Upload pdf  and shipping as delivery to address, order submission with SavedAmericanExpress.",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Landscape ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Laser (60 lb.)",
+                "type": "Professional White Papers"
+            },
+            "color": "Full Color",
+            "printPerPage": "One",
+            "sides": "Double-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {
+            "holePunching": "None",
+            "binding": {
+                "printFirstPageOnCover": "No",
+                "type": "Coil",
+                "frontBindingCover": {
+                    "paper": "Antique Gray ",
+                    "type": "Card and Cover Stocks"
+                },
+                "backBindingCover": {
+                    "paper": "Blue Vinyl",
+                    "type": "Standard"
+                }
+            }
+        },
+        "tabs": [],
+        "id": "CPMS_DS_8.5x11PWP_LZ60_FC_ONE_LAN_BCL_BFSTP_NONE_B_FNT_ANTIQUE_GRAY_B_BCK_BLUE_VINYL_PUN_NONE",
+        "product_Name": "Multi Sheet",
+        "blankSheet": [{
+            "paper": "Laser (80 lb.)",
+            "start": "23",
+            "end": "23"
+        }]
+    }]
+}

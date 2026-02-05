@@ -1,0 +1,10 @@
+{
+    "createOpenShipment": {
+    "testcaseid":"RTShip_26",
+    "testcasename":"Accept All Packages functionality",
+    "shipment": "DOM_EXP_ASR.xml",
+    "locationId":"DNEK",
+    "count": 3,
+    "action":"create_MutlipleShipment,login,add_Location,acceptpremetered,validate_AcceptPackage_Scenarios"
+}
+}

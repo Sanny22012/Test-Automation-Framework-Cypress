@@ -1,0 +1,9 @@
+{
+  "testcaseid": "RTShip_BS_01",
+  "testcasename": "Accept-Premetered Billable_Stamp_SPS",
+  "locationid": "DNEK",
+  "name": "Sanny",
+  "action": "new_login,add_Location,Billable_Stamp",
+  "locationtype": "Office",
+  "jsonname" : "BS_01.json"
+}

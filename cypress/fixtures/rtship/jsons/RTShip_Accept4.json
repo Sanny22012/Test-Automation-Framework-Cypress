@@ -1,0 +1,28 @@
+
+
+{
+    "createOpenShipment": {
+      "testcase": {
+        "tescaseid": "4",
+        "testcasename": "Validate packedby scenario for different shipment in accept premetered table",
+        "testRequestJson": "RTShip_Accept4.json"
+      },
+      "locationId": "DNEK",
+      "shipment":"",
+      "shipmentrequest": [
+        {
+        
+        }
+      ],
+      "merchandiseRequest": [
+       
+      ],
+      "discount": {
+       
+      },
+      "expected": {
+        "id": ""
+      },
+      "action": "login,add_Location,validate_packedby"
+    }
+}

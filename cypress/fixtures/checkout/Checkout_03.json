@@ -1,0 +1,7 @@
+{
+    "testcaseid":"Checkout_03",
+    "testcasename":"Validate payment option in checkout page",
+    "locationid":"DNEK",
+    "sku":"0001",
+    "action":"login,add_Location,payoption_validation"
+}

@@ -1,0 +1,126 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2598",
+      "testcasename" : "IN_Shipment_DFWD_ACCOUNT_RECIPIENT_Oman_FedEx Ground_FEDEX_GROUND_Document_____Express Medium Box",
+      "testRequestJson" : "2598.json"
+    },
+    "locationId" : "DFWD",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Sample",
+        "documenttype" : "Interoffice Document (e.g. memo)",
+        "describe" : "Des@176"
+      },
+      "packaging" : {
+        "type" : "YOUR",
+        "subtype" : "Standard",
+        "dim" : {
+          "length" : "8",
+          "width" : "8",
+          "height" : "8"
+        },
+        "wt" : "8",
+        "declVal" : "8",
+        "custVal" : "50",
+        "paa" : "Inspected by FedEx, Damage known"
+      },
+      "specialServices" : {
+        "lithiumBattery" : {
+          "lithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)", "Ion Contained in Equipment (UN3481, PI967)" ]
+        },
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Faf",
+        "brokerPhonenumber" : "4123412341",
+        "brokerCity" : "Al Buraimi",
+        "brokerCountry" : "Oman"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14182 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75241",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "books ",
+        "Quantity" : "2",
+        "UnitofMeasure" : "hundredweight",
+        "COM" : "Qatar"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered at Place",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+      "usmcaCertificateOfOrigin" : {
+        "skip" : "Y"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "140844063"
+    } ]
+  }
+}

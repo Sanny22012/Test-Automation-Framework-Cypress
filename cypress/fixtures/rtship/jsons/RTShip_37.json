@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_37",
+    "testcasename": "DailyScan_Add_Multiple_Shipments(Adding multiple shipments-Edit Flow,Remove Pakage,Error Validation,verify counts)",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,DailyScan_Add_Multiple_Shipments",
+    "locationtype": "Office"
+  }

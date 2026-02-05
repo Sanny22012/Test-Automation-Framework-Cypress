@@ -1,0 +1,41 @@
+{
+    "testcases": [
+        {
+            "testcaseid": "Checkout_Demo_001",
+            "jsonname": "Checkout_Demo_001.json",
+            "testname": "Verify Entering valid and invalid SKU to the cart"
+        },
+        {
+            "testcaseid": "Checkout_Demo_002",
+            "jsonname": "Checkout_Demo_002.json",
+            "testname": "Verify add multiple retail item,Edit and  Remove ALL from Cart"
+        },
+        {
+            "testcaseid": "Checkout_Demo_003",
+            "jsonname": "Checkout_Demo_003.json",
+            "testname": "Verify Tender Payment with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Demo_004",
+            "jsonname": "Checkout_Demo_004.json",
+            "testname": "Verify Tender Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Demo_005",
+            "jsonname": "Checkout_Demo_005.json",
+            "testname": "Verify Enter Multiple Promo and Cust Satisfaction then tender"
+        },
+        {
+            "testcaseid": "Checkout_Demo_006",
+            "jsonname": "Checkout_Demo_006.json",
+            "testname": "Verify Tender Payment and partial Refund with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Demo_007",
+            "jsonname": "Checkout_Demo_007.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        }
+    ]
+}
+
+

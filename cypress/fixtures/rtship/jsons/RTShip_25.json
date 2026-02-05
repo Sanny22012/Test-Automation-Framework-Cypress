@@ -1,0 +1,9 @@
+{
+    
+    "testcaseid":"RTShip_25",
+    "testcasename":"Validate Receipt options functionality",
+    "locationid":"PRIA",
+    "shipment":"DOMGND_HAL.xml",
+    "action":"shipment_Creation,login,add_Location,acceptpremetered,validate_Receipt_Options"
+    
+}

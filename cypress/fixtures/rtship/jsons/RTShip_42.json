@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_41",
+    "testcasename": "Validation on Release Flow(Til Recipient Section)",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,ReleaseFlow_Validation",
+    "locationtype": "Office"
+  }

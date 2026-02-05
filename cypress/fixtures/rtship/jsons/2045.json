@@ -1,0 +1,106 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2045",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_NON_ACCOUNT_CHECK_FedEx Home Delivery_STANDARD RATE_Indirect_3_YOUR_Other Non-Standard",
+      "testRequestJson" : "2045.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "BUSINESS",
+        "city" : "Plano",
+        "phoneNumber" : "4699804371",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Other Non-Standard",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "9",
+          "mpsWidth" : "7",
+          "mpsHeight" : "7",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "8",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : { }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "8",
+          "mpsHeight" : "9",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "7",
+          "mpsPAA" : "Customer packed/ Prepacked",
+          "mpsServices" : { }
+        }, {
+          "mpsLength" : "6",
+          "mpsWidth" : "7",
+          "mpsHeight" : "5",
+          "mpsWeight" : "7",
+          "mpsDeclVal" : "6",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Adult"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75420",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Demo_06",
+      "testcasename": "Verify Tender Payment with CHECK Flow"
+    },
+    "locationId": "DNEK",
+    "merchandiseRequest": [
+      {
+        "skuCd": "0001",
+        "skuQty": "250",
+        "unit_price": " $0.1500 "
+      },
+      {
+        "skuCd": "0002",
+        "skuQty": "200"
+      },
+      {
+        "skuCd": "0009",
+        "skuQty": "100"
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CHECK"
+      }
+    ],
+    "action": "login,add_Location,Empty_cart,sku_add,edit_qty,verify_viewcartUItext,Pay_btn_click,Payby_Check,Check_No_Prnt_Rcpt,Transaction_sum_chkot",
+    "discount": {
+      "disc_no": 2,
+      "promoCd": "CPO501",
+      "promoCd_1": "FXO221",
+      "custSatisfaction": {
+        "percentOff": "10",
+        "discountReason": "Other-please explain",
+        "discountReasonText": "Text message for Other-please explain"
+      }
+    },
+    "retailTransactionId": "DNEK0012021030401572",
+    "Tracking_details": [
+      {
+        "total_price": "$40.59",
+        "trx_no": "DNEK0012022012012896"
+      }
+    ]
+  }
+}

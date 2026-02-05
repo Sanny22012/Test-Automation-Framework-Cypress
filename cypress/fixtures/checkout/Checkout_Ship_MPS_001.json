@@ -1,0 +1,111 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Ship_MPS_001",
+      "testcasename": "Verify MPS Express Packaging able to add cart and Tender Payment with CASH",
+      "testRequestJson": "Checkout_Ship_MPS_001.json"
+    },
+    "locationId": "DNEK",
+    "locationtype": "OFFICE",
+    
+    "action": "login,add_Location,Empty_cart,temp_ship,mps_cart_vald,Pay_btn_click,Cash_modal_drawer_asert,reciept_skip,Transaction_sum_chkot",
+    "shipmentrequest": [
+      {
+        "recipient": [
+          {
+            "name": "RecpFirst RecpLast",
+            "company": "Comp",
+            "country": "United States",
+            "address1": "8100 Memorial Ln",
+            "address2": "Apt 1025",
+            "addressType": "RESIDENTIAL",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "state": "TX",
+            "email": "abc@xyz.com",
+            "suggestedAddressType": "RECOMMENDED",
+            "postalcode": "75024",
+            "phoneExtn": "1234"
+          }
+        ],
+        "shipment_type": "MPS_SHIPMENT",
+        
+        "requestedPackageLineItems": {
+          "packageCount": "4",
+          "declared_value": "200",
+          "weight": "2.00",
+          "specialHandlingDetail": "CUSTOMER"
+        },
+        "packaging": {
+          "type": "FEDEX_EXPRESS",
+          "subtype": "Express Envelope",
+          "dim": {},
+          "wt": "0.1",
+          "declVal": "100",
+          "paa": "Customer packed/ Prepacked"
+        },
+        "specialServices": {
+          "satDelvFlg": "N"
+        },
+        "serviceRateOption": {
+          "serviceType": "FedEx Express Saver",
+          "serviceRateType": "ONE RATE",
+          "signatureType": "Adult Signature Required",
+          "Tracking_Number": ""
+        },
+	
+        "customer": {
+          "customerSameAsRecipient": "Y",
+          "name": "CustFirst CustLast",
+          "company": "CUST Company",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699804372",
+          "state": "TX",
+          "email": "abcd@xyz.com",
+          "govtIdType": "Drivers",
+          "shipperReference": {
+            "reference": "Ref123",
+            "invoiceNumber": "Ship123",
+            "poNumber": "PO123",
+            "deptNumber": "Ref123"
+          },
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "7890"
+        },
+        "shipper": {
+          "customerDifferentThanShipper": "N",
+          "name": "ShipperFirst ShipperLast",
+          "company": "Comp INC.",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "4567"
+        }
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CASH"
+      }
+    ],
+    "retailTransactionId": "DNEK0012021060500969",
+    "Tracking_details": [
+      {
+        "total_price": "$81.30",
+        "trx_no": "DNEK0012022012012875",
+        "track_no": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "testcaseid": "RTShip_36",
+    "testcasename": "Daily_Scan_Flow - single piece shipment, validation error scenario, Edit self, Edit Label, Complete scan",
+    "locationid": "DNEK",
+    "name": "Jayakumar",
+    "action": "new_login,addLocation,Hal_DailyScan_Flow",
+    "locationtype": "Office"
+  }

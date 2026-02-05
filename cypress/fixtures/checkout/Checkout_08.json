@@ -1,0 +1,10 @@
+{
+    "testcaseid":"Checkout_08",
+    "testcasename":"Transaction summary validation-Retail item",
+    "locationid":"DNEK",
+    "retailTransactionId":"DNEK1002020111800118",
+    "skucode":"0001",
+    "action":"login,add_Location,transaction_Summary",
+    "price":"$0.15,$0.00,$0.15,$0.15"
+ 
+}

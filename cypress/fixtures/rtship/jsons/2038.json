@@ -1,0 +1,119 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2038",
+      "testcasename" : "DE_Shipment_EXPRESS_OLVA_NON_ACCOUNT_CASH_FedEx Ground_STANDARD RATE_Indirect_3_YOUR_Luggage",
+      "testRequestJson" : "2038.json"
+    },
+    "locationId" : "OLVA",
+    "locationtype" : "EXPRESS",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "Recp Name",
+        "company" : "Recp Comp",
+        "country" : "United States",
+        "address1" : "950 Bennett Rd",
+        "addressType" : "Business",
+        "city" : "Orlando",
+        "phoneNumber" : "4699804371",
+        "state" : "FL",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "32803",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Luggage",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "6",
+          "mpsWidth" : "7",
+          "mpsHeight" : "5",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "9",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)", "Ion Contained in Equipment (UN3481, PI967)" ]
+            }
+          }
+        }, {
+          "mpsLength" : "7",
+          "mpsWidth" : "7",
+          "mpsHeight" : "5",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)", "Ion Contained in Equipment (UN3481, PI967)" ]
+            }
+          }
+        }, {
+          "mpsLength" : "8",
+          "mpsWidth" : "7",
+          "mpsHeight" : "5",
+          "mpsWeight" : "9",
+          "mpsDeclVal" : "15",
+          "mpsPAA" : "Inspected by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "No",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : [ "Metal Packed with Equipment (UN3091, PI969)", "Ion Contained in Equipment (UN3481, PI967)" ]
+            }
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Ground",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699804372",
+        "state" : "TX",
+        "email" : "abcd@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CASH"
+    } ]
+  }
+}

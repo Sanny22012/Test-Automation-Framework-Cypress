@@ -1,0 +1,111 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Ship_03",
+      "testcasename": "Verify single Shipment associated with SHIPPER account item able to add to cart and complete transaction",
+      "testRequestJson": "Checkout_Ship_03.json"
+    },
+    "locationId": "DNEK",
+    "locationtype": "OFFICE",
+    "action": "login,add_Location,Empty_cart,temp_ship,Pay_btn_click,label_alert,reciept_skip,Transaction_sum_chkot",
+    "action_dummy": "Pay_btn_click,Transaction_sum_chkot",
+    "shipmentrequest": [
+      {
+        "recipient": [
+          {
+            "name": "Recp Name",
+            "company": "Recp Comp",
+            "country": "United States",
+            "address1": "7900 Legacy Dr",
+            "addressType": "Business",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "state": "TX",
+            "email": "abc@xyz.com",
+            "suggestedAddressType": "RECOMMENDED",
+            "postalcode": "75024",
+            "phoneExtn": "1234"
+          }
+        ],
+        "hal": {
+          "halId": "1",
+          "halflg": "RECP_HAL_FLG"
+        },
+        "packaging": {
+          "type": "YOUR",
+          "subtype": "Shrink Wrapped",
+          "dim": {
+            "length": "5",
+            "width": "5",
+            "height": "6"
+          },
+          "wt": "5",
+          "declVal": "2000",
+          "paa": "Inspected by FedEx, Damage known"
+        },
+        "specialServices": {
+          "satDelvFlg": "N"
+        },
+        "serviceRateOption": {
+          "serviceType": "FedEx Standard Overnight",
+          "serviceRateType": "STANDARD RATE",
+          "signatureType": "Adult"
+        },
+        "customer": {
+          "customerSameAsRecipient": "Y",
+          "name": "CustFirst CustLast",
+          "company": "CUST Company",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699804372",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "additionalEmail": "abc@xyz.com",
+          "govtIdType": "Driver's License",
+          "shipperReference": {
+            "reference": "Ref123",
+            "invoiceNumber": "Ship123",
+            "poNumber": "PO123",
+            "deptNumber": "Ref123"
+          },
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "7890"
+        },
+        "shipper": {
+          "customerDifferentThanShipper": "N",
+          "name": "ShipperFirst ShipperLast",
+          "company": "Comp INC.",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "address2": "Suite A",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "4567"
+        }
+      }
+    ],
+    "payment": [
+      {
+        "type": "ACCOUNT",
+        "payor": "SHIPPER",
+        "accountNumber": "140844063"
+      }
+    ],
+    "retailTransactionId": "DNEK0012021060801295",
+    "trackingnumber": " 79480513839",
+    "Tracking_details": [
+      {
+        "total_price": "$28.55",
+        "trx_no": "ADSKK0012022012801419",
+        "track_no": "794605135752"
+      }
+    ]
+  }
+}

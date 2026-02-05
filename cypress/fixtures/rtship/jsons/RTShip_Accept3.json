@@ -1,0 +1,29 @@
+
+
+{
+    "createOpenShipment": {
+      "testcase": {
+        "tescaseid": "3",
+        "testcasename": "Validate pagination function in Shipment log",
+        "testRequestJson": "RTShip_Accept3.json"
+      },
+      "locationId": "DNEK",
+      "shipment":"",
+      "shipmentrequest": [
+        {
+        
+        }
+      ],
+      "merchandiseRequest": [
+       
+      ],
+      "discount": {
+       
+      },
+      "expected": {
+        "id": ""
+      },
+      "action": "login,add_Location,verify_searchtracking"
+    }
+}
+    

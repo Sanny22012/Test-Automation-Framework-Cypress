@@ -1,0 +1,54 @@
+{
+  "testcases": [
+   {
+      "testcaseid": "Checkout_Ship_MPS_001",
+      "testname": "Verify MPS Express Packaging able to add cart and Tender Payment with CASH",
+      "jsonname": "Checkout_Ship_MPS_001.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_01",
+      "testname": "Verify  MPS Other Packaging able to add cart with HAL and tender with CASH payment type",
+      "jsonname": "Checkout_Ship_MPS_01.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_002",
+      "testname": "Verify MPS Express Packaging able to add cart with interline and tender with CHECK payment type",
+      "jsonname": "Checkout_Ship_MPS_002.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_02",
+      "testname": "Verify MPS Other Packaging with FedEx First Overnight able to add cart and tender with CHECK payment type",
+      "jsonname": "Checkout_Ship_MPS_02.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_003",
+      "testname": "Verify MPS Express Packaging with SHIPPER account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_MPS_003.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_03",
+      "testname": "Verify MPS Other Packaging with SHIPPER account item able to add to cart ",
+      "jsonname": "Checkout_Ship_MPS_03.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_04",
+      "testname": "Verify MPS Shipment associated with RECEPIENT account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_MPS_04.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_05",
+      "testname": "Verify MPS Shipment associated with THIRD PARTY account item able to add to cart and complete transaction",
+      "jsonname": "Checkout_Ship_MPS_05.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_06",
+      "testname": "Verify  MPS Shipment Other packaging able to add cart with 25 packages and paid with CASH",
+      "jsonname": "Checkout_Ship_MPS_06.json"
+    },
+{
+      "testcaseid": "Checkout_Ship_MPS_07",
+      "testname": "Verify MPS Express Packaging able to add to cart with 25 packages and complete transaction by Account",
+      "jsonname": "Checkout_Ship_MPS_07.json"
+    }
+   ]
+}

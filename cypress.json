@@ -1,0 +1,35 @@
+{
+  "chromeWebSecurity": false,
+  "defaultCommandTimeout": 40000,
+  "pageLoadTimeout": 40000,
+  "env": {
+    "application": null,
+    "level": null,
+    "testingtype": null,
+    "NO_PROXY":"u1032154.corp.ds.fedex.com"
+  },
+  "numTestsKeptInMemory": 0,
+  "screenshotOnRunFailure": true,
+  "reporter": "mochawesome",
+  "reporterOptions": {
+    "reportdir": "mochawesome-report",
+    "overwrite": true,
+    "html": true,
+    "json": false,
+    "charts": true
+  },
+  
+  "retries": {
+    "runMode": 0,
+    "openMode": 0
+  },
+  
+  "scripts": {
+    "test": "cypress run",
+    "posttest": "node sendReport.js"
+  },
+  
+
+
+  "video": false
+}

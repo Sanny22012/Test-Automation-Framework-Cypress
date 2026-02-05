@@ -1,0 +1,135 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2967",
+      "testcasename" : "IN_Shipment_DNEK_ACCOUNT_RECIPIENT_SINGAPORE_FedEx International Economy__Document___3_Shrink Wrapped_",
+      "testRequestJson" : "2967.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Recp Comp",
+        "country" : "SINGAPORE",
+        "address1" : "Airport",
+        "addressType" : "BUSINESS",
+        "city" : "SINGAPORE",
+        "phoneNumber" : "4699804371",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "819642",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Commercial",
+        "documenttype" : "Personal document (e.g. letter)",
+        "describe" : "Des@545"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Shrink Wrapped",
+        "pkgCount" : "3",
+        "mpsDim" : [ {
+          "mpsLength" : "15",
+          "mpsWidth" : "15",
+          "mpsHeight" : "15",
+          "mpsWeight" : "100",
+          "mpsDeclVal" : "150",
+          "mpsPAA" : "Inspected by FedEx"
+        }, {
+          "mpsLength" : "16",
+          "mpsWidth" : "16",
+          "mpsHeight" : "16",
+          "mpsWeight" : "100",
+          "mpsDeclVal" : "150",
+          "mpsPAA" : "Refused Inspection"
+        }, {
+          "mpsLength" : "17",
+          "mpsWidth" : "17",
+          "mpsHeight" : "17",
+          "mpsWeight" : "100",
+          "mpsDeclVal" : "150",
+          "mpsPAA" : "Customer packed/ Prepacked"
+        } ],
+        "custval" : "500"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE",
+        "signatureType" : "Direct"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Sam",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "819642",
+        "brokerCity" : "SINGAPORE",
+        "brokerCountry" : "SINGAPORE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Third Party FedEx Account",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Testing",
+        "Quantity" : "2",
+        "UnitofMeasure" : "liters",
+        "COM" : "Great Tobago Islands"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Delivered Duty Paid",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "ACCOUNT",
+      "payor" : "RECIPIENT",
+      "accountNumber" : "696555982"
+    } ]
+  }
+}

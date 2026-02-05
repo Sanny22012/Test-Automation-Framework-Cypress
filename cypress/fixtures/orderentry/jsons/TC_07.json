@@ -1,0 +1,212 @@
+{
+    "locationId": "DNEK",
+    "documents": [{
+        "layout": "slides",
+        "fileName": "50_Page_Slide.ppt",
+        "id": "50_PAGE_SLIDE_PPT"
+    }],
+    "contactinfo": [{
+        "lastName": "SLLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitespendinglimit",
+        "firstName": "SLFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "SLFedex",
+        "id": "Client_SiteMember_Spendinglimit",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm8"
+    }],
+    "action": [
+        {
+            "contactId": "Client_SiteMember_Spendinglimit",
+            "orderId": 1,
+            "id": "validLogin",
+            "page": "LOGIN",
+            "IsSiteIncluded": "Y"
+        },
+        {
+            "orderId": 2,
+            "id": "select_Upload",
+            "page": "HOME"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_GCOVER_FC_ONE_LAN_B_3_R_B_3_Y_PUN_3_HO_TO",
+            "orderId": 3,
+            "id": "select_Product",
+            "page": "PRINT_PRODUCT"
+        },
+        {
+            "orderId": 4,
+            "docId": "50_PAGE_SLIDE_PPT",
+            "id": "upload_File",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 5,
+            "docId": "50_PAGE_SLIDE_PPT",
+            "id": "proceed_Continue",
+            "page": "UPLOAD"
+        },
+        {
+            "orderId": 6,
+            "docId": "50_PAGE_SLIDE_PPT",
+            "id": "pptLayout_Selection",
+            "page": "UPLOAD"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_GCOVER_FC_ONE_LAN_B_3_R_B_3_Y_PUN_3_HO_TO",
+            "orderId": 7,
+            "id": "select_PrintProperties",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_GCOVER_FC_ONE_LAN_B_3_R_B_3_Y_PUN_3_HO_TO",
+            "orderId": 8,
+            "id": "select_FinishingOptions",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "productId": "CPMS_DS_8.5x11PWP_GCOVER_FC_ONE_LAN_B_3_R_B_3_Y_PUN_3_HO_TO",
+            "orderId": 9,
+            "id": "select_TabsAndPages",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 10,
+            "id": "add_to_cart",
+            "page": "CONFIGURATOR"
+        },
+        {
+            "orderId": 11,
+            "id": "checkout",
+            "page": "CART"
+        },
+        {
+            "orderId": 12,
+            "id": "delivery",
+            "page": "CHECKOUT"
+        },
+        {
+            "orderId": 13,
+            "id": "shippingInfo",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_Spendinglimit"
+        },
+        {
+            "orderId": 14,
+            "delOptionId": "TWO_DAY",
+            "id": "deliveryOption_Select",
+            "page": "DELIVERY",
+            "recId": "Client_SiteMember_Spendinglimit"
+        },
+        {
+            "contactId": "Client_SiteMember_Spendinglimit",
+            "orderId": 15,
+            "id": "contactInfo",
+            "page": "CONTACT_INFO"
+        },
+        {
+            "orderId": 16,
+            "id": "payment_Info",
+            "page": "PAYMENT",
+            "payId": "STORED_ACCOUNT"
+        },
+        {
+            "contactId": "Client_SiteMember_Spendinglimit",
+            "orderId": 17,
+            "docId": "50_PAGE_SLIDE_PPT",
+            "delOptionId": "TWO_DAY",
+            "id": "submit_Order",
+            "page": "REVIEW",
+            "payId": "STORED_ACCOUNT",
+            "expectedId": "ConfirmationPageValidation",
+            "recId": "Client_SiteMember_Spendinglimit"
+        }
+    ],
+    "payment": [{
+        "billingRef": "1234",
+        "payType": "FEDEX_ACCOUNT",
+        "id": "STORED_ACCOUNT",
+        "type": "FedEx Account"
+    }],
+    "id": "TC_242",
+    "recipientInfo": [{
+        "lastName": "SLLastname",
+        "country": "United States of America",
+        "city": "Plano",
+        "address1": "7900 Legacy Dr",
+        "addressType": "Business",
+        "postalCode": "75024",
+        "siteName": "Sitespendinglimit",
+        "firstName": "SLFirstname",
+        "password": "Test1234$",
+        "phoneNumber": "4699804371",
+        "company": "SLFedex",
+        "id": "Client_SiteMember_Spendinglimit",
+        "state": "TX",
+        "email": "Vishalini_Mk@syntelinc.com",
+        "username": "UI_Auto_sm8"
+    }],
+    "deliveryOption": [{
+        "requestShipDate": "2020-03-24",
+        "deliveryType": "delivery",
+        "id": "TWO_DAY"
+    }],
+    "desc": "242.Upload ppt Document as Custom Product, select layout and shipping as delivery to address and submit the order in savedfedexacc",
+    "productInfo": [{
+        "printProperties": {
+            "orientation": "Landscape ",
+            "size": "8.5\" x 11\" ",
+            "paper": {
+                "paper": "Gloss Cover (100 lb.)",
+                "type": "Professional White Papers"
+            },
+            "color": "Full Color",
+            "printPerPage": "One",
+            "sides": "Double-Sided"
+        },
+        "qty": 1,
+        "finishingProperties": {
+            "holePunching": "3 Hole Punch Top Side",
+            "binding": {
+                "printFirstPageOnClearCover": "Yes ",
+                "binderSpine": {
+                    "fontType": "Arial",
+                    "fontSize": "48pt",
+                    "fontStyleUnderline": "Yes",
+                    "fontStyleBold": "Yes",
+                    "fontStyleItalic": "No",
+                    "printText": "FedEx",
+                    "fontColor": "green"
+                },
+                "color": "Black",
+                "thickness": "3\"",
+                "type": "3-Ring Binder "
+            }
+        },
+        "tabs": [{
+            "isItalics": "No",
+            "size": "8pt",
+            "isUnderline": "No",
+            "start": "22",
+            "end": "22",
+            "line2": "Syntel Inc",
+            "line1": "FedEx",
+            "isBold": "Yes",
+            "font": "Times New Roman"
+        }],
+        "id": "CPMS_DS_8.5x11PWP_GCOVER_FC_ONE_LAN_B_3_R_B_3_Y_PUN_3_HO_TO",
+        "product_Name": "Multi Sheet",
+        "blankSheet": [{
+            "paper": "Red (65 lb.)",
+            "start": "27",
+            "end": "27"
+        }]
+    }]
+}

@@ -1,0 +1,172 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2558",
+      "testcasename" : "IN_Shipment_DNEK_NON_ACCOUNT_CHECK_Netherlands (Holland)_FedEx International Economy__Document___2_Express Pak_",
+      "testRequestJson" : "2558.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+       "name" : "RecpFirst RecpLast",
+       "company" : "Recp Comp",
+        "country" : "CANADA",
+        "address1" : "490 SUSSEX DRIVE",
+        "addressType" : "BUSINESS",
+        "city" : "Ottawo",
+        "phoneNumber" : "4699804371",
+        "state" : "CN",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "K1N1G8",
+        "phoneExtn" : "1234"
+      } ],
+      "contents" : {
+        "contentstype" : "Document",
+        "shipmentpurpose" : "Personal Effects",
+        "documenttype" : "Interoffice document (e.g. memo)",
+        "describe" : "Des@137"
+      },
+      "mpsPackaging" : {
+        "pkgType" : "FedEx_Express",
+        "pkgSubType" : "Express Small Box",
+        "pkgCount" : "10",
+       "mpsDim" : [ {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        },{
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        },{
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        },{
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "15",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        },{
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        }, {
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx"
+        } ],
+        "custval" : "1000"
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx International Economy",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "brokerInfo" : {
+        "brokerName" : "Jon",
+        "brokerPhonenumber" : "4123412341",
+        "brokerZip" : "3607",
+        "brokerCity" : "Rotterdam",
+        "brokerCountry" : "Netherlands (Holland)",
+        "brokerState" : "ZH"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "Y",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "Netherlands (Holland)",
+        "address1" : "Airport",
+        "addressType" : "Business",
+        "city" : "Rotterdam",
+        "phoneNumber" : "4699804372",
+        "state" : "ZH",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : { },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "3067",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Plano",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "4567"
+      },
+      "dutiesandtaxes" : {
+        "billTo" : "Recipient",
+        "billAccount" : "140844063"
+      },
+      "commercialInvoice" : {
+        "CustPrintCI" : "N",
+        "ItemDesc" : "Car",
+        "Quantity" : "2",
+        "UnitofMeasure" : "bushels",
+        "COM" : "Sudan"
+      },
+      "AdditionalCommercialInvoice" : {
+        "TearmsOfSale" : "Carriage/Insurance/Paid To",
+        "OriginorImporter" : {
+          "ShipperisNotTheOrignator" : "Y",
+          "RecipientisNotTheImporter" : "Y"
+        },
+        "RefInfo" : "Y",
+        "ShipmentCost" : "Y",
+        "TaxID" : "Y",
+        "SpecialInstruction" : "TestingValidation"
+      },
+        "usmcaCertificateOfOrigin": {
+          "customerProvidedUSMCA": "Y",
+          "variousproducers": "N",
+          "producerAvailableOnRequest": "N",
+          "company": "FedEx",
+          "country": "United States",
+          "address": "7900 Legacy Dr",
+          "city": "Plano",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "postalcode": "21218",
+          "combinedPrintedDocument": "N",
+          "skip": null
+        }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK",
+      "isInterline":[{
+      "interline_Comp_Name" : "Air Lanka",
+      "interline_Emp_ID" : "8051"
+    }]    } ]
+  }
+}

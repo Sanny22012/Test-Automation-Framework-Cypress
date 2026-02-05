@@ -1,0 +1,115 @@
+{
+  "sposRequest": {
+    "testcase": {
+      "testcaseid": "Checkout_Ship_09",
+      "testcasename": "Verify single HOME APPOINTMENT DELIVERY Shipment item with able to add to cart and complete transaction with CHECK Payment",
+      "testRequestJson": "Checkout_Ship_09.json"
+    },
+    "locationId": "DNEK",
+    "locationtype": "OFFICE",
+    "action": "login,add_Location,Empty_cart,temp_ship,Pay_btn_click,Payby_Check_shp,Check_No_Prnt_Rcpt,Transaction_sum_chkot",
+    "shipmentrequest": [
+      {
+        "recipient": [
+          {
+            "name": "RecpFirst RecpLast",
+            "company": "Comp",
+            "country": "United States",
+            "address1": "7900 Legacy Dr",
+            "addressType": "BUSINESS",
+            "city": "Plano",
+            "phoneNumber": "4699804371",
+            "state": "TX",
+            "suggestedAddressType": "RECOMMENDED",
+            "postalcode": "75024",
+            "phoneExtn": "1234"
+          }
+        ],
+        "packaging": {
+          "type": "YOUR",
+          "subtype": "Shrink Wrapped",
+          "dim": {
+            "length": "5",
+            "width": "5",
+            "height": "6"
+          },
+          "wt": "5",
+          "declVal": "2000",
+          "paa": "Inspected by FedEx, Damage known"
+        },
+        "specialServices": {
+          "lithiumBattery": {
+            "lithiumBatteryType": [
+              "Ion Packed with Equipment (UN3481, PI966) ",
+              "Ion Contained in Equipment (UN3481, PI967)"
+            ]
+          },
+          "satDelvFlg": "N"
+        },
+        "serviceRateOption": {
+          "serviceType": "FedEx Home Delivery",
+          "serviceRateType": "STANDARD RATE",
+          "Tracking_Number": ""
+        },
+        "interlineShippingDetails": {
+          "interlineName": "Fedex Employee",
+          "employeeId": "5019988"
+        },
+        "customer": {
+          "customerSameAsRecipient": "Y",
+          "name": "CustFirst CustLast",
+          "company": "CUST Company",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699804372",
+          "state": "TX",
+          "email": "abc@xyz.com",
+          "additionalEmail": "abc@xyz.com",
+          "govtIdType": "Driver's License",
+          "shipperReference": {},
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "7890"
+        },
+        "shipper": {
+          "customerDifferentThanShipper": "N",
+          "name": "ShipperFirst ShipperLast",
+          "company": "Comp INC.",
+          "country": "United States",
+          "address1": "14181 Noel Rd",
+          "addressType": "Business",
+          "city": "Dallas",
+          "phoneNumber": "4699807456",
+          "state": "TX",
+          "suggestedAddressType": "RECOMMENDED",
+          "postalcode": "75240",
+          "phoneExtn": "4567"
+        },
+        "homeDeliveryDetail": {
+          "homeDeliveryType": "APPOINTMENT"
+        }
+      }
+    ],
+    "merchandiseRequest": [
+      {
+        "skuCd": "14000",
+        "skuQty": "10"
+      }
+    ],
+    "payment": [
+      {
+        "type": "NON_ACCOUNT",
+        "payor": "CHECK"
+      }
+    ],
+    "retailTransactionId": "DNEK0012021060801240",
+    "Tracking_details": [
+      {
+        "trx_no": "DNEK0012021080504309",
+        "track_no": "794809549084"
+      }
+    ]
+  }
+}

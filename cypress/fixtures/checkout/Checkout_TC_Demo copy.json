@@ -1,0 +1,76 @@
+{
+    "testcases": [
+        {
+            "testcaseid": "Checkout_Demo_005",
+            "jsonname": "Checkout_Demo_005.json",
+            "testname": "Verify Enter Multiple Promo and Cust Satisfaction then tender"
+        },
+        {
+            "testcaseid": "Checkout_Demo_006",
+            "jsonname": "Checkout_Demo_006.json",
+            "testname": "Verify Tender Payment and partial Refund with CASH flow"
+        },
+        {
+            "testcaseid": "Checkout_Demo_007",
+            "jsonname": "Checkout_Demo_007.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Demo_007",
+            "jsonname": "Checkout_Ship_01.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_02.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+     
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_03.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_04.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_05.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_06.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_07.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_08.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_09.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        },
+        {
+            "testcaseid": "Checkout_Ship_02",
+            "jsonname": "Checkout_Ship_10.json",
+            "testname": "Verify Tender and Full Refund Payment with CHECK Flow"
+        }
+    ]
+}
+
+

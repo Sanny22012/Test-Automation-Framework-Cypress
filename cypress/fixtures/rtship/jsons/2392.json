@@ -1,0 +1,182 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "2392",
+      "testcasename" : "DE_Shipment_OFFICE_ERIK_NON_ACCOUNT_CHECK_FedEx First Overnight_STANDARD RATE_8_YOUR_Handles/ Straps",
+      "testRequestJson" : "2392.json"
+    },
+    "locationId" : "ERIK",
+    "locationtype" : "OFFICE",
+    "shipmentrequest" : [ {
+      "recipient" : [ {
+        "name" : "RecpFirst RecpLast",
+        "company" : "Comp",
+        "country" : "United States",
+        "address1" : "7900 Legacy Dr",
+        "addressType" : "RESIDENTIAL",
+        "city" : "Plano",
+        "phoneNumber" : "9874561230",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75024",
+        "phoneExtn" : "1234"
+      } ],
+      "mpsPackaging" : {
+        "pkgType" : "YOUR",
+        "pkgSubType" : "Handles/ Straps",
+        "pkgCount" : "8",
+        "mpsDim" : [ {
+          "mpsLength" : "5",
+          "mpsWidth" : "20",
+          "mpsHeight" : "10",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Packed with Equipment (UN3481, PI966)"
+            }
+          }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "5",
+          "mpsHeight" : "20",
+          "mpsWeight" : "50",
+          "mpsDeclVal" : "60",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "10",
+          "mpsHeight" : "5",
+          "mpsWeight" : "10",
+          "mpsDeclVal" : "65",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+            "specialHandling" : " "
+          }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "15",
+          "mpsHeight" : "30",
+          "mpsWeight" : "25",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : " "
+          }
+        }, {
+          "mpsLength" : "5",
+          "mpsWidth" : "20",
+          "mpsHeight" : "10",
+          "mpsWeight" : "20",
+          "mpsDeclVal" : "25",
+          "mpsPAA" : "Packed by FedEx",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "10",
+          "mpsWidth" : "20",
+          "mpsHeight" : "5",
+          "mpsWeight" : "36",
+          "mpsDeclVal" : "10",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Ion Packed with Equipment (UN3481, PI966)"
+            }
+          }
+        }, {
+          "mpsLength" : "20",
+          "mpsWidth" : "5",
+          "mpsHeight" : "10",
+          "mpsWeight" : "41",
+          "mpsDeclVal" : "50",
+          "mpsPAA" : "Packed by FedEx, Damage known",
+          "mpsServices" : {
+            "specialHandling" : "Yes",
+            "lithiumBatteryClassification" : "Lithium",
+            "mpsLithiumBattery" : {
+              "mpsLithiumBatteryType" : "Metal Packed with Equipment (UN3091, PI969)"
+            }
+          }
+        }, {
+          "mpsLength" : "20",
+          "mpsWidth" : "10",
+          "mpsHeight" : "5",
+          "mpsWeight" : "55",
+          "mpsDeclVal" : "40",
+          "mpsPAA" : "Refused Inspection",
+          "mpsServices" : {
+            "specialHandling" : " "
+          }
+        } ]
+      },
+      "specialServices" : {
+        "satDelvFlg" : "N"
+      },
+      "serviceRateOption" : {
+        "serviceType" : "FedEx Priority Overnight",
+        "serviceRateType" : "STANDARD RATE"
+      },
+      "customer" : {
+        "customerSameAsRecipient" : "N",
+        "name" : "CustFirst CustLast",
+        "company" : "CUST Company",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "5312231552",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "additionalEmail" : "abc@xyz.com",
+        "govtIdType" : "Driver's License",
+        "shipperReference" : {
+          "reference" : "Ref123",
+          "invoiceNumber" : "Ship123",
+          "poNumber" : "PO123",
+          "deptNumber" : "Ref123"
+        },
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "7890"
+      },
+      "shipper" : {
+        "customerDifferentThanShipper" : "Y",
+        "name" : "ShipperFirst ShipperLast",
+        "company" : "Comp INC.",
+        "country" : "United States",
+        "address1" : "14181 Noel Rd",
+        "addressType" : "Business",
+        "city" : "Dallas",
+        "phoneNumber" : "4699807456",
+        "state" : "TX",
+        "email" : "abc@xyz.com",
+        "suggestedAddressType" : "RECOMMENDED",
+        "postalcode" : "75240",
+        "phoneExtn" : "4567"
+      }
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

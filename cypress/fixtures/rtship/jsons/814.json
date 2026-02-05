@@ -1,0 +1,19 @@
+{
+  "sposRequest" : {
+    "testcase" : {
+      "testcaseid" : "814",
+      "testcasename" : "_Retail_OFFICE_ADSKI_NON_ACCOUNT_CHECK_SKU_7269",
+      "testRequestJson" : "814.json"
+    },
+    "locationId" : "DNEK",
+    "locationtype" : "OFFICE",
+    "merchandiseRequest" : [ {
+      "skuCd" : "7269",
+      "skuQty" : "1"
+    } ],
+    "payment" : [ {
+      "type" : "NON_ACCOUNT",
+      "payor" : "CHECK"
+    } ]
+  }
+}

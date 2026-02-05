@@ -1,0 +1,31 @@
+{
+  "testcaseid": "RTShip_29",
+  "testcasename": "Accept-Premetered Flow Dom_Exp & Ground Shipment",
+  "locationid": "DNEK",
+  "name": "Jayakumar",
+  "action": "new_login,addLocation1,Accept_EXP_Shipment",
+  "weekdays": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "locationtype": "Office"
+}
